@@ -1,0 +1,10 @@
+{
+  "name": "llms-generator",
+  "version": "1.0.0",
+  "description": "Automatic LLMS generator for sitemap and AI files",
+  "type": "module",
+  "scripts": {
+    "generate-llms": "node generate-llms.js"
+  },
+  "dependencies": {}
+}
