@@ -1,5 +1,3 @@
-name: Update LLMS Files
-
 on:
   push:
     branches:
@@ -18,21 +16,23 @@ jobs:
           node-version: 24
           cache: npm
 
-      - run: npm install
-      - run: npm run generate-llms
-
       - name: Install dependencies
         run: npm install
 
       - name: Run LLMS generator
         run: npm run generate-llms
 
+      - name: Upload llms-full
+        uses: actions/upload-artifact@v3
+        with:
+          name: llms-full
+          path: llms-full.json
+
       - name: Commit changes
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
           git add .
-          git commit -m "Auto-update LLMS files" || echo "No changes to commit"
-
-      - name: Push changes
-        run: git push
+          git commit -m "Update llms-full" || echo "No changes to commit"
+          git pull --rebase
+          git push
