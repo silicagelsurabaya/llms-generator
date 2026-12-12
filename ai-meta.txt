@@ -1,0 +1,31 @@
+Author: Desiccanto Team (donnycp09@gmail.com)
+
+Category:
+https://silicagel.id/category/application/
+https://silicagel.id/category/guide-tips/
+https://silicagel.id/category/informasi-produk/
+https://silicagel.id/category/packaging-storage/
+https://silicagel.id/category/desiccant-products/
+https://silicagel.id/category/desiccant-products/container-desiccant/
+https://silicagel.id/category/desiccant-products/desiccant-serap-lembab-gantung/
+https://silicagel.id/category/desiccant-products/desiccant-serap-lembab-ruangan/
+https://silicagel.id/category/silica-gel-products/
+https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/
+https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/silica-gel-white/
+https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/silica-gel-natural/
+https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/silica-gel-oxyfree/
+https://silicagel.id/category/silica-gel-products/silica-gel-non-foodgrade/
+https://silicagel.id/category/silica-gel-products/silica-gel-non-foodgrade/silica-gel-blue/
+https://silicagel.id/category/silica-gel-products/silica-gel-non-foodgrade/silica-gel-flowers/
+https://silicagel.id/category/silica-gel-products/silica-gel-non-foodgrade/silica-gel-orange/
+
+Schema:
+- Website
+- Webpage
+- Web Application
+- ListProducts
+- TechArticle
+
+Publish date: 25 Februari 2025
+
+Update date: 12 Desember 2026
