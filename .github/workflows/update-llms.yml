@@ -23,7 +23,7 @@ jobs:
         run: npm run generate-llms
 
       - name: Upload llms-full
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v7
         with:
           name: llms-full
           path: llms-full.json
