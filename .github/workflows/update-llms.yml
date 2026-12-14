@@ -1,3 +1,5 @@
+name: Generate LLMS TXT
+
 on:
   push:
     branches:
@@ -9,11 +11,13 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v6
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
-      - uses: actions/setup-node@v6
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
         with:
-          node-version: 24
+          node-version: 20
           cache: npm
 
       - name: Install dependencies
@@ -22,17 +26,20 @@ jobs:
       - name: Run LLMS generator
         run: npm run generate-llms
 
-      - name: Upload llms-full
-        uses: actions/upload-artifact@v7
+      - name: Debug — list files
+        run: ls -R .
+
+      - name: Upload llms-full.txt
+        uses: actions/upload-artifact@v4
         with:
           name: llms-full
-          path: llms-full.json
+          path: llms-full.txt
 
       - name: Commit changes
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add .
-          git commit -m "Update llms-full" || echo "No changes to commit"
+          git add llms-full.txt
+          git commit -m "Update llms-full.txt" || echo "No changes to commit"
           git pull --rebase
           git push
