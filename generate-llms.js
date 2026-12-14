@@ -1,5 +1,5 @@
 import fs from "fs";
-import cheerio from "cheerio";
+import { load } from "cheerio";
 
 const BASE = "https://silicagel.id";
 
@@ -11,7 +11,7 @@ async function fetchPage(url) {
   try {
     const res = await fetch(url);
     const html = await res.text();
-    const $ = cheerio.load(html);
+    const $ = load(html);
 
     const title = $("title").text().trim();
     let heading =
