@@ -15,7 +15,7 @@ jobs:
         with:
           node-version: 24
 
-      - run: npm install        # ← cheerio ter-install di sini
+      - run: npm install        # ← cheerio ter-install 
 
       - run: node generate-llms.js
 
