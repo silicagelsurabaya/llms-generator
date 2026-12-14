@@ -1,44 +1,41 @@
-import html
 import os
 import re
-import sys
 import time
+import html
+import json
 import unicodedata
 import requests
 from bs4 import BeautifulSoup
 from markdownify import markdownify as md
 
 # ==========================================
-# KONFIGURASI SITUS SILICAGEL.ID
+# KONFIGURASI
 # ==========================================
 BASE_URL = "https://silicagel.id"
 OUTPUT_FULL = "llms-full.txt"
 OUTPUT_SIMPLE = "llms.txt"
-MAX_RECOMMENDED_KB = 500
-
-HEADER_INFO = """# SILICAGEL.ID | Silica Gel dan Desiccant Indonesia
-
-> Panduan teknis dan informasi produk DESICCANTO tentang silica gel, desiccant, dan pengendalian kelembapan untuk pengemasan, penyimpanan, dan pengiriman.
-
-Informasi bisnis:
-- Merek: DESICCANTO
-- Alamat: Gunungsari Indah Blok U No. 5, Kedurus, Karangpilang, Surabaya 60223
-- WhatsApp: +6281331949115
-- Pembelian online: https://desiccanto.shop
-- Bahasa: Indonesia
-
-Catatan: Harga dan ketersediaan dapat berubah. Hasil kalkulator merupakan estimasi awal, bukan jaminan kinerja.
-
----
-
-"""
+MAX_RECOMMENDED_KB = 1200
 
 HEADERS = {
-    "User-Agent": "SILICAGEL-LLMsGenerator/3.0"
+    "User-Agent": "LLMS-Generator-4.1/Surabaya"
 }
 
+HEADER_INFO = """# SILICAGEL.ID — LLMS Generator v4.1
+
+Sumber data:
+- WP REST API
+- Full HTML Scraping
+- Meta Tags
+- Schema JSON-LD
+- Heading Hierarchy Validation
+- Broken Link Checker
+- Duplicate Content Detector
+
+---
+"""
+
 # ==========================================
-# 1. PERBAIKAN MOJIBAKE & KARAKTER RUSAK
+# 1. FIX MOJIBAKE
 # ==========================================
 def fix_mojibake(text):
     if not text:
@@ -46,189 +43,329 @@ def fix_mojibake(text):
 
     for _ in range(2):
         try:
-            repaired = text.encode("latin-1").decode("utf-8")
-            text = repaired
-        except (UnicodeEncodeError, UnicodeDecodeError):
+            text = text.encode("latin-1").decode("utf-8")
+        except:
             break
 
-    mojibake_map = {
-        "Â°": "°", "Ã—": "×", "Ã·": "÷", "Â±": "±", "Âµ": "µ",
-        "âˆ’": "−", "â€“": "–", "â€”": "—", "â‰¤": "≤", "â‰¥": "≥",
-        "â‰ˆ": "≈", "âˆž": "∞", "â†’": "→", "â†”": "↔", "âˆ‘": "∑",
-        "âˆš": "√", "Î”": "Δ", "Î©": "Ω", "Î¼": "μ", "Â²": "²",
-        "Â³": "³", "Â¹": "¹", "Â·": "·", "\ufffd": ""
+    replacements = {
+        "Â°": "°", "Ã—": "×", "Ã·": "÷", "Â±": "±",
+        "â€“": "–", "â€”": "—", "â€˜": "‘", "â€™": "’",
+        "â€œ": "“", "â€": "”", "ï¿½": ""
     }
-    for bad, good in mojibake_map.items():
+    for bad, good in replacements.items():
         text = text.replace(bad, good)
 
     return unicodedata.normalize("NFC", text)
 
 # ==========================================
-# 2. PERLINDUNGAN RUMUS LATEX & KIMIA
+# 2. PROTECT LATEX
 # ==========================================
-def extract_and_protect_latex(text):
-    latex_blocks = []
+def protect_latex(text):
+    blocks = []
 
-    def _replacer(match):
-        raw_latex = match.group(0)
-        clean_latex = re.sub(r'<[^>]+>', '', raw_latex)
-        clean_latex = html.unescape(clean_latex)
-        placeholder = f"LATEXPLACEHOLDER{len(latex_blocks)}END"
-        latex_blocks.append((placeholder, clean_latex))
+    def repl(match):
+        raw = match.group(0)
+        clean = re.sub(r"<[^>]+>", "", raw)
+        clean = html.unescape(clean)
+        placeholder = f"LATEX{len(blocks)}END"
+        blocks.append((placeholder, clean))
         return placeholder
 
     pattern = re.compile(
-        r'(\$\$.*?\$\$|\\\[.*?\\\]|\\\(.*?\\\)|(?<!\\)\$[^\$\n]+?(?<!\\)\$)',
+        r'(\$\$.*?\$\$|\\\[.*?\\\]|\\\(.*?\\\)|(?<!\\)\$[^$\n]+?(?<!\\)\$)',
         re.DOTALL
     )
-    return pattern.sub(_replacer, text), latex_blocks
+    protected = pattern.sub(repl, text)
+    return protected, blocks
 
-def restore_latex(text, latex_blocks):
-    for placeholder, clean_latex in latex_blocks:
-        text = text.replace(placeholder, clean_latex)
+def restore_latex(text, blocks):
+    for placeholder, latex in blocks:
+        text = text.replace(placeholder, latex)
     return text
 
 # ==========================================
-# 3. TARIK DATA DARI WP REST API
+# 3. WP REST API FETCH
 # ==========================================
-def fetch_wp_content(endpoint):
+def fetch_wp(endpoint):
     items = []
     page = 1
-    print(f"[SCAN] Memindai /wp-json/wp/v2/{endpoint} ...")
 
     while True:
-        url = f"{BASE_URL}/wp-json/wp/v2/{endpoint}?_fields=title,link,content,excerpt&per_page=100&page={page}"
+        url = f"{BASE_URL}/wp-json/wp/v2/{endpoint}?per_page=100&page={page}"
         try:
-            response = requests.get(url, headers=HEADERS, timeout=20)
-            if response.status_code != 200:
+            res = requests.get(url, headers=HEADERS, timeout=20)
+            if res.status_code != 200:
                 break
 
-            response.encoding = "utf-8"
-            data = response.json()
+            data = res.json()
             if not data:
                 break
 
             items.extend(data)
-            total_pages = int(response.headers.get("X-WP-TotalPages", 1))
+
+            total_pages = int(res.headers.get("X-WP-TotalPages", 1))
             if page >= total_pages:
                 break
 
             page += 1
-            time.sleep(0.5)
+            time.sleep(0.3)
+
         except Exception as e:
-            print(f"[WARNING] Gagal pada {endpoint} halaman {page}: {e}")
+            print(f"[WP ERROR] {endpoint}: {e}")
             break
 
     return items
 
 # ==========================================
-# 4. PEMBERSIHAN HTML & KONVERSI MARKDOWN
+# 4. FULL HTML SCRAPING + META + SCHEMA
 # ==========================================
-def clean_html_and_convert(raw_html):
+def scrape_html(url):
+    try:
+        res = requests.get(url, headers=HEADERS, timeout=20)
+        soup = BeautifulSoup(res.text, "html.parser")
+
+        # Extract meta tags
+        meta_title = soup.find("meta", property="og:title")
+        meta_desc = soup.find("meta", property="og:description")
+        meta = {
+            "title": meta_title["content"] if meta_title else "",
+            "description": meta_desc["content"] if meta_desc else ""
+        }
+
+        # Extract JSON-LD schema
+        schema_blocks = []
+        for script in soup.find_all("script", type="application/ld+json"):
+            try:
+                schema_blocks.append(json.loads(script.string))
+            except:
+                pass
+
+        # Extract important text
+        important_tags = ["h1","h2","h3","h4","p","li","table","thead","tbody","tr","td","th"]
+        texts = []
+        for tag in soup.find_all(important_tags):
+            texts.append(tag.get_text(" ", strip=True))
+
+        return {
+            "meta": meta,
+            "schema": schema_blocks,
+            "html_text": "\n".join(texts)
+        }
+
+    except Exception as e:
+        print(f"[SCRAPE ERROR] {url}: {e}")
+        return {"meta": {}, "schema": [], "html_text": ""}
+
+# ==========================================
+# 5. CLEAN HTML → MARKDOWN
+# ==========================================
+def clean_html(raw_html):
     if not raw_html:
         return ""
 
-    text = fix_mojibake(html.unescape(raw_html))
-    text = re.sub(r'\[/?(?!latex)[a-zA-Z0-9_-]+[^\]]*\]', '', text)
+    raw_html = fix_mojibake(html.unescape(raw_html))
 
-    sub_map = str.maketrans("0123456789+-=()", "₀₁₂₃₄₅₆₇₈₉₊₋₌₍₎")
-    sup_map = str.maketrans("0123456789+-=()", "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁼⁽⁾")
+    soup = BeautifulSoup(raw_html, "html.parser")
+    for bad in soup(["script","style","iframe","svg","form","button"]):
+        bad.decompose()
 
-    soup = BeautifulSoup(text, "html.parser")
-    for bad_tag in soup(["script", "style", "iframe", "noscript", "svg", "form", "button"]):
-        bad_tag.decompose()
+    protected, blocks = protect_latex(str(soup))
+    md_text = md(protected, heading_style="ATX", bullets="-", strip=["img"])
+    md_text = restore_latex(md_text, blocks)
+    md_text = fix_mojibake(md_text)
 
-    for math_span in soup.find_all(["span", "div"], class_=re.compile(r'(katex|mathjax|mjx)', re.I)):
-        annotation = math_span.find("annotation", {"encoding": "application/x-tex"})
-        if annotation and annotation.text:
-            math_span.replace_with(f" ${annotation.text.strip()}$ ")
-
-    for sub in soup.find_all("sub"):
-        val = sub.get_text()
-        sub.replace_with(val.translate(sub_map) if val.isdigit() else f"_{val}")
-
-    for sup in soup.find_all("sup"):
-        val = sup.get_text()
-        sup.replace_with(val.translate(sup_map) if val.isdigit() else f"^{val}")
-
-    protected_html, latex_blocks = extract_and_protect_latex(str(soup))
-    markdown_text = md(protected_html, heading_style="ATX", bullets="-", strip=["img"])
-    markdown_text = restore_latex(markdown_text, latex_blocks)
-    markdown_text = fix_mojibake(markdown_text)
-
-    md_text = re.sub(r'[\u200b-\u200d\ufeff]', '', markdown_text)
-    lines = [line.rstrip() for line in md_text.splitlines()]
-    md_text = "\n".join(lines)
     md_text = re.sub(r'\n{3,}', '\n\n', md_text)
-    md_text = re.sub(r'^#{1,3}\s+', '#### ', md_text, flags=re.MULTILINE)
     return md_text.strip()
 
 # ==========================================
-# 5. VALIDASI HASIL & CEK MOJIBAKE
+# 6. VALIDASI HEADING HIERARCHY
 # ==========================================
-def validate_outputs():
-    print("\n[VALIDASI] Memeriksa llms-full.txt & llms.txt...")
-    for fname in [OUTPUT_FULL, OUTPUT_SIMPLE]:
-        if not os.path.exists(fname) or os.path.getsize(fname) == 0:
-            print(f"[GAGAL] File {fname} kosong atau tidak ditemukan!")
-            sys.exit(1)
+def validate_headings(text):
+    headings = re.findall(r'^(#{1,6})\s+', text, flags=re.MULTILINE)
+    errors = []
+
+    last_level = 1
+    for h in headings:
+        level = len(h)
+        if level - last_level > 1:
+            errors.append(f"Lompatan heading: H{last_level} → H{level}")
+        last_level = level
+
+    return errors
+
+# ==========================================
+# 7. BROKEN LINK CHECKER
+# ==========================================
+def check_links(text):
+    links = re.findall(r'\((https?://[^\)]+)\)', text)
+    broken = []
+
+    for link in links:
+        try:
+            r = requests.head(link, timeout=10)
+            if r.status_code >= 400:
+                broken.append(link)
+        except:
+            broken.append(link)
+
+    return broken
+
+# ==========================================
+# 8. DUPLICATE CONTENT DETECTOR
+# ==========================================
+def detect_duplicates(contents):
+    seen = {}
+    duplicates = []
+
+    for url, body in contents.items():
+        key = hash(body[:500])  # hash 500 chars pertama
+        if key in seen:
+            duplicates.append((url, seen[key]))
+        else:
+            seen[key] = url
+
+    return duplicates
+
+# ==========================================
+# 9. GENERATE LLMS
+# ==========================================
+def generate_llms():
+    full = [HEADER_INFO]
+    simple = [HEADER_INFO]
+
+    all_contents = {}
+
+    # WP Pages
+    pages = fetch_wp("pages")
+    full.append("## Halaman\n\n")
+    simple.append("## Halaman\n\n")
+
+    for item in pages:
+        title = fix_mojibake(item["title"]["rendered"])
+        link = item["link"]
+
+        wp_body = clean_html(item["content"]["rendered"])
+        scraped = scrape_html(link)
+
+        body = wp_body + "\n\n" + scraped["html_text"]
+
+        # Validasi heading
+        heading_errors = validate_headings(body)
+
+        # Validasi broken links
+        broken_links = check_links(body)
+
+        # Simpan untuk deteksi duplikat
+        all_contents[link] = body
+
+        full.append(f"### [{title}]({link})\n\n")
+        full.append(f"**Meta Title:** {scraped['meta']['title']}\n\n")
+        full.append(f"**Meta Description:** {scraped['meta']['description']}\n\n")
+
+        if scraped["schema"]:
+            full.append("**Schema JSON-LD:**\n\n```json\n")
+            full.append(json.dumps(scraped["schema"], indent=2))
+            full.append("\n```\n\n")
+
+        full.append(body + "\n\n")
+
+        if heading_errors:
+            full.append("**Heading Errors:**\n")
+            for err in heading_errors:
+                full.append(f"- {err}\n")
+            full.append("\n")
+
+        if broken_links:
+            full.append("**Broken Links:**\n")
+            for bl in broken_links:
+                full.append(f"- {bl}\n")
+            full.append("\n")
+
+        full.append("---\n\n")
+        simple.append(f"- [{title}]({link})\n")
+
+    # WP Posts
+    posts = fetch_wp("posts")
+    full.append("## Artikel\n\n")
+    simple.append("## Artikel\n\n")
+
+    for item in posts:
+        title = fix_mojibake(item["title"]["rendered"])
+        link = item["link"]
+
+        wp_body = clean_html(item["content"]["rendered"])
+        scraped = scrape_html(link)
+
+        body = wp_body + "\n\n" + scraped["html_text"]
+
+        heading_errors = validate_headings(body)
+        broken_links = check_links(body)
+
+        all_contents[link] = body
+
+        full.append(f"### [{title}]({link})\n\n")
+        full.append(f"**Meta Title:** {scraped['meta']['title']}\n\n")
+        full.append(f"**Meta Description:** {scraped['meta']['description']}\n\n")
+
+        if scraped["schema"]:
+            full.append("**Schema JSON-LD:**\n\n```json\n")
+            full.append(json.dumps(scraped["schema"], indent=2))
+            full.append("\n```\n\n")
+
+        full.append(body + "\n\n")
+
+        if heading_errors:
+            full.append("**Heading Errors:**\n")
+            for err in heading_errors:
+                full.append(f"- {err}\n")
+            full.append("\n")
+
+        if broken_links:
+            full.append("**Broken Links:**\n")
+            for bl in broken_links:
+                full.append(f"- {bl}\n")
+            full.append("\n")
+
+        full.append("---\n\n")
+        simple.append(f"- [{title}]({link})\n")
+
+    # Duplicate content detection
+    duplicates = detect_duplicates(all_contents)
+    if duplicates:
+        full.append("## Duplicate Content Detected\n\n")
+        for dup in duplicates:
+            full.append(f"- {dup[0]} duplikat dengan {dup[1]}\n")
+
+    with open(OUTPUT_FULL, "w", encoding="utf-8") as f:
+        f.writelines(full)
+
+    with open(OUTPUT_SIMPLE, "w", encoding="utf-8") as f:
+        f.writelines(simple)
+
+    print("[DONE] LLMS v4.1 generated.")
+
+# ==========================================
+# 10. VALIDATOR
+# ==========================================
+def validate():
+    size = os.path.getsize(OUTPUT_FULL) / 1024
+    print(f"[SIZE] llms-full.txt = {size:.2f} KB")
+
+    if size > MAX_RECOMMENDED_KB:
+        print("[WARNING] File terlalu besar.")
 
     with open(OUTPUT_FULL, "r", encoding="utf-8") as f:
         content = f.read()
 
-    size_kb = os.path.getsize(OUTPUT_FULL) / 1024
-    mojibake_leaks = re.findall(r'(Ã[\x80-\xbf]|Â[\x80-\xbf]|â€[™“”–—•]|ï¿½)', content)
-
-    print(f" -> Ukuran {OUTPUT_FULL} : {size_kb:.2f} KB")
-    if size_kb > MAX_RECOMMENDED_KB:
-        print(f" [PERINGATAN] Ukuran melebihi {MAX_RECOMMENDED_KB} KB.")
-    if mojibake_leaks:
-        print(f" [PERINGATAN] Sisa mojibake terdeteksi: {set(mojibake_leaks[:5])}")
+    mojibake = re.findall(r'(Ã.|Â.|â€.)', content)
+    if mojibake:
+        print("[WARNING] Mojibake terdeteksi.")
     else:
-        print(" -> Cek Mojibake          : BERSIH (0 karakter rusak)")
-
-    print(" [STATUS] VALIDASI LULUS 100%!")
+        print("[OK] Tidak ada mojibake.")
 
 # ==========================================
-# EKSEKUSI UTAMA
+# MAIN
 # ==========================================
-def main():
-    full_lines = [HEADER_INFO]
-    simple_lines = [HEADER_INFO]
-
-    # 1. Halaman Utama
-    pages = fetch_wp_content("pages")
-    if pages:
-        full_lines.append("## Halaman Utama\n\n")
-        simple_lines.append("## Halaman Utama\n\n")
-        for item in pages:
-            title = fix_mojibake(html.unescape(item["title"]["rendered"])).strip()
-            link = item["link"].strip()
-            body = clean_html_and_convert(item["content"]["rendered"])
-            if body:
-                full_lines.append(f"### [{title}]({link})\n\n{body}\n\n---\n\n")
-                simple_lines.append(f"- [{title}]({link})\n")
-
-    # 2. Artikel & Panduan Teknis
-    posts = fetch_wp_content("posts")
-    if posts:
-        full_lines.append("\n## Artikel & Panduan Teknis\n\n")
-        simple_lines.append("\n## Artikel & Panduan Teknis\n\n")
-        for item in posts:
-            title = fix_mojibake(html.unescape(item["title"]["rendered"])).strip()
-            link = item["link"].strip()
-            body = clean_html_and_convert(item["content"]["rendered"])
-            if body:
-                full_lines.append(f"### [{title}]({link})\n\n{body}\n\n---\n\n")
-                simple_lines.append(f"- [{title}]({link})\n")
-
-    with open(OUTPUT_FULL, "w", encoding="utf-8") as f:
-        f.writelines(full_lines)
-
-    with open(OUTPUT_SIMPLE, "w", encoding="utf-8") as f:
-        f.writelines(simple_lines)
-
-    validate_outputs()
-
 if __name__ == "__main__":
-    main()
+    generate_llms()
+    validate()
