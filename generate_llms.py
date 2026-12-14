@@ -168,8 +168,9 @@ def extract_page(url: str, wp_index: dict[str, dict]) -> dict | None:
             favor_precision=True,
         )
         if result:
-            title = (result.get("title") or "").strip()
-            raw_text = (result.get("text") or "").strip()
+            data = result.as_dict() if hasattr(result, "as_dict") else result
+            title = (data.get("title") or "").strip()
+            raw_text = (data.get("text") or "").strip()
 
     if not title and wp_item:
         title = wp_item.get("title", "")
