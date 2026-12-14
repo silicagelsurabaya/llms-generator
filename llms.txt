@@ -2,9 +2,8 @@
 
 Sumber data:
 - WP REST API
-- Full HTML Scraping
-- Meta Tags
-- Schema JSON-LD
+- Full HTML Scraping (BeautifulSoup)
+- Meta Tags & Normalized Schema JSON-LD
 - Heading Hierarchy Validation
 - Broken Link Checker
 - Duplicate Content Detector
@@ -18,12 +17,12 @@ Sumber data:
 - [Disclaimer](https://silicagel.id/disclaimer/)
 - [Kebijakan Cookie](https://silicagel.id/kebijakan-cookie/)
 - [Kebijakan Privasi](https://silicagel.id/kebijakan-privasi/)
-- [Syarat &#038; Ketentuan](https://silicagel.id/terms-conditions/)
+- [Syarat & Ketentuan](https://silicagel.id/terms-conditions/)
 - [Desiccant: Jenis Material, Mekanisme Kerja, dan Aplikasi Industri](https://silicagel.id/desiccant/)
 - [Silica Gel: Jenis, Struktur dan Fungsi | SILICAGEL.ID](https://silicagel.id/silica-gel/)
 - [Tentang Desiccanto](https://silicagel.id/tentang-desiccanto/)
 - [Kalkulator](https://silicagel.id/kalkulator-silica-gel-dan-desiccant/)
-- [Articles Silica Gel &amp; Desiccant](https://silicagel.id/articles/)
+- [Articles Silica Gel & Desiccant](https://silicagel.id/articles/)
 ## Artikel
 
 - [Silica Gel Chromatography Powder: Karakteristik dan Aplikasi](https://silicagel.id/silica-gel-chromatography-powder/)
@@ -32,14 +31,14 @@ Sumber data:
 - [Bentonite Desiccant Clay Active: Tinjauan Kimia dan Adsorpsi](https://silicagel.id/bentonite-desiccant-clay-active/)
 - [Silica Gel Blue Kamera: Solusi Terbaik Mencegah Jamur Lensa](https://silicagel.id/silica-gel-blue-kamera/)
 - [Bio-Based Desiccant: Solusi Pengering Ramah Lingkungan Berbasis Biopolimer](https://silicagel.id/bio-based-desiccant/)
-- [Analisis Ilmiah Silica Gel Food Grade &amp; Keamanan Pangan](https://silicagel.id/silica-gel-food-grade/)
-- [Scented Desiccant Artinya &#8211; SILICAGEL.ID](https://silicagel.id/scented-desiccant-artinya/)
-- [Silica Gel White Surabaya &#8211; DESICCANTO](https://silicagel.id/silica-gel-white-surabaya/)
+- [Analisis Ilmiah Silica Gel Food Grade & Keamanan Pangan](https://silicagel.id/silica-gel-food-grade/)
+- [Scented Desiccant Artinya – SILICAGEL.ID](https://silicagel.id/scented-desiccant-artinya/)
+- [Silica Gel White Surabaya – DESICCANTO](https://silicagel.id/silica-gel-white-surabaya/)
 - [Container Desiccant: Masterdry Moisture Protect Solution](https://silicagel.id/container-desiccant/)
 - [Masterdry Container Desiccant: Solusi Terbaik Rantai Pasok Export Global](https://silicagel.id/masterdry-container-desiccant/)
 - [Analisis Komparatif Silica Gel White vs Silica Gel Blue](https://silicagel.id/silica-gel-white-vs-silica-gel-blue/)
-- [Silica Gel Desiccanto Surabaya &#8211; SILICAGEL.ID](https://silicagel.id/silica-gel-desiccanto-surabaya/)
-- [Produsen Silica Gel Desiccanto &#8211; SILICAGEL.ID](https://silicagel.id/produsen-silica-gel-desiccanto/)
+- [Silica Gel Desiccanto Surabaya – SILICAGEL.ID](https://silicagel.id/silica-gel-desiccanto-surabaya/)
+- [Produsen Silica Gel Desiccanto – SILICAGEL.ID](https://silicagel.id/produsen-silica-gel-desiccanto/)
 - [Volume Ruang Terhadap Desiccant | SILICAGEL.ID](https://silicagel.id/volume-ruang-terhadap-desiccant/)
 - [Analisis Komprehensif Scented Desiccant: Termodinamika Sorpsi, Kinetika Pelepasan Aroma, dan Standar Keamanan Industri](https://silicagel.id/scented-desiccant/)
 - [Magic Dry Desiccanto: Dehumidifier Pengendalian Kelembaban](https://silicagel.id/magic-dry-desiccanto/)
@@ -52,8 +51,8 @@ Sumber data:
 - [Serap Air Gantung 100ml: Mencegah Kerusakan Pakaian Akibat Kelembaban](https://silicagel.id/serap-air-gantung-100ml/)
 - [Silica Gel Orange: EcoFriendly Desiccant](https://silicagel.id/silica-gel-orange/)
 - [Hubungan Silica Gel Terhadap Lembab | SILICAGEL.ID](https://silicagel.id/hubungan-silicagel-terhadap-lembab/)
-- [MasterDry Desiccant: Solusi Atasi Kelembaban Gudang &amp; Container](https://silicagel.id/masterdry-desiccant/)
-- [Silica Gel Oxyfree: Solusi Untuk Makanan Kering &amp; Berminyak](https://silicagel.id/silica-gel-oxyfree/)
+- [MasterDry Desiccant: Solusi Atasi Kelembaban Gudang & Container](https://silicagel.id/masterdry-desiccant/)
+- [Silica Gel Oxyfree: Solusi Untuk Makanan Kering & Berminyak](https://silicagel.id/silica-gel-oxyfree/)
 - [Silica Gel Natural: Fungsi, Manfaat, dan Cara Penggunaannya](https://silicagel.id/silica-gel-natural/)
 - [Silica Gel White: Penyerap Lembab untuk Makanan dan Non-Makanan.](https://silicagel.id/silica-gel-white/)
 - [Silica Gel Flowers Desiccanto | SILICAGEL.ID](https://silicagel.id/silica-gel-flowers/)
