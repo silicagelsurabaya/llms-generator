@@ -31,6 +31,4 @@ jobs:
           git add llms-full.txt
           git commit -m "Update llms-full.txt" || echo "No changes to commit"
           git pull --rebase
-          git add generate-llms.js
-          git commit -m "Fix cheerio import"
           git push
