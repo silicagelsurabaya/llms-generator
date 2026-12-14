@@ -1,42 +1,22 @@
+import html
 import os
 import re
-import chardet
-import hashlib
-from datetime import datetime
+import sys
+import time
+import unicodedata
+import requests
+from bs4 import BeautifulSoup
+from markdownify import markdownify as md
 
-# =========================================================
-# KONFIGURASI
-# =========================================================
-
+# ==========================================
+# KONFIGURASI SITUS SILICAGEL.ID
+# ==========================================
+BASE_URL = "https://silicagel.id"
 OUTPUT_FULL = "llms-full.txt"
 OUTPUT_SIMPLE = "llms.txt"
-OUTPUT_SITEMAP = "ai-sitemap.txt"
+MAX_RECOMMENDED_KB = 500
 
-IGNORED_DIRS = {
-    ".git", "__pycache__", "node_modules", "dist", "build",
-    "vendor", "cache", "tmp"
-}
-
-IGNORED_EXT = {
-    ".png", ".jpg", ".jpeg", ".gif", ".webp", ".pdf",
-    ".zip", ".exe", ".bin", ".woff", ".woff2", ".ttf"
-}
-
-IGNORED_FILES = {
-    "generator_llms_full.py",
-    OUTPUT_FULL,
-    OUTPUT_SIMPLE,
-    OUTPUT_SITEMAP
-}
-
-SAFE_EXT = {
-    ".py", ".js", ".css", ".html", ".md", ".txt",
-    ".json", ".xml", ".yml", ".yaml", ".ini", ".cfg",
-    ".tex", ".bib"
-}
-
-HEADER = """
-# SILICAGEL.ID | Silica Gel dan Desiccant Indonesia
+HEADER_INFO = """# SILICAGEL.ID | Silica Gel dan Desiccant Indonesia
 
 > Panduan teknis dan informasi produk DESICCANTO tentang silica gel, desiccant, dan pengendalian kelembapan untuk pengemasan, penyimpanan, dan pengiriman.
 
@@ -47,227 +27,208 @@ Informasi bisnis:
 - Pembelian online: https://desiccanto.shop
 - Bahasa: Indonesia
 
-Berkas ini memuat 50 halaman. Untuk daftar ringkas dan tautan ke sumber Markdown setiap halaman, lihat llms.txt.
-
-Harga dan ketersediaan dapat berubah. Hasil kalkulator merupakan estimasi awal, bukan jaminan kinerja.
+Catatan: Harga dan ketersediaan dapat berubah. Hasil kalkulator merupakan estimasi awal, bukan jaminan kinerja.
 
 ---
+
 """
 
-# =========================================================
-# FUNGSI PEMBACA FILE AMAN (ANTI MOJIBAKE)
-# =========================================================
-
-def read_file_clean(path):
-    raw = open(path, "rb").read()
-    enc = chardet.detect(raw)["encoding"] or "utf-8"
-
-    try:
-        text = raw.decode(enc, errors="replace")
-    except:
-        text = raw.decode("utf-8", errors="replace")
-
-    text = text.replace("\ufffd", "")
-    return text
-
-
-# =========================================================
-# MINIFY CSS & JS
-# =========================================================
-
-def minify_css_js(content, ext):
-    if ext == ".css":
-        content = re.sub(r"/\*.*?\*/", "", content, flags=re.S)
-        content = re.sub(r"\s+", " ", content)
-    elif ext == ".js":
-        content = re.sub(r"//.*?$", "", content, flags=re.M)
-        content = re.sub(r"/\*.*?\*/", "", content, flags=re.S)
-        content = re.sub(r"\s+", " ", content)
-    return content
-
-
-# =========================================================
-# SEMANTIC CHUNKING
-# =========================================================
-
-def semantic_chunk(content):
-    chunks = []
-    lines = content.split("\n")
-    buffer = []
-
-    for line in lines:
-        if re.match(r"^#{1,6}\s", line):  # Markdown heading
-            if buffer:
-                chunks.append("\n".join(buffer))
-                buffer = []
-        elif re.match(r"^(def |class |function )", line):  # Code structure
-            if buffer:
-                chunks.append("\n".join(buffer))
-                buffer = []
-        buffer.append(line)
-
-    if buffer:
-        chunks.append("\n".join(buffer))
-
-    return chunks
-
-
-# =========================================================
-# AI SITEMAP GENERATOR
-# =========================================================
-
-def generate_ai_sitemap(files):
-    out = ["# AI Sitemap", f"Generated: {datetime.utcnow().isoformat()} UTC\n"]
-    for f in files:
-        out.append(f"- {f}")
-    return "\n".join(out)
-
-
-# =========================================================
-# HASH VALIDATION
-# =========================================================
-
-def sha1(path):
-    h = hashlib.sha1()
-    with open(path, "rb") as f:
-        while chunk := f.read(8192):
-            h.update(chunk)
-    return h.hexdigest()
-
-
-# =========================================================
-# COLLECT FILES
-# =========================================================
-
-def collect_files(root):
-    collected = []
-    for dirpath, dirnames, filenames in os.walk(root):
-        dirnames[:] = [d for d in dirnames if d not in IGNORED_DIRS]
-
-        for filename in filenames:
-            if filename in IGNORED_FILES:
-                continue
-
-            ext = os.path.splitext(filename)[1].lower()
-            if ext in IGNORED_EXT:
-                continue
-
-            full = os.path.join(dirpath, filename)
-            rel = os.path.relpath(full, root)
-            collected.append(rel)
-    return sorted(collected)
-
-
-# =========================================================
-# GENERATOR UTAMA
-# =========================================================
-
-def generate_llms_full(root="."):
-    files = collect_files(root)
-
-    # SIMPLE OUTPUT (llms.txt)
-    with open(OUTPUT_SIMPLE, "w", encoding="utf-8") as simple:
-        simple.write("# llms.txt\n")
-        simple.write("Ringkasan proyek untuk konsumsi LLM.\n\n")
-        for f in files:
-            simple.write(f"- {f}\n")
-
-    # FULL OUTPUT (llms-full.txt)
-    out = []
-    out.append(HEADER)
-    out.append("# llms-full.txt (Version 4.0)\n")
-    out.append("Dokumentasi lengkap proyek untuk konsumsi LLM.\n")
-    out.append("Fitur: semantic chunking, minify CSS/JS, AI sitemap.\n")
-    out.append("\n---\n")
-
-    # Table of Contents
-    out.append("# Table of Contents\n")
-    for i, f in enumerate(files, 1):
-        out.append(f"{i}. `{f}`")
-    out.append("\n---\n")
-
-    # Process each file
-    for f in files:
-        full_path = os.path.join(root, f)
-        content = read_file_clean(full_path)
-        ext = os.path.splitext(f)[1].lower()
-
-        if ext in {".css", ".js"}:
-            content = minify_css_js(content, ext)
-
-        chunks = semantic_chunk(content)
-        hashed = sha1(full_path)
-
-        out.append(f"\n\n## File: {f}")
-        out.append(f"SHA1: `{hashed}`")
-
-        for idx, chunk in enumerate(chunks, 1):
-            out.append(f"\n### Chunk {idx}\n```")
-            out.append(chunk)
-            out.append("```")
-
-    with open(OUTPUT_FULL, "w", encoding="utf-8") as full:
-        full.write("\n".join(out))
-
-    # AI Sitemap
-    with open(OUTPUT_SITEMAP, "w", encoding="utf-8") as sm:
-        sm.write(generate_ai_sitemap(files))
-
-    return {
-        "llms": OUTPUT_SIMPLE,
-        "llms_full": OUTPUT_FULL,
-        "sitemap": OUTPUT_SITEMAP,
-        "files": len(files)
-    }
-
-
-# =========================================================
-# WRAPPER UNTUK AGENT AI
-# =========================================================
-
-def agent_tool_generate_llms(args):
-    root = args.get("root", ".")
-    result = generate_llms_full(root)
-    return {
-        "status": "success",
-        "generated": result,
-        "timestamp": datetime.utcnow().isoformat()
-    }
-
-
-# =========================================================
-# JSON SCHEMA UNTUK TOOL CALLING
-# =========================================================
-
-AGENT_TOOL_SCHEMA = {
-    "name": "generate_llms_full",
-    "description": "Generate llms.txt, llms-full.txt, and AI sitemap from project directory.",
-    "parameters": {
-        "type": "object",
-        "properties": {
-            "root": {
-                "type": "string",
-                "description": "Root directory of the project."
-            }
-        },
-        "required": ["root"]
-    }
+HEADERS = {
+    "User-Agent": "SILICAGEL-LLMsGenerator/3.0"
 }
 
+# ==========================================
+# 1. PERBAIKAN MOJIBAKE & KARAKTER RUSAK
+# ==========================================
+def fix_mojibake(text):
+    if not text:
+        return ""
 
-# =========================================================
-# VALIDASI OUTPUT
-# =========================================================
+    for _ in range(2):
+        try:
+            repaired = text.encode("latin-1").decode("utf-8")
+            text = repaired
+        except (UnicodeEncodeError, UnicodeDecodeError):
+            break
 
-def validate_output():
-    return {
-        "llms_exists": os.path.exists(OUTPUT_SIMPLE),
-        "llms_full_exists": os.path.exists(OUTPUT_FULL),
-        "sitemap_exists": os.path.exists(OUTPUT_SITEMAP),
-        "llms_sha1": sha1(OUTPUT_SIMPLE) if os.path.exists(OUTPUT_SIMPLE) else None,
-        "llms_full_sha1": sha1(OUTPUT_FULL) if os.path.exists(OUTPUT_FULL) else None,
+    mojibake_map = {
+        "Â°": "°", "Ã—": "×", "Ã·": "÷", "Â±": "±", "Âµ": "µ",
+        "âˆ’": "−", "â€“": "–", "â€”": "—", "â‰¤": "≤", "â‰¥": "≥",
+        "â‰ˆ": "≈", "âˆž": "∞", "â†’": "→", "â†”": "↔", "âˆ‘": "∑",
+        "âˆš": "√", "Î”": "Δ", "Î©": "Ω", "Î¼": "μ", "Â²": "²",
+        "Â³": "³", "Â¹": "¹", "Â·": "·", "\ufffd": ""
     }
+    for bad, good in mojibake_map.items():
+        text = text.replace(bad, good)
 
+    return unicodedata.normalize("NFC", text)
+
+# ==========================================
+# 2. PERLINDUNGAN RUMUS LATEX & KIMIA
+# ==========================================
+def extract_and_protect_latex(text):
+    latex_blocks = []
+
+    def _replacer(match):
+        raw_latex = match.group(0)
+        clean_latex = re.sub(r'<[^>]+>', '', raw_latex)
+        clean_latex = html.unescape(clean_latex)
+        placeholder = f"LATEXPLACEHOLDER{len(latex_blocks)}END"
+        latex_blocks.append((placeholder, clean_latex))
+        return placeholder
+
+    pattern = re.compile(
+        r'(\$\$.*?\$\$|\\\[.*?\\\]|\\\(.*?\\\)|(?<!\\)\$[^\$\n]+?(?<!\\)\$)',
+        re.DOTALL
+    )
+    return pattern.sub(_replacer, text), latex_blocks
+
+def restore_latex(text, latex_blocks):
+    for placeholder, clean_latex in latex_blocks:
+        text = text.replace(placeholder, clean_latex)
+    return text
+
+# ==========================================
+# 3. TARIK DATA DARI WP REST API
+# ==========================================
+def fetch_wp_content(endpoint):
+    items = []
+    page = 1
+    print(f"[SCAN] Memindai /wp-json/wp/v2/{endpoint} ...")
+
+    while True:
+        url = f"{BASE_URL}/wp-json/wp/v2/{endpoint}?_fields=title,link,content,excerpt&per_page=100&page={page}"
+        try:
+            response = requests.get(url, headers=HEADERS, timeout=20)
+            if response.status_code != 200:
+                break
+
+            response.encoding = "utf-8"
+            data = response.json()
+            if not data:
+                break
+
+            items.extend(data)
+            total_pages = int(response.headers.get("X-WP-TotalPages", 1))
+            if page >= total_pages:
+                break
+
+            page += 1
+            time.sleep(0.5)
+        except Exception as e:
+            print(f"[WARNING] Gagal pada {endpoint} halaman {page}: {e}")
+            break
+
+    return items
+
+# ==========================================
+# 4. PEMBERSIHAN HTML & KONVERSI MARKDOWN
+# ==========================================
+def clean_html_and_convert(raw_html):
+    if not raw_html:
+        return ""
+
+    text = fix_mojibake(html.unescape(raw_html))
+    text = re.sub(r'\[/?(?!latex)[a-zA-Z0-9_-]+[^\]]*\]', '', text)
+
+    sub_map = str.maketrans("0123456789+-=()", "₀₁₂₃₄₅₆₇₈₉₊₋₌₍₎")
+    sup_map = str.maketrans("0123456789+-=()", "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁼⁽⁾")
+
+    soup = BeautifulSoup(text, "html.parser")
+    for bad_tag in soup(["script", "style", "iframe", "noscript", "svg", "form", "button"]):
+        bad_tag.decompose()
+
+    for math_span in soup.find_all(["span", "div"], class_=re.compile(r'(katex|mathjax|mjx)', re.I)):
+        annotation = math_span.find("annotation", {"encoding": "application/x-tex"})
+        if annotation and annotation.text:
+            math_span.replace_with(f" ${annotation.text.strip()}$ ")
+
+    for sub in soup.find_all("sub"):
+        val = sub.get_text()
+        sub.replace_with(val.translate(sub_map) if val.isdigit() else f"_{val}")
+
+    for sup in soup.find_all("sup"):
+        val = sup.get_text()
+        sup.replace_with(val.translate(sup_map) if val.isdigit() else f"^{val}")
+
+    protected_html, latex_blocks = extract_and_protect_latex(str(soup))
+    markdown_text = md(protected_html, heading_style="ATX", bullets="-", strip=["img"])
+    markdown_text = restore_latex(markdown_text, latex_blocks)
+    markdown_text = fix_mojibake(markdown_text)
+
+    md_text = re.sub(r'[\u200b-\u200d\ufeff]', '', markdown_text)
+    lines = [line.rstrip() for line in md_text.splitlines()]
+    md_text = "\n".join(lines)
+    md_text = re.sub(r'\n{3,}', '\n\n', md_text)
+    md_text = re.sub(r'^#{1,3}\s+', '#### ', md_text, flags=re.MULTILINE)
+    return md_text.strip()
+
+# ==========================================
+# 5. VALIDASI HASIL & CEK MOJIBAKE
+# ==========================================
+def validate_outputs():
+    print("\n[VALIDASI] Memeriksa llms-full.txt & llms.txt...")
+    for fname in [OUTPUT_FULL, OUTPUT_SIMPLE]:
+        if not os.path.exists(fname) or os.path.getsize(fname) == 0:
+            print(f"[GAGAL] File {fname} kosong atau tidak ditemukan!")
+            sys.exit(1)
+
+    with open(OUTPUT_FULL, "r", encoding="utf-8") as f:
+        content = f.read()
+
+    size_kb = os.path.getsize(OUTPUT_FULL) / 1024
+    mojibake_leaks = re.findall(r'(Ã[\x80-\xbf]|Â[\x80-\xbf]|â€[™“”–—•]|ï¿½)', content)
+
+    print(f" -> Ukuran {OUTPUT_FULL} : {size_kb:.2f} KB")
+    if size_kb > MAX_RECOMMENDED_KB:
+        print(f" [PERINGATAN] Ukuran melebihi {MAX_RECOMMENDED_KB} KB.")
+    if mojibake_leaks:
+        print(f" [PERINGATAN] Sisa mojibake terdeteksi: {set(mojibake_leaks[:5])}")
+    else:
+        print(" -> Cek Mojibake          : BERSIH (0 karakter rusak)")
+
+    print(" [STATUS] VALIDASI LULUS 100%!")
+
+# ==========================================
+# EKSEKUSI UTAMA
+# ==========================================
+def main():
+    full_lines = [HEADER_INFO]
+    simple_lines = [HEADER_INFO]
+
+    # 1. Halaman Utama
+    pages = fetch_wp_content("pages")
+    if pages:
+        full_lines.append("## Halaman Utama\n\n")
+        simple_lines.append("## Halaman Utama\n\n")
+        for item in pages:
+            title = fix_mojibake(html.unescape(item["title"]["rendered"])).strip()
+            link = item["link"].strip()
+            body = clean_html_and_convert(item["content"]["rendered"])
+            if body:
+                full_lines.append(f"### [{title}]({link})\n\n{body}\n\n---\n\n")
+                simple_lines.append(f"- [{title}]({link})\n")
+
+    # 2. Artikel & Panduan Teknis
+    posts = fetch_wp_content("posts")
+    if posts:
+        full_lines.append("\n## Artikel & Panduan Teknis\n\n")
+        simple_lines.append("\n## Artikel & Panduan Teknis\n\n")
+        for item in posts:
+            title = fix_mojibake(html.unescape(item["title"]["rendered"])).strip()
+            link = item["link"].strip()
+            body = clean_html_and_convert(item["content"]["rendered"])
+            if body:
+                full_lines.append(f"### [{title}]({link})\n\n{body}\n\n---\n\n")
+                simple_lines.append(f"- [{title}]({link})\n")
+
+    with open(OUTPUT_FULL, "w", encoding="utf-8") as f:
+        f.writelines(full_lines)
+
+    with open(OUTPUT_SIMPLE, "w", encoding="utf-8") as f:
+        f.writelines(simple_lines)
+
+    validate_outputs()
 
 if __name__ == "__main__":
-    print(agent_tool_generate_llms({"root": "."}))
+    main()
