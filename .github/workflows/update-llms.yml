@@ -1,36 +1,24 @@
-name: Generate LLMS TXT
+name: LLMS Generator
 
 on:
   push:
-    branches:
-      - main
-  workflow_dispatch:
+    branches: [ "main" ]
 
 jobs:
-  generate-llms:
+  build:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
-          node-version: 20
-          cache: npm
+          node-version: 24
 
-      - name: Install dependencies
-        run: npm install
+      - run: npm install
+      - run: node generate-llms.js
 
-      - name: Run LLMS generator
-        run: npm run generate-llms
-
-      - name: Debug — list files
-        run: ls -R .
-
-      - name: Upload llms-full.txt
-        uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v4
         with:
           name: llms-full
           path: llms-full.txt
