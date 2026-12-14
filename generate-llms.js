@@ -1,12 +1,10 @@
 import fs from "fs";
-import fetch from "node-fetch";
 import cheerio from "cheerio";
 
 const BASE = "https://silicagel.id";
 
-// fallback ringkas jika halaman tidak punya meta description
-function fallbackDescription(url) {
-  return "Informasi singkat mengenai silica gel, desiccant, dan solusi pengendalian kelembapan untuk industri dan pengiriman.";
+function fallbackDescription() {
+  return "Informasi singkat mengenai silica gel, desiccant, dan solusi pengendalian kelembapan.";
 }
 
 async function fetchPage(url) {
@@ -16,13 +14,23 @@ async function fetchPage(url) {
     const $ = cheerio.load(html);
 
     const title = $("title").text().trim();
-    let heading = $("h1").first().text().trim() || $("h2").first().text().trim() || title;
+    let heading =
+      $("h1").first().text().trim() ||
+      $("h2").first().text().trim() ||
+      title;
 
-    const desc = $('meta[name="description"]').attr("content") || fallbackDescription(url);
+    const desc =
+      $('meta[name="description"]').attr("content") ||
+      fallbackDescription();
 
     return { url, title, heading, desc };
   } catch (err) {
-    return { url, title: "Halaman", heading: "Halaman", desc: fallbackDescription(url) };
+    return {
+      url,
+      title: "Halaman",
+      heading: "Halaman",
+      desc: fallbackDescription()
+    };
   }
 }
 
@@ -59,7 +67,7 @@ Judul fallback (title): ${data.title}
   }
 
   fs.writeFileSync("llms-full.txt", output.trim());
-  console.log("✔ llms-full.txt generated with short descriptions.");
+  console.log("✔ llms-full.txt generated successfully.");
 }
 
 main();
