@@ -1,9 +1,7 @@
 import fs from "fs";
 
-const content = {
-  generatedAt: new Date().toISOString(),
-  message: "LLMS file updated"
-};
+const content = `Generated LLMS file at ${new Date().toISOString()}`;
 
-fs.writeFileSync("llms-full.json", JSON.stringify(content, null, 2));
-console.log("LLMS file updated.");
+fs.writeFileSync("llms-full.txt", content);
+
+console.log("LLMS TXT file updated.");
