@@ -20,18 +20,18 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Setup Python
+      - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          python-version: "3.11"
 
-      - name: Install dependencies ringan
+      - name: Install dependencies
         run: |
-          pip install requests markdownify beautifulsoup4
+          python -m pip install --upgrade pip
+          pip install requests beautifulsoup4 trafilatura
 
-      - name: Generate dan Validasi llms-full.txt & llms.txt
-        run: |
-          python generate_llms.py
+      - name: Generate llms.txt & llms-full.txt
+        run: python generate_llms.py
 
       - name: Upload Artifact (Cadangan)
         uses: actions/upload-artifact@v4
