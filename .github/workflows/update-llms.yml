@@ -15,7 +15,8 @@ jobs:
         with:
           node-version: 24
 
-      - run: npm install
+      - run: npm install        # ← cheerio ter-install di sini
+
       - run: node generate-llms.js
 
       - uses: actions/upload-artifact@v4
