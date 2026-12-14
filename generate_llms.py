@@ -23,6 +23,19 @@ GLOBAL_ENTITY_HEADER = """## Identitas Bisnis & Entitas
 - **Produk Utama:** Silica Gel Food Grade, Silica Gel Industri, Zeolit Alam Terkalsinasi (CAS 12173-10-3), Container Desiccant MASTERDRY, Magic Dry
 """
 
+# Hanya 8 URL ini yang blok JSON-LD-nya diambil & dicetak ke llms-full.txt
+JSON_LD_WHITELIST = {
+    "https://silicagel.id/",
+    "https://silicagel.id/kalkulator-silica-gel-dan-desiccant/",
+    "https://silicagel.id/container-desiccant/",
+    "https://silicagel.id/silica-gel-white/",
+    "https://silicagel.id/silica-gel-natural/",
+    "https://silicagel.id/silica-gel-flowers/",
+    "https://silicagel.id/silica-gel-blue/",
+    "https://silicagel.id/silica-gel-oxyfree/",
+    "https://silicagel.id/masterdry-desiccant/",
+}
+
 # Kata kunci URL/judul untuk mendeteksi halaman Legal
 LEGAL_KEYWORDS = (
     "privacy-policy",
@@ -44,11 +57,20 @@ BOILERPLATE_PATTERNS = [
 ]
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (compatible; LLMsTxtGenerator/5.1; +https://silicagel.id)"
+    "User-Agent": "Mozilla/5.0 (compatible; LLMsTxtGenerator/5.2; +https://silicagel.id)"
 }
 
 
-# ================= SUMBER DATA INTERNAL (TIDAK DICETAK KE OUTPUT) =================
+# ================= FUNGSI BANTU & SUMBER DATA INTERNAL =================
+def normalize_url(url: str) -> str:
+    """Menyamakan format trailing slash URL agar pencocokan konsisten."""
+    if not url:
+        return ""
+    parsed = urlparse(url.strip())
+    path = parsed.path if parsed.path.endswith("/") else f"{parsed.path}/"
+    return f"{parsed.scheme}://{parsed.netloc}{path}"
+
+
 def fetch_sitemap_urls(sitemap_url: str) -> list[str]:
     """Mengambil daftar URL aktif dari sitemap XML."""
     resp = requests.get(sitemap_url, headers=HEADERS, timeout=20)
@@ -108,16 +130,14 @@ def fetch_wp_rest_index() -> dict[str, dict]:
 
 def inspect_html_internal(html: str, base_url: str) -> dict:
     """
-    Sumber data internal (HTML scraping, meta/JSON-LD, heading, link & duplikasi).
-    Dipakai hanya untuk pembersihan/validasi internal; detailnya TIDAK dicetak ke file output.
+    Sumber data internal (HTML scraping, meta tags, heading & internal links).
+    Dipakai hanya untuk pembersihan/validasi internal; detailnya TIDAK dicetak ke output.
     """
     soup = BeautifulSoup(html, "html.parser")
 
-    # Meta tags & JSON-LD (diambil hanya untuk metadata dasar, tidak di-dump ulang per halaman)
     meta_desc_tag = soup.find("meta", attrs={"name": "description"})
     meta_desc = (meta_desc_tag.get("content") or "").strip() if meta_desc_tag else ""
 
-    # Heading hierarchy & internal links (untuk validasi internal saja)
     headings = [h.get_text(" ", strip=True) for h in soup.find_all(["h1", "h2", "h3"])]
     links = [
         a.get("href").strip()
@@ -131,6 +151,17 @@ def inspect_html_internal(html: str, base_url: str) -> dict:
         "links": links,
         "base_url": base_url,
     }
+
+
+def extract_json_ld_blocks(html: str) -> list[str]:
+    """Mengambil blok JSON-LD asli dari HTML halaman."""
+    soup = BeautifulSoup(html, "html.parser")
+    blocks = []
+    for script in soup.find_all("script", attrs={"type": "application/ld+json"}):
+        raw = (script.string or script.get_text() or "").strip()
+        if raw:
+            blocks.append(raw)
+    return blocks
 
 
 def is_legal_page(url: str, title: str = "") -> bool:
@@ -149,16 +180,22 @@ def clean_boilerplate(text: str) -> str:
 
 
 def extract_page(url: str, wp_index: dict[str, dict]) -> dict | None:
-    """Mengambil konten bersih per halaman tanpa mencetak detail audit/JSON-LD."""
+    """Mengambil konten bersih per halaman serta JSON-LD khusus URL whitelist."""
     downloaded = trafilatura.fetch_url(url)
     wp_item = wp_index.get(url.rstrip("/"))
 
     title = ""
     raw_text = ""
     meta_desc = ""
+    json_ld_blocks = []
 
     if downloaded:
-        _ = inspect_html_internal(downloaded, url)
+        info = inspect_html_internal(downloaded, url)
+        meta_desc = info.get("meta_description", "")
+
+        if normalize_url(url) in JSON_LD_WHITELIST:
+            json_ld_blocks = extract_json_ld_blocks(downloaded)
+
         result = trafilatura.bare_extraction(
             downloaded,
             url=url,
@@ -193,6 +230,7 @@ def extract_page(url: str, wp_index: dict[str, dict]) -> dict | None:
         "title": title,
         "summary": summary,
         "content": clean_text,
+        "json_ld": json_ld_blocks,
         "is_legal": is_legal_page(url, title),
     }
 
@@ -262,7 +300,7 @@ def generate_files():
     with open("llms.txt", "w", encoding="utf-8") as f:
         f.write("\n".join(llms_lines).strip() + "\n")
 
-    # 2. Tulis llms-full.txt (Lengkap, tanpa detail sumber/audit & tanpa JSON-LD berulang)
+    # 2. Tulis llms-full.txt (Lengkap, JSON-LD hanya di 8 URL whitelist, #Legal ringkas)
     full_lines = [
         f"# {SITE_NAME}",
         "",
@@ -283,6 +321,12 @@ def generate_files():
             full_lines.append(f"### {item['title']}")
             full_lines.append(f"URL: {item['url']}")
             full_lines.append("")
+            if item.get("json_ld"):
+                for ld in item["json_ld"]:
+                    full_lines.append("```json")
+                    full_lines.append(ld)
+                    full_lines.append("```")
+                    full_lines.append("")
             if item["content"]:
                 full_lines.append(item["content"])
                 full_lines.append("")
