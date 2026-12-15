@@ -1,9 +1,17 @@
+import os
 import re
+import json
 import xml.etree.ElementTree as ET
 from urllib.parse import urlparse
 from bs4 import BeautifulSoup
 import requests
 import trafilatura
+import ftfy
+from dotenv import load_dotenv
+from google import genai
+
+# Memuat .env jika dijalankan di komputer lokal
+load_dotenv()
 
 # ================= KONFIGURASI =================
 BASE_URL = "https://silicagel.id"
@@ -14,8 +22,12 @@ SITE_SUMMARY = (
     "Produsen dan distributor silica gel, desiccant food-grade & industri, "
     "zeolit alam terkalsinasi, serta container desiccant di Surabaya, Jawa Timur."
 )
+GEMINI_MODEL = "gemini-3.5-flash-lite"
 
-# Identitas entitas global (ditulis 1x saja di bagian atas llms-full.txt)
+# Inisialisasi Gemini Client jika API key tersedia
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
+gemini_client = genai.Client(api_key=GEMINI_API_KEY) if GEMINI_API_KEY else None
+
 GLOBAL_ENTITY_HEADER = """## Identitas Bisnis & Entitas
 - **Nama Perusahaan:** CV. Desiccanto
 - **Brand / Platform:** SILICAGEL.ID (Toko Silica Gel Surabaya)
@@ -23,7 +35,6 @@ GLOBAL_ENTITY_HEADER = """## Identitas Bisnis & Entitas
 - **Produk Utama:** Silica Gel Food Grade, Silica Gel Industri, Zeolit Alam Terkalsinasi (CAS 12173-10-3), Container Desiccant MASTERDRY, Magic Dry
 """
 
-# Hanya 8 URL ini yang blok JSON-LD-nya diambil & dicetak ke llms-full.txt
 JSON_LD_WHITELIST = {
     "https://silicagel.id/",
     "https://silicagel.id/kalkulator-silica-gel-dan-desiccant/",
@@ -36,7 +47,6 @@ JSON_LD_WHITELIST = {
     "https://silicagel.id/masterdry-desiccant/",
 }
 
-# Kata kunci URL/judul untuk mendeteksi halaman Legal
 LEGAL_KEYWORDS = (
     "privacy-policy",
     "kebijakan-privasi",
@@ -48,7 +58,6 @@ LEGAL_KEYWORDS = (
     "penafian",
 )
 
-# Pola teks boilerplate / navigasi berulang yang ingin dibersihkan dari akhir artikel
 BOILERPLATE_PATTERNS = [
     r"(?is)\n+#+\s*Artikel Terbaru.*$",
     r"(?is)\n+Artikel Terbaru\s*\n.*$",
@@ -57,13 +66,96 @@ BOILERPLATE_PATTERNS = [
 ]
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (compatible; LLMsTxtGenerator/5.2; +https://silicagel.id)"
+    "User-Agent": "Mozilla/5.0 (compatible; LLMsTxtGenerator/6.0; +https://silicagel.id)"
 }
+
+
+# ================= FUNGSI AUTO-HEAL (MOJIBAKE, JSON-LD, DUPLIKAT) =================
+def heal_mojibake(text: str) -> str:
+    """Memulihkan karakter encoding rusak (mojibake) menjadi UTF-8 bersih."""
+    if not text:
+        return ""
+    return ftfy.fix_text(text)
+
+
+def validate_and_heal_json_ld(raw_json: str, url: str) -> str:
+    """Memvalidasi sintaks JSON-LD; jika rusak, otomatis diperbaiki oleh Gemini."""
+    cleaned_raw = heal_mojibake(raw_json).strip()
+    try:
+        parsed = json.loads(cleaned_raw)
+        return json.dumps(parsed, ensure_ascii=False, indent=2)
+    except json.JSONDecodeError as err:
+        print(f"   [!] JSON-LD rusak terdeteksi pada {url} ({err}). Memperbaiki via Gemini...")
+        if not gemini_client:
+            return cleaned_raw
+        try:
+            prompt = (
+                "Perbaiki sintaks JSON-LD berikut agar menjadi JSON yang 100% valid tanpa mengubah nilai/data aslinya. "
+                "Kembalikan HANYA kode JSON mentah tanpa markdown ```json atau penjelasan tambahan:\n\n"
+                f"{cleaned_raw}"
+            )
+            res = gemini_client.models.generate_content(model=GEMINI_MODEL, contents=prompt)
+            fixed = res.text.strip()
+            fixed = re.sub(r"^```(?:json)?\s*|\s*```$", "", fixed, flags=re.IGNORECASE).strip()
+            parsed = json.loads(fixed)
+            print("   [+] JSON-LD berhasil dipulihkan!")
+            return json.dumps(parsed, ensure_ascii=False, indent=2)
+        except Exception as e:
+            print(f"   [x] Gagal memulihkan JSON-LD via Gemini: {e}")
+            return cleaned_raw
+
+
+def has_duplicate_sentences(text: str) -> bool:
+    """Mendeteksi apakah terdapat kalimat/paragraf yang berulang dalam satu halaman."""
+    lines = [line.strip() for line in text.split("\n") if len(line.strip()) > 35]
+    seen = set()
+    for line in lines:
+        norm = re.sub(r"\W+", "", line.lower())
+        if norm in seen:
+            return True
+        seen.add(norm)
+    return False
+
+
+def deduplicate_and_heal_text(text: str, url: str) -> str:
+    """Membersihkan mojibake, baris duplikat langsung, dan memperbaiki pengulangan via Gemini jika perlu."""
+    text = heal_mojibake(text)
+
+    lines = text.split("\n")
+    unique_lines = []
+    seen_lines = set()
+    for line in lines:
+        stripped = line.strip()
+        if len(stripped) > 35:
+            norm = re.sub(r"\W+", "", stripped.lower())
+            if norm in seen_lines:
+                continue
+            seen_lines.add(norm)
+        unique_lines.append(line)
+    text = "\n".join(unique_lines)
+
+    if gemini_client and has_duplicate_sentences(text):
+        print(f"   [!] Kalimat berulang terdeteksi di {url}. Membersihkan via Gemini...")
+        try:
+            prompt = (
+                "Bersihkan teks artikel berikut dari kalimat duplikat/berulang serta sisa karakter rusak (mojibake). "
+                "JANGAN mengubah fakta teknis, angka, spesifikasi produk, maupun struktur paragraf penting. "
+                "Kembalikan langsung teks bersihnya saja:\n\n"
+                f"{text}"
+            )
+            res = gemini_client.models.generate_content(model=GEMINI_MODEL, contents=prompt)
+            healed = heal_mojibake(res.text.strip())
+            if len(healed) >= len(text) * 0.6:
+                print("   [+] Teks berhasil dibersihkan oleh Gemini!")
+                return healed
+        except Exception as e:
+            print(f"   [x] Gagal memanggil Gemini untuk teks: {e}")
+
+    return text
 
 
 # ================= FUNGSI BANTU & SUMBER DATA INTERNAL =================
 def normalize_url(url: str) -> str:
-    """Menyamakan format trailing slash URL agar pencocokan konsisten."""
     if not url:
         return ""
     parsed = urlparse(url.strip())
@@ -72,7 +164,6 @@ def normalize_url(url: str) -> str:
 
 
 def fetch_sitemap_urls(sitemap_url: str) -> list[str]:
-    """Mengambil daftar URL aktif dari sitemap XML."""
     resp = requests.get(sitemap_url, headers=HEADERS, timeout=20)
     resp.raise_for_status()
     root = ET.fromstring(resp.content)
@@ -95,7 +186,6 @@ def fetch_sitemap_urls(sitemap_url: str) -> list[str]:
 
 
 def fetch_wp_rest_index() -> dict[str, dict]:
-    """Sumber data internal dari WP REST API (fallback judul/konten jika diperlukan)."""
     index = {}
     for endpoint in ("posts", "pages"):
         page = 1
@@ -116,8 +206,8 @@ def fetch_wp_rest_index() -> dict[str, dict]:
                     link = (item.get("link") or "").rstrip("/")
                     title_html = (item.get("title") or {}).get("rendered") or ""
                     content_html = (item.get("content") or {}).get("rendered") or ""
-                    title = BeautifulSoup(title_html, "html.parser").get_text(" ", strip=True)
-                    content_text = BeautifulSoup(content_html, "html.parser").get_text("\n", strip=True)
+                    title = heal_mojibake(BeautifulSoup(title_html, "html.parser").get_text(" ", strip=True))
+                    content_text = heal_mojibake(BeautifulSoup(content_html, "html.parser").get_text("\n", strip=True))
                     if link:
                         index[link] = {"title": title, "content": content_text}
                 if len(items) < 100:
@@ -129,22 +219,15 @@ def fetch_wp_rest_index() -> dict[str, dict]:
 
 
 def inspect_html_internal(html: str, base_url: str) -> dict:
-    """
-    Sumber data internal (HTML scraping, meta tags, heading & internal links).
-    Dipakai hanya untuk pembersihan/validasi internal; detailnya TIDAK dicetak ke output.
-    """
     soup = BeautifulSoup(html, "html.parser")
-
     meta_desc_tag = soup.find("meta", attrs={"name": "description"})
-    meta_desc = (meta_desc_tag.get("content") or "").strip() if meta_desc_tag else ""
-
-    headings = [h.get_text(" ", strip=True) for h in soup.find_all(["h1", "h2", "h3"])]
+    meta_desc = heal_mojibake((meta_desc_tag.get("content") or "").strip()) if meta_desc_tag else ""
+    headings = [heal_mojibake(h.get_text(" ", strip=True)) for h in soup.find_all(["h1", "h2", "h3"])]
     links = [
         a.get("href").strip()
         for a in soup.find_all("a", href=True)
         if a.get("href").strip().startswith(("http://", "https://"))
     ]
-
     return {
         "meta_description": meta_desc,
         "headings": headings,
@@ -153,25 +236,23 @@ def inspect_html_internal(html: str, base_url: str) -> dict:
     }
 
 
-def extract_json_ld_blocks(html: str) -> list[str]:
-    """Mengambil blok JSON-LD asli dari HTML halaman."""
+def extract_json_ld_blocks(html: str, url: str) -> list[str]:
     soup = BeautifulSoup(html, "html.parser")
     blocks = []
     for script in soup.find_all("script", attrs={"type": "application/ld+json"}):
         raw = (script.string or script.get_text() or "").strip()
         if raw:
-            blocks.append(raw)
+            healed_json = validate_and_heal_json_ld(raw, url)
+            blocks.append(healed_json)
     return blocks
 
 
 def is_legal_page(url: str, title: str = "") -> bool:
-    """Mendeteksi apakah URL/judul termasuk halaman legal."""
     target = f"{urlparse(url).path.lower()} {title.lower()}"
     return any(kw in target for kw in LEGAL_KEYWORDS)
 
 
 def clean_boilerplate(text: str) -> str:
-    """Menghapus blok navigasi/artikel terbaru berulang dan merapikan spasi."""
     cleaned = text.strip()
     for pattern in BOILERPLATE_PATTERNS:
         cleaned = re.sub(pattern, "", cleaned)
@@ -180,7 +261,6 @@ def clean_boilerplate(text: str) -> str:
 
 
 def extract_page(url: str, wp_index: dict[str, dict]) -> dict | None:
-    """Mengambil konten bersih per halaman serta JSON-LD khusus URL whitelist."""
     downloaded = trafilatura.fetch_url(url)
     wp_item = wp_index.get(url.rstrip("/"))
 
@@ -190,11 +270,12 @@ def extract_page(url: str, wp_index: dict[str, dict]) -> dict | None:
     json_ld_blocks = []
 
     if downloaded:
+        downloaded = heal_mojibake(downloaded)
         info = inspect_html_internal(downloaded, url)
         meta_desc = info.get("meta_description", "")
 
         if normalize_url(url) in JSON_LD_WHITELIST:
-            json_ld_blocks = extract_json_ld_blocks(downloaded)
+            json_ld_blocks = extract_json_ld_blocks(downloaded, url)
 
         result = trafilatura.bare_extraction(
             downloaded,
@@ -206,7 +287,7 @@ def extract_page(url: str, wp_index: dict[str, dict]) -> dict | None:
         )
         if result:
             data = result.as_dict() if hasattr(result, "as_dict") else result
-            title = (data.get("title") or "").strip()
+            title = heal_mojibake((data.get("title") or "").strip())
             raw_text = (data.get("text") or "").strip()
 
     if not title and wp_item:
@@ -219,6 +300,9 @@ def extract_page(url: str, wp_index: dict[str, dict]) -> dict | None:
         title = slug.replace("-", " ").title() or SITE_NAME
 
     clean_text = clean_boilerplate(raw_text)
+    if clean_text:
+        clean_text = deduplicate_and_heal_text(clean_text, url)
+
     if not clean_text and not is_legal_page(url, title):
         return None
 
@@ -236,7 +320,6 @@ def extract_page(url: str, wp_index: dict[str, dict]) -> dict | None:
 
 
 def classify_group(url: str) -> str:
-    """Mengelompokkan URL ke grup utama atau panduan/artikel."""
     path = urlparse(url).path.lower().strip("/")
     if path == "" or any(k in path for k in ("produk", "product", "shop", "katalog", "tentang", "kontak", "kalkulator")):
         return "Utama & Produk"
@@ -246,6 +329,11 @@ def classify_group(url: str) -> str:
 # ================= GENERATOR FILE =================
 def generate_files():
     print(f"Mengambil daftar URL dari {SITEMAP_INDEX_URL}...")
+    if gemini_client:
+        print(f"Mode Auto-Heal AI Aktif (Model: {GEMINI_MODEL})")
+    else:
+        print("Mode Auto-Heal Lokal Aktif (GEMINI_API_KEY tidak ditemukan)")
+
     urls = fetch_sitemap_urls(SITEMAP_INDEX_URL)
     wp_index = fetch_wp_rest_index()
 
@@ -262,7 +350,6 @@ def generate_files():
         if not page:
             continue
 
-        # Deduplikasi konten identik secara internal tanpa mencetak log duplikasi ke file
         content_key = re.sub(r"\W+", "", page["content"].lower())[:1000]
         if content_key and content_key in seen_contents and not page["is_legal"]:
             continue
@@ -274,7 +361,7 @@ def generate_files():
         else:
             grouped_pages[classify_group(url)].append(page)
 
-    # 1. Tulis llms.txt (Ringkas)
+    # 1. Tulis llms.txt
     llms_lines = [
         f"# {SITE_NAME}",
         "",
@@ -298,9 +385,9 @@ def generate_files():
         llms_lines.append("")
 
     with open("llms.txt", "w", encoding="utf-8") as f:
-        f.write("\n".join(llms_lines).strip() + "\n")
+        f.write(heal_mojibake("\n".join(llms_lines).strip() + "\n"))
 
-    # 2. Tulis llms-full.txt (Lengkap, JSON-LD hanya di 8 URL whitelist, #Legal ringkas)
+    # 2. Tulis llms-full.txt
     full_lines = [
         f"# {SITE_NAME}",
         "",
@@ -341,9 +428,9 @@ def generate_files():
         full_lines.append("")
 
     with open("llms-full.txt", "w", encoding="utf-8") as f:
-        f.write("\n".join(full_lines).strip() + "\n")
+        f.write(heal_mojibake("\n".join(full_lines).strip() + "\n"))
 
-    print("Selesai! File 'llms.txt' dan 'llms-full.txt' berhasil dibuat.")
+    print("Selesai! File 'llms.txt' dan 'llms-full.txt' berhasil dibuat & dibersihkan.")
 
 
 if __name__ == "__main__":
