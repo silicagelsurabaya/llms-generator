@@ -7,8 +7,10 @@ from bs4 import BeautifulSoup
 import requests
 import trafilatura
 import ftfy
+from json_repair import repair_json
 from dotenv import load_dotenv
 from google import genai
+from google.genai import types
 
 # Memuat .env jika dijalankan di komputer lokal
 load_dotenv()
@@ -66,11 +68,11 @@ BOILERPLATE_PATTERNS = [
 ]
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (compatible; LLMsTxtGenerator/6.0; +https://silicagel.id)"
+    "User-Agent": "Mozilla/5.0 (compatible; LLMsTxtGenerator/6.1; +https://silicagel.id)"
 }
 
 
-# ================= FUNGSI AUTO-HEAL (MOJIBAKE, JSON-LD, DUPLIKAT) =================
+# ================= FUNGSI AUTO-HEAL (MOJIBAKE, JSON-LD 3 LAPIS, DUPLIKAT) =================
 def heal_mojibake(text: str) -> str:
     """Memulihkan karakter encoding rusak (mojibake) menjadi UTF-8 bersih."""
     if not text:
@@ -79,30 +81,50 @@ def heal_mojibake(text: str) -> str:
 
 
 def validate_and_heal_json_ld(raw_json: str, url: str) -> str:
-    """Memvalidasi sintaks JSON-LD; jika rusak, otomatis diperbaiki oleh Gemini."""
+    """Memvalidasi sintaks JSON-LD dengan 3 lapis pemulihan (Standard -> json_repair -> Gemini Structured JSON)."""
     cleaned_raw = heal_mojibake(raw_json).strip()
+
+    # Lapis 1: Cek JSON standar
     try:
         parsed = json.loads(cleaned_raw)
         return json.dumps(parsed, ensure_ascii=False, indent=2)
-    except json.JSONDecodeError as err:
-        print(f"   [!] JSON-LD rusak terdeteksi pada {url} ({err}). Memperbaiki via Gemini...")
-        if not gemini_client:
-            return cleaned_raw
-        try:
-            prompt = (
-                "Perbaiki sintaks JSON-LD berikut agar menjadi JSON yang 100% valid tanpa mengubah nilai/data aslinya. "
-                "Kembalikan HANYA kode JSON mentah tanpa markdown ```json atau penjelasan tambahan:\n\n"
-                f"{cleaned_raw}"
-            )
-            res = gemini_client.models.generate_content(model=GEMINI_MODEL, contents=prompt)
-            fixed = res.text.strip()
-            fixed = re.sub(r"^```(?:json)?\s*|\s*```$", "", fixed, flags=re.IGNORECASE).strip()
-            parsed = json.loads(fixed)
-            print("   [+] JSON-LD berhasil dipulihkan!")
-            return json.dumps(parsed, ensure_ascii=False, indent=2)
-        except Exception as e:
-            print(f"   [x] Gagal memulihkan JSON-LD via Gemini: {e}")
-            return cleaned_raw
+    except json.JSONDecodeError:
+        pass
+
+    # Lapis 2: Perbaikan sintaks cepat via library json_repair
+    try:
+        repaired_str = repair_json(cleaned_raw)
+        parsed = json.loads(repaired_str)
+        print(f"   [+] JSON-LD pada {url} dipulihkan instan via json-repair!")
+        return json.dumps(parsed, ensure_ascii=False, indent=2)
+    except Exception:
+        pass
+
+    # Lapis 3: Perbaikan via Gemini dengan mode paksa JSON (Structured Output)
+    if gemini_client:
+        for model_name in [GEMINI_MODEL, "gemini-2.5-pro"]:
+            try:
+                print(f"   [!] Memulihkan JSON-LD {url} menggunakan {model_name}...")
+                prompt = (
+                    "Perbaiki sintaks JSON-LD berikut agar menjadi JSON yang 100% valid "
+                    "tanpa mengubah makna atau data di dalamnya:\n\n"
+                    f"{cleaned_raw}"
+                )
+                res = gemini_client.models.generate_content(
+                    model=model_name,
+                    contents=prompt,
+                    config=types.GenerateContentConfig(
+                        response_mime_type="application/json"
+                    )
+                )
+                parsed = json.loads(res.text.strip())
+                print(f"   [+] JSON-LD berhasil dipulihkan oleh {model_name}!")
+                return json.dumps(parsed, ensure_ascii=False, indent=2)
+            except Exception as e:
+                print(f"   [!] Percobaan dengan {model_name} gagal: {e}")
+
+    print(f"   [x] JSON-LD pada {url} tidak dapat dipulihkan, melewati blok ini.")
+    return ""
 
 
 def has_duplicate_sentences(text: str) -> bool:
@@ -243,7 +265,8 @@ def extract_json_ld_blocks(html: str, url: str) -> list[str]:
         raw = (script.string or script.get_text() or "").strip()
         if raw:
             healed_json = validate_and_heal_json_ld(raw, url)
-            blocks.append(healed_json)
+            if healed_json:
+                blocks.append(healed_json)
     return blocks
 
 
@@ -330,7 +353,7 @@ def classify_group(url: str) -> str:
 def generate_files():
     print(f"Mengambil daftar URL dari {SITEMAP_INDEX_URL}...")
     if gemini_client:
-        print(f"Mode Auto-Heal AI Aktif (Model: {GEMINI_MODEL})")
+        print(f"Mode Auto-Heal AI Aktif (Model: {GEMINI_MODEL} + json-repair)")
     else:
         print("Mode Auto-Heal Lokal Aktif (GEMINI_API_KEY tidak ditemukan)")
 
