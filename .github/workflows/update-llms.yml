@@ -1,8 +1,8 @@
-name: LLMS Generator
+name: LLMS Generator & Auto-Heal
 
 on:
   schedule:
-    - cron: '0 0 * * *'
+    - cron: '0 */8 * * *' # Jalan otomatis setiap 8 jam (3 kali dalam 24 jam)
   workflow_dispatch:
   push:
     branches: [ "main" ]
@@ -28,9 +28,11 @@ jobs:
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install requests beautifulsoup4 trafilatura
+          pip install requests beautifulsoup4 trafilatura ftfy google-genai python-dotenv
 
-      - name: Generate llms.txt & llms-full.txt
+      - name: Generate & Auto-Heal llms.txt & llms-full.txt
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python generate_llms.py
 
       - name: Upload Artifact (Cadangan)
@@ -46,4 +48,4 @@ jobs:
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
           git add llms-full.txt llms.txt
-          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: update llms-full.txt & llms.txt" && git pull --rebase && git push)
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: auto-heal & update llms-full.txt & llms.txt" && git pull --rebase && git push)
