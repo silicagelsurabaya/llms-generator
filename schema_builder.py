@@ -2,6 +2,7 @@
 from urllib.parse import urlparse
 
 DOMAIN = "https://silicagel.id"
+SCHEMA_BASE = "https://schema.org"
 DEFAULT_IMAGE = f"{DOMAIN}/wp-content/uploads/2026/10/silica-gel-desiccant-surabaya-silicagel-id.webp"
 
 CATALOG_PRODUCTS = [
@@ -95,11 +96,10 @@ def build_schema_for_page(page: dict) -> dict:
                 "@type": "Offer",
                 "price": "0",
                 "priceCurrency": "IDR",
-                "availability": "https://schema.org",
+                "availability": f"{SCHEMA_BASE}/InStock",
             },
             "provider": {"@id": org_id},
         })
-    # 2. Halaman Kategori -> CollectionPage
     elif "/category/" in clean_url:
         graph.append({
             "@type": "CollectionPage",
@@ -110,7 +110,6 @@ def build_schema_for_page(page: dict) -> dict:
             "isPartOf": {"@id": web_id},
             "inLanguage": "id-ID",
         })
-    # 3. Khusus /price-list-products/ -> Product (lulus validasi Google Rich Results)
     elif slug == "price-list-products":
         for idx, (prod_name, sku, price) in enumerate(CATALOG_PRODUCTS, start=1):
             graph.append({
@@ -129,16 +128,16 @@ def build_schema_for_page(page: dict) -> dict:
                     "priceCurrency": "IDR",
                     "price": price,
                     "priceValidUntil": "2027-12-31",
-                    "availability": "https://schema.org",
-                    "itemCondition": "https://schema.org",
+                    "availability": f"{SCHEMA_BASE}/InStock",
+                    "itemCondition": f"{SCHEMA_BASE}/NewCondition",
                     "seller": {"@id": org_id},
                     "hasMerchantReturnPolicy": {
                         "@type": "MerchantReturnPolicy",
                         "applicableCountry": "ID",
-                        "returnPolicyCategory": "https://schema.org",
+                        "returnPolicyCategory": f"{SCHEMA_BASE}/MerchantReturnFiniteReturnWindow",
                         "merchantReturnDays": 7,
-                        "returnMethod": "https://schema.org",
-                        "returnFees": "https://schema.org",
+                        "returnMethod": f"{SCHEMA_BASE}/ReturnByMail",
+                        "returnFees": f"{SCHEMA_BASE}/FreeReturn",
                     },
                     "shippingDetails": {
                         "@type": "OfferShippingDetails",
@@ -159,8 +158,7 @@ def build_schema_for_page(page: dict) -> dict:
                     },
                 },
             })
-    # 4. Semua Post & Artikel lainnya -> TechArticle + CreativeWork
-    elif path != "" and not page.get("is_legal") and slug not in ("hubungi-kami", "tentang-desiccanto", "articles"):
+elif path != "" and not page.get("is_legal") and slug not in ("hubungi-kami", "tentang-desiccanto", "articles"):
         graph.append({
             "@type": ["TechArticle", "CreativeWork"],
             "@id": f"{clean_url}#article",
@@ -176,7 +174,7 @@ def build_schema_for_page(page: dict) -> dict:
             "inLanguage": "id-ID",
         })
 
-    return {"@context": "https://schema.org", "@graph": graph}
+    return {"@context": SCHEMA_BASE, "@graph": graph}
 
 def save_schemas_json(pages_data: list[dict], output_file: str = "schemas.json"):
     schemas_map = {}
