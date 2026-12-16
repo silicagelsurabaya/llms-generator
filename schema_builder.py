@@ -100,6 +100,7 @@ def build_schema_for_page(page: dict) -> dict:
             },
             "provider": {"@id": org_id},
         })
+    # 2. Halaman Kategori -> CollectionPage
     elif "/category/" in clean_url:
         graph.append({
             "@type": "CollectionPage",
@@ -110,7 +111,8 @@ def build_schema_for_page(page: dict) -> dict:
             "isPartOf": {"@id": web_id},
             "inLanguage": "id-ID",
         })
-    elif slug == "price-list-products":
+    # 3. Halaman Price List -> Product (Tanpa Article)
+    elif "price-list" in slug:
         for idx, (prod_name, sku, price) in enumerate(CATALOG_PRODUCTS, start=1):
             graph.append({
                 "@type": "Product",
@@ -119,12 +121,12 @@ def build_schema_for_page(page: dict) -> dict:
                 "description": f"{prod_name} berkualitas tinggi dari CV. Desiccanto Surabaya.",
                 "image": [DEFAULT_IMAGE],
                 "sku": sku,
-                "url": clean_url,
+                "url": f"{clean_url}#{sku.lower()}",
                 "brand": {"@type": "Brand", "name": "DESICCANTO"},
                 "manufacturer": {"@id": org_id},
                 "offers": {
                     "@type": "Offer",
-                    "url": clean_url,
+                    "url": f"{clean_url}#{sku.lower()}",
                     "priceCurrency": "IDR",
                     "price": price,
                     "priceValidUntil": "2027-12-31",
@@ -158,7 +160,8 @@ def build_schema_for_page(page: dict) -> dict:
                     },
                 },
             })
-elif path != "" and not page.get("is_legal") and slug not in ("hubungi-kami", "tentang-desiccanto", "articles"):
+    # 4. Halaman Artikel / Edukasi -> TechArticle
+    elif path != "" and not page.get("is_legal") and slug not in ("hubungi-kami", "tentang-desiccanto", "articles"):
         graph.append({
             "@type": ["TechArticle", "CreativeWork"],
             "@id": f"{clean_url}#article",
