@@ -4,14 +4,15 @@ from urllib.parse import urlparse
 DOMAIN = "https://silicagel.id"
 DEFAULT_IMAGE = f"{DOMAIN}/wp-content/uploads/2026/10/silica-gel-desiccant-surabaya-silicagel-id.webp"
 
-PRODUCT_SLUGS = {
-    "container-desiccant", "silica-gel-white", "silica-gel-natural",
-    "silica-gel-flowers", "silica-gel-blue", "silica-gel-oxyfree",
-    "silica-gel-orange", "masterdry-desiccant", "masterdry-container-desiccant",
-    "magic-dry-desiccanto", "serap-air-gantung-100ml",
-    "bentonite-desiccant-clay-active", "bio-based-desiccant",
-    "scented-desiccant", "silica-gel-chromatography-powder",
-}
+CATALOG_PRODUCTS = [
+    ("Silica Gel White Food Grade", "SG-WHITE", "15000"),
+    ("Silica Gel Natural Zeolite", "SG-NATURAL", "12000"),
+    ("Silica Gel Oxyfree Food Grade", "SG-OXYFREE", "18000"),
+    ("Silica Gel Blue Indikator", "SG-BLUE", "16000"),
+    ("Silica Gel Orange Indikator", "SG-ORANGE", "22000"),
+    ("Silica Gel Flowers Pengering Bunga", "SG-FLOWERS", "20000"),
+    ("MasterDry Container Desiccant", "MD-CONTAINER", "45000"),
+]
 
 def norm_url(url: str) -> str:
     parsed = urlparse(url.strip())
@@ -41,10 +42,7 @@ def build_schema_for_page(page: dict) -> dict:
             "alternateName": "SILICAGEL.ID",
             "url": f"{DOMAIN}/",
             "image": DEFAULT_IMAGE,
-            "logo": {
-                "@type": "ImageObject",
-                "url": DEFAULT_IMAGE
-            },
+            "logo": {"@type": "ImageObject", "url": DEFAULT_IMAGE},
             "telephone": "+6281331949115",
             "priceRange": "$$",
             "address": {
@@ -70,10 +68,7 @@ def build_schema_for_page(page: dict) -> dict:
             "url": clean_url,
             "name": title,
             "description": desc,
-            "primaryImageOfPage": {
-                "@type": "ImageObject",
-                "url": image_url
-            },
+            "primaryImageOfPage": {"@type": "ImageObject", "url": image_url},
             "isPartOf": {"@id": web_id},
             "about": {"@id": org_id},
             "inLanguage": "id-ID",
@@ -85,6 +80,7 @@ def build_schema_for_page(page: dict) -> dict:
         crumbs.append({"@type": "ListItem", "position": 2, "name": title, "item": clean_url})
     graph.append({"@type": "BreadcrumbList", "@id": f"{clean_url}#breadcrumb", "itemListElement": crumbs})
 
+    # 1. Halaman Kalkulator -> WebApplication
     if "kalkulator" in slug:
         graph.append({
             "@type": "WebApplication",
@@ -99,10 +95,11 @@ def build_schema_for_page(page: dict) -> dict:
                 "@type": "Offer",
                 "price": "0",
                 "priceCurrency": "IDR",
-                "availability": "https://schema.org"
+                "availability": "https://schema.org",
             },
             "provider": {"@id": org_id},
         })
+    # 2. Halaman Kategori -> CollectionPage
     elif "/category/" in clean_url:
         graph.append({
             "@type": "CollectionPage",
@@ -113,29 +110,57 @@ def build_schema_for_page(page: dict) -> dict:
             "isPartOf": {"@id": web_id},
             "inLanguage": "id-ID",
         })
-    elif slug in PRODUCT_SLUGS:
-        graph.append({
-            "@type": "Product",
-            "@id": f"{clean_url}#product",
-            "name": title,
-            "description": desc,
-            "image": [image_url],
-            "sku": slug.upper(),
-            "url": clean_url,
-            "brand": {"@type": "Brand", "name": "DESICCANTO"},
-            "manufacturer": {"@id": org_id},
-            "offers": {
-                "@type": "Offer",
+    # 3. Khusus /price-list-products/ -> Product (lulus validasi Google Rich Results)
+    elif slug == "price-list-products":
+        for idx, (prod_name, sku, price) in enumerate(CATALOG_PRODUCTS, start=1):
+            graph.append({
+                "@type": "Product",
+                "@id": f"{clean_url}#product-{idx}",
+                "name": prod_name,
+                "description": f"{prod_name} berkualitas tinggi dari CV. Desiccanto Surabaya.",
+                "image": [DEFAULT_IMAGE],
+                "sku": sku,
                 "url": clean_url,
-                "priceCurrency": "IDR",
-                "price": "15000",
-                "priceValidUntil": "2027-12-31",
-                "availability": "https://schema.org",
-                "itemCondition": "https://schema.org",
-                "seller": {"@id": org_id}
-            }
-        })
-    elif path != "" and not page.get("is_legal"):
+                "brand": {"@type": "Brand", "name": "DESICCANTO"},
+                "manufacturer": {"@id": org_id},
+                "offers": {
+                    "@type": "Offer",
+                    "url": clean_url,
+                    "priceCurrency": "IDR",
+                    "price": price,
+                    "priceValidUntil": "2027-12-31",
+                    "availability": "https://schema.org",
+                    "itemCondition": "https://schema.org",
+                    "seller": {"@id": org_id},
+                    "hasMerchantReturnPolicy": {
+                        "@type": "MerchantReturnPolicy",
+                        "applicableCountry": "ID",
+                        "returnPolicyCategory": "https://schema.org",
+                        "merchantReturnDays": 7,
+                        "returnMethod": "https://schema.org",
+                        "returnFees": "https://schema.org",
+                    },
+                    "shippingDetails": {
+                        "@type": "OfferShippingDetails",
+                        "shippingRate": {
+                            "@type": "MonetaryAmount",
+                            "value": "0",
+                            "currency": "IDR",
+                        },
+                        "shippingDestination": {
+                            "@type": "DefinedRegion",
+                            "addressCountry": "ID",
+                        },
+                        "deliveryTime": {
+                            "@type": "ShippingDeliveryTime",
+                            "handlingTime": {"@type": "QuantitativeValue", "minValue": 0, "maxValue": 1, "unitCode": "DAY"},
+                            "transitTime": {"@type": "QuantitativeValue", "minValue": 1, "maxValue": 4, "unitCode": "DAY"},
+                        },
+                    },
+                },
+            })
+    # 4. Semua Post & Artikel lainnya -> TechArticle + CreativeWork
+    elif path != "" and not page.get("is_legal") and slug not in ("hubungi-kami", "tentang-desiccanto", "articles"):
         graph.append({
             "@type": ["TechArticle", "CreativeWork"],
             "@id": f"{clean_url}#article",
@@ -160,5 +185,4 @@ def save_schemas_json(pages_data: list[dict], output_file: str = "schemas.json")
         schemas_map[u] = build_schema_for_page(p)
     with open(output_file, "w", encoding="utf-8") as f:
         json.dump(schemas_map, f, ensure_ascii=False, indent=2)
-    print(f"File '{output_file}' ({len(schemas_map)} URL) berhasil dibuat dengan standar Google Rich Results.")
-
+    print(f"File '{output_file}' ({len(schemas_map)} URL) berhasil diperbarui.")
