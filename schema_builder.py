@@ -1,4 +1,5 @@
-﻿import json
+import json
+import re
 from urllib.parse import urlparse
 
 DOMAIN = "https://silicagel.id"
@@ -20,20 +21,60 @@ def norm_url(url: str) -> str:
     path = parsed.path if parsed.path.endswith("/") else f"{parsed.path}/"
     return f"{parsed.scheme}://{parsed.netloc}{path}"
 
+def extract_page_image(page: dict) -> str:
+    # 1. Cek key gambar umum dari scraper/WordPress API
+    for key in ("image", "featured_image", "og_image", "thumbnail"):
+        val = page.get(key)
+        if isinstance(val, str) and val.startswith("http"):
+            return val.strip()
+        elif isinstance(val, dict) and val.get("url", "").startswith("http"):
+            return val["url"].strip()
+
+    # 2. Ekstrak URL gambar pertama dari konten HTML/teks jika key gambar kosong
+    for content_key in ("content", "html", "body", "text"):
+        raw_content = page.get(content_key)
+        if isinstance(raw_content, dict):
+            raw_content = raw_content.get("rendered", "")
+        if isinstance(raw_content, str) and raw_content:
+            match = re.search(r'<img[^>]+src=["\'](https?://[^"\']+\.(?:webp|jpg|jpeg|png))["\']', raw_content, re.IGNORECASE)
+            if match:
+                return match.group(1).strip()
+
+    # 3. Fallback ke gambar default
+    return DEFAULT_IMAGE
+
 def build_schema_for_page(page: dict) -> dict:
     clean_url = norm_url(page["url"])
     title = page["title"]
     desc = page["summary"] or "Produsen dan distributor silica gel & desiccant di Surabaya."
-    image_url = page.get("image") or DEFAULT_IMAGE
     date_pub = page.get("date_published") or "2026-01-01T08:00:00+07:00"
     date_mod = page.get("date_modified") or date_pub
 
     path = urlparse(clean_url).path.strip("/")
     slug = path.split("/")[-1] if path else ""
+    is_category = "/category/" in clean_url
+
+    # Ambil URL gambar hanya untuk selain /category/
+    image_url = "" if is_category else extract_page_image(page)
 
     org_id = f"{DOMAIN}/#organization"
     web_id = f"{DOMAIN}/#website"
     page_id = f"{clean_url}#webpage"
+
+    # Node WebPage (tanpa gambar jika halaman kategori)
+    webpage_node = {
+        "@type": "WebPage",
+        "@id": page_id,
+        "url": clean_url,
+        "name": title,
+        "description": desc,
+        "isPartOf": {"@id": web_id},
+        "about": {"@id": org_id},
+        "inLanguage": "id-ID",
+    }
+    if not is_category and image_url:
+        webpage_node["primaryImageOfPage"] = {"@type": "ImageObject", "url": image_url}
+        webpage_node["image"] = image_url
 
     graph = [
         {
@@ -63,17 +104,7 @@ def build_schema_for_page(page: dict) -> dict:
             "publisher": {"@id": org_id},
             "inLanguage": "id-ID",
         },
-        {
-            "@type": "WebPage",
-            "@id": page_id,
-            "url": clean_url,
-            "name": title,
-            "description": desc,
-            "primaryImageOfPage": {"@type": "ImageObject", "url": image_url},
-            "isPartOf": {"@id": web_id},
-            "about": {"@id": org_id},
-            "inLanguage": "id-ID",
-        },
+        webpage_node,
     ]
 
     crumbs = [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": f"{DOMAIN}/"}]
@@ -100,8 +131,8 @@ def build_schema_for_page(page: dict) -> dict:
             },
             "provider": {"@id": org_id},
         })
-    # 2. Halaman Kategori -> CollectionPage
-    elif "/category/" in clean_url:
+    # 2. Halaman Kategori -> CollectionPage (Tanpa URL gambar)
+    elif is_category:
         graph.append({
             "@type": "CollectionPage",
             "@id": f"{clean_url}#collection",
