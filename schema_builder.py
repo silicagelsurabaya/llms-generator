@@ -49,10 +49,10 @@ def build_schema_for_page(page: dict) -> dict:
             "priceRange": "$$",
             "address": {
                 "@type": "PostalAddress",
-                "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+                "streetAddress": "Jl. Raya Tenggilis No. 45",
                 "addressLocality": "Surabaya",
                 "addressRegion": "Jawa Timur",
-                "postalCode": "60223",
+                "postalCode": "60292",
                 "addressCountry": "ID",
             },
         },
@@ -161,3 +161,4 @@ def save_schemas_json(pages_data: list[dict], output_file: str = "schemas.json")
     with open(output_file, "w", encoding="utf-8") as f:
         json.dump(schemas_map, f, ensure_ascii=False, indent=2)
     print(f"File '{output_file}' ({len(schemas_map)} URL) berhasil dibuat dengan standar Google Rich Results.")
+
