@@ -1,4 +1,4 @@
-name: LLMS Generator & Auto-Heal
+﻿name: LLMS Generator & Auto-Heal
 
 on:
   schedule:
@@ -47,5 +47,6 @@ jobs:
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add llms-full.txt llms.txt
+          git add llms-full.txt llms.txt schemas.json
           git diff --quiet && git diff --staged --quiet || (git commit -m "chore: auto-heal & update llms-full.txt & llms.txt" && git pull --rebase && git push)
+

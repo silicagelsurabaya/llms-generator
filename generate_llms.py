@@ -1,3 +1,4 @@
+﻿import schema_builder
 import os
 import re
 import json
@@ -19,7 +20,7 @@ load_dotenv()
 BASE_URL = "https://silicagel.id"
 SITEMAP_INDEX_URL = f"{BASE_URL}/sitemap_index.xml"
 WP_API_BASE = f"{BASE_URL}/wp-json/wp/v2"
-SITE_NAME = "SILICAGEL.ID — CV. Desiccanto"
+SITE_NAME = "SILICAGEL.ID â€” CV. Desiccanto"
 SITE_SUMMARY = (
     "Produsen dan distributor silica gel, desiccant food-grade & industri, "
     "zeolit alam terkalsinasi, serta container desiccant di Surabaya, Jawa Timur."
@@ -196,7 +197,7 @@ def fetch_sitemap_urls(sitemap_url: str) -> list[str]:
     if sub_sitemaps:
         for loc in sub_sitemaps:
             sub_url = loc.text.strip()
-            if any(skip in sub_url for skip in ("category-sitemap", "post_tag-sitemap", "author-sitemap")):
+            if any(skip in sub_url for skip in ("post_tag-sitemap", "author-sitemap")):
                 continue
             urls.extend(fetch_sitemap_urls(sub_url))
     else:
@@ -366,6 +367,7 @@ def generate_files():
     }
     legal_pages = []
     seen_contents = set()
+    all_pages_for_schema = []
 
     for idx, url in enumerate(urls, start=1):
         print(f"[{idx}/{len(urls)}] Memproses: {url}")
@@ -379,6 +381,7 @@ def generate_files():
         if content_key:
             seen_contents.add(content_key)
 
+        all_pages_for_schema.append(page)
         if page["is_legal"]:
             legal_pages.append(page)
         else:
@@ -453,8 +456,10 @@ def generate_files():
     with open("llms-full.txt", "w", encoding="utf-8") as f:
         f.write(heal_mojibake("\n".join(full_lines).strip() + "\n"))
 
+    schema_builder.save_schemas_json(all_pages_for_schema)
     print("Selesai! File 'llms.txt' dan 'llms-full.txt' berhasil dibuat & dibersihkan.")
 
 
 if __name__ == "__main__":
     generate_files()
+

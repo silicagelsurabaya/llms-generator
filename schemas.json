@@ -1,0 +1,5168 @@
+{
+  "https://silicagel.id/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/#webpage",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID | Silica Gel dan Desiccant Indonesia",
+        "description": "SILICAGEL.ID | Pusat informasi teknis silica gel & desiccant serta solusi pengendalian kelembapan dari DESICCANTO untuk kebutuhan industri dan ekspor Indonesia.",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          }
+        ]
+      }
+    ]
+  },
+  "https://silicagel.id/metode-menghitung-container-desiccant/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/metode-menghitung-container-desiccant/#webpage",
+        "url": "https://silicagel.id/metode-menghitung-container-desiccant/",
+        "name": "Metode Menghitung Container Desiccant Untuk Export",
+        "description": "Pelajari metode menghitung container desiccant yang tepat guna melindungi kargo ekspor dari kerusakan kondensasi. Temukan panduannya disini.",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/metode-menghitung-container-desiccant/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Metode Menghitung Container Desiccant Untuk Export",
+            "item": "https://silicagel.id/metode-menghitung-container-desiccant/"
+          }
+        ]
+      },
+      {
+        "@type": [
+          "TechArticle",
+          "CreativeWork"
+        ],
+        "@id": "https://silicagel.id/metode-menghitung-container-desiccant/#article",
+        "headline": "Metode Menghitung Container Desiccant Untuk Export",
+        "description": "Pelajari metode menghitung container desiccant yang tepat guna melindungi kargo ekspor dari kerusakan kondensasi. Temukan panduannya disini.",
+        "url": "https://silicagel.id/metode-menghitung-container-desiccant/",
+        "author": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "mainEntityOfPage": {
+          "@id": "https://silicagel.id/metode-menghitung-container-desiccant/#webpage"
+        },
+        "inLanguage": "id-ID"
+      }
+    ]
+  },
+  "https://silicagel.id/adsorpsi-vs-absorpsi/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/adsorpsi-vs-absorpsi/#webpage",
+        "url": "https://silicagel.id/adsorpsi-vs-absorpsi/",
+        "name": "Adsorpsi vs Absorpsi, Apa Bedanya?",
+        "description": "Membedakan adsorpsi vs absorpsi sangat penting dalam memahami desiccant. Temukan cara kerja masing-masing dalam mengontrol kelembapan.",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/adsorpsi-vs-absorpsi/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Adsorpsi vs Absorpsi, Apa Bedanya?",
+            "item": "https://silicagel.id/adsorpsi-vs-absorpsi/"
+          }
+        ]
+      },
+      {
+        "@type": [
+          "TechArticle",
+          "CreativeWork"
+        ],
+        "@id": "https://silicagel.id/adsorpsi-vs-absorpsi/#article",
+        "headline": "Adsorpsi vs Absorpsi, Apa Bedanya?",
+        "description": "Membedakan adsorpsi vs absorpsi sangat penting dalam memahami desiccant. Temukan cara kerja masing-masing dalam mengontrol kelembapan.",
+        "url": "https://silicagel.id/adsorpsi-vs-absorpsi/",
+        "author": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "mainEntityOfPage": {
+          "@id": "https://silicagel.id/adsorpsi-vs-absorpsi/#webpage"
+        },
+        "inLanguage": "id-ID"
+      }
+    ]
+  },
+  "https://silicagel.id/container-desiccant/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/container-desiccant/#webpage",
+        "url": "https://silicagel.id/container-desiccant/",
+        "name": "Container Desiccant: Masterdry Moisture Protect Solution",
+        "description": "Container Desiccant: Masterdry menjawab solusi kondensasi di dalam container export dan mencegah kerusakan komoditi akibat lembab di gudang - SILICAGEL.ID",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/container-desiccant/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Container Desiccant: Masterdry Moisture Protect Solution",
+            "item": "https://silicagel.id/container-desiccant/"
+          }
+        ]
+      },
+      {
+        "@type": "Product",
+        "@id": "https://silicagel.id/container-desiccant/#product",
+        "name": "Container Desiccant: Masterdry Moisture Protect Solution",
+        "description": "Container Desiccant: Masterdry menjawab solusi kondensasi di dalam container export dan mencegah kerusakan komoditi akibat lembab di gudang - SILICAGEL.ID",
+        "url": "https://silicagel.id/container-desiccant/",
+        "brand": {
+          "@type": "Brand",
+          "name": "DESICCANTO"
+        },
+        "manufacturer": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      }
+    ]
+  },
+  "https://silicagel.id/magic-dry-desiccanto/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/magic-dry-desiccanto/#webpage",
+        "url": "https://silicagel.id/magic-dry-desiccanto/",
+        "name": "Magic Dry Desiccanto: Dehumidifier Pengendalian Kelembaban",
+        "description": "Magic Dry Desiccanto 600ml, Dehumidifier Box, Kalsium Klorida, Karbon Aktif, Area Berentalpi Tinggi, Kalkulator Desiccant SILICAGEL.ID",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/magic-dry-desiccanto/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Magic Dry Desiccanto: Dehumidifier Pengendalian Kelembaban",
+            "item": "https://silicagel.id/magic-dry-desiccanto/"
+          }
+        ]
+      },
+      {
+        "@type": "Product",
+        "@id": "https://silicagel.id/magic-dry-desiccanto/#product",
+        "name": "Magic Dry Desiccanto: Dehumidifier Pengendalian Kelembaban",
+        "description": "Magic Dry Desiccanto 600ml, Dehumidifier Box, Kalsium Klorida, Karbon Aktif, Area Berentalpi Tinggi, Kalkulator Desiccant SILICAGEL.ID",
+        "url": "https://silicagel.id/magic-dry-desiccanto/",
+        "brand": {
+          "@type": "Brand",
+          "name": "DESICCANTO"
+        },
+        "manufacturer": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      }
+    ]
+  },
+  "https://silicagel.id/serap-air-gantung-100ml/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/serap-air-gantung-100ml/#webpage",
+        "url": "https://silicagel.id/serap-air-gantung-100ml/",
+        "name": "Serap Air Gantung 100ml: Mencegah Kerusakan Pakaian Akibat Kelembaban",
+        "description": "Lindungi pakaian mewah Anda dari jamur dan bau apek dengan Serap Air Gantung 100ml. Menyerap kelembaban hingga 300%, SILICAGEL.ID",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/serap-air-gantung-100ml/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Serap Air Gantung 100ml: Mencegah Kerusakan Pakaian Akibat Kelembaban",
+            "item": "https://silicagel.id/serap-air-gantung-100ml/"
+          }
+        ]
+      },
+      {
+        "@type": "Product",
+        "@id": "https://silicagel.id/serap-air-gantung-100ml/#product",
+        "name": "Serap Air Gantung 100ml: Mencegah Kerusakan Pakaian Akibat Kelembaban",
+        "description": "Lindungi pakaian mewah Anda dari jamur dan bau apek dengan Serap Air Gantung 100ml. Menyerap kelembaban hingga 300%, SILICAGEL.ID",
+        "url": "https://silicagel.id/serap-air-gantung-100ml/",
+        "brand": {
+          "@type": "Brand",
+          "name": "DESICCANTO"
+        },
+        "manufacturer": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      }
+    ]
+  },
+  "https://silicagel.id/bio-based-desiccant/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/bio-based-desiccant/#webpage",
+        "url": "https://silicagel.id/bio-based-desiccant/",
+        "name": "Bio-Based Desiccant: Solusi Pengering Ramah Lingkungan Berbasis Biopolimer",
+        "description": "Pelajari bio-based desiccant, mekanisme adsorpsi biopolimer, dan keunggulannya dibanding silica gel. Konsultasikan kebutuhan industri Anda - SILICAGEL.ID",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/bio-based-desiccant/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Bio-Based Desiccant: Solusi Pengering Ramah Lingkungan Berbasis Biopolimer",
+            "item": "https://silicagel.id/bio-based-desiccant/"
+          }
+        ]
+      },
+      {
+        "@type": "Product",
+        "@id": "https://silicagel.id/bio-based-desiccant/#product",
+        "name": "Bio-Based Desiccant: Solusi Pengering Ramah Lingkungan Berbasis Biopolimer",
+        "description": "Pelajari bio-based desiccant, mekanisme adsorpsi biopolimer, dan keunggulannya dibanding silica gel. Konsultasikan kebutuhan industri Anda - SILICAGEL.ID",
+        "url": "https://silicagel.id/bio-based-desiccant/",
+        "brand": {
+          "@type": "Brand",
+          "name": "DESICCANTO"
+        },
+        "manufacturer": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      }
+    ]
+  },
+  "https://silicagel.id/bentonite-desiccant-clay-active/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/bentonite-desiccant-clay-active/#webpage",
+        "url": "https://silicagel.id/bentonite-desiccant-clay-active/",
+        "name": "Bentonite Desiccant Clay Active: Tinjauan Kimia dan Adsorpsi",
+        "description": "Pelajari struktur kimia, mekanisme adsorpsi, dan efisiensi Bentonite Desiccant Clay Active untuk pengemasan industri. Konsultasi sekarang - SILICAGEL.ID",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/bentonite-desiccant-clay-active/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Bentonite Desiccant Clay Active: Tinjauan Kimia dan Adsorpsi",
+            "item": "https://silicagel.id/bentonite-desiccant-clay-active/"
+          }
+        ]
+      },
+      {
+        "@type": "Product",
+        "@id": "https://silicagel.id/bentonite-desiccant-clay-active/#product",
+        "name": "Bentonite Desiccant Clay Active: Tinjauan Kimia dan Adsorpsi",
+        "description": "Pelajari struktur kimia, mekanisme adsorpsi, dan efisiensi Bentonite Desiccant Clay Active untuk pengemasan industri. Konsultasi sekarang - SILICAGEL.ID",
+        "url": "https://silicagel.id/bentonite-desiccant-clay-active/",
+        "brand": {
+          "@type": "Brand",
+          "name": "DESICCANTO"
+        },
+        "manufacturer": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      }
+    ]
+  },
+  "https://silicagel.id/masterdry-desiccant/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/masterdry-desiccant/#webpage",
+        "url": "https://silicagel.id/masterdry-desiccant/",
+        "name": "MasterDry Desiccant: Solusi Atasi Kelembaban Gudang & Container",
+        "description": "MasterDry Desiccant sebagai solusi pengendalian kelembaban yang efektif dan menjadi andalan industri komoditi ekspor serta perlindungan jamur di gudang",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/masterdry-desiccant/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "MasterDry Desiccant: Solusi Atasi Kelembaban Gudang & Container",
+            "item": "https://silicagel.id/masterdry-desiccant/"
+          }
+        ]
+      },
+      {
+        "@type": "Product",
+        "@id": "https://silicagel.id/masterdry-desiccant/#product",
+        "name": "MasterDry Desiccant: Solusi Atasi Kelembaban Gudang & Container",
+        "description": "MasterDry Desiccant sebagai solusi pengendalian kelembaban yang efektif dan menjadi andalan industri komoditi ekspor serta perlindungan jamur di gudang",
+        "url": "https://silicagel.id/masterdry-desiccant/",
+        "brand": {
+          "@type": "Brand",
+          "name": "DESICCANTO"
+        },
+        "manufacturer": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      }
+    ]
+  },
+  "https://silicagel.id/masterdry-container-desiccant/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/masterdry-container-desiccant/#webpage",
+        "url": "https://silicagel.id/masterdry-container-desiccant/",
+        "name": "Masterdry Container Desiccant: Solusi Terbaik Rantai Pasok Export Global",
+        "description": "Masterdry Container Desiccant: Solusi penyerap kelembapan kontainer untuk melindungi kargo selama pengiriman export global - SILICAGEL.ID",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/masterdry-container-desiccant/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Masterdry Container Desiccant: Solusi Terbaik Rantai Pasok Export Global",
+            "item": "https://silicagel.id/masterdry-container-desiccant/"
+          }
+        ]
+      },
+      {
+        "@type": "Product",
+        "@id": "https://silicagel.id/masterdry-container-desiccant/#product",
+        "name": "Masterdry Container Desiccant: Solusi Terbaik Rantai Pasok Export Global",
+        "description": "Masterdry Container Desiccant: Solusi penyerap kelembapan kontainer untuk melindungi kargo selama pengiriman export global - SILICAGEL.ID",
+        "url": "https://silicagel.id/masterdry-container-desiccant/",
+        "brand": {
+          "@type": "Brand",
+          "name": "DESICCANTO"
+        },
+        "manufacturer": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      }
+    ]
+  },
+  "https://silicagel.id/silica-gel-oxyfree/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/silica-gel-oxyfree/#webpage",
+        "url": "https://silicagel.id/silica-gel-oxyfree/",
+        "name": "Silica Gel Oxyfree: Solusi Untuk Makanan Kering & Berminyak",
+        "description": "Silica Gel Oxyfree sachet hampir selalu ada di produk UMKM dalam bungkus keripik atau snack lainnya. Beli disini 081331949115 - SILICAGEL.ID",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/silica-gel-oxyfree/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Silica Gel Oxyfree: Solusi Untuk Makanan Kering & Berminyak",
+            "item": "https://silicagel.id/silica-gel-oxyfree/"
+          }
+        ]
+      },
+      {
+        "@type": "Product",
+        "@id": "https://silicagel.id/silica-gel-oxyfree/#product",
+        "name": "Silica Gel Oxyfree: Solusi Untuk Makanan Kering & Berminyak",
+        "description": "Silica Gel Oxyfree sachet hampir selalu ada di produk UMKM dalam bungkus keripik atau snack lainnya. Beli disini 081331949115 - SILICAGEL.ID",
+        "url": "https://silicagel.id/silica-gel-oxyfree/",
+        "brand": {
+          "@type": "Brand",
+          "name": "DESICCANTO"
+        },
+        "manufacturer": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      }
+    ]
+  },
+  "https://silicagel.id/silica-gel-blue-surabaya/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/silica-gel-blue-surabaya/#webpage",
+        "url": "https://silicagel.id/silica-gel-blue-surabaya/",
+        "name": "Silica Gel Blue Surabaya: Toksikologinya",
+        "description": "Silica Gel Blue di Surabaya: Desiccanto menyediakan produk silika gel biru terbaik berkualitas Import untuk kebutuhan Anda. - SILICAGEL.ID",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/silica-gel-blue-surabaya/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Silica Gel Blue Surabaya: Toksikologinya",
+            "item": "https://silicagel.id/silica-gel-blue-surabaya/"
+          }
+        ]
+      },
+      {
+        "@type": [
+          "TechArticle",
+          "CreativeWork"
+        ],
+        "@id": "https://silicagel.id/silica-gel-blue-surabaya/#article",
+        "headline": "Silica Gel Blue Surabaya: Toksikologinya",
+        "description": "Silica Gel Blue di Surabaya: Desiccanto menyediakan produk silika gel biru terbaik berkualitas Import untuk kebutuhan Anda. - SILICAGEL.ID",
+        "url": "https://silicagel.id/silica-gel-blue-surabaya/",
+        "author": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "mainEntityOfPage": {
+          "@id": "https://silicagel.id/silica-gel-blue-surabaya/#webpage"
+        },
+        "inLanguage": "id-ID"
+      }
+    ]
+  },
+  "https://silicagel.id/scented-desiccant/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/scented-desiccant/#webpage",
+        "url": "https://silicagel.id/scented-desiccant/",
+        "name": "Analisis Komprehensif Scented Desiccant: Termodinamika Sorpsi, Kinetika Pelepasan Aroma, dan Standar Keamanan Industri",
+        "description": "Scented Desiccant adalah salah satu produk desiccant yang mengombinasikan fungsi pengendalian kelembapan dan pelepasan wewangian SILICAGEL.ID",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/scented-desiccant/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Analisis Komprehensif Scented Desiccant: Termodinamika Sorpsi, Kinetika Pelepasan Aroma, dan Standar Keamanan Industri",
+            "item": "https://silicagel.id/scented-desiccant/"
+          }
+        ]
+      },
+      {
+        "@type": "Product",
+        "@id": "https://silicagel.id/scented-desiccant/#product",
+        "name": "Analisis Komprehensif Scented Desiccant: Termodinamika Sorpsi, Kinetika Pelepasan Aroma, dan Standar Keamanan Industri",
+        "description": "Scented Desiccant adalah salah satu produk desiccant yang mengombinasikan fungsi pengendalian kelembapan dan pelepasan wewangian SILICAGEL.ID",
+        "url": "https://silicagel.id/scented-desiccant/",
+        "brand": {
+          "@type": "Brand",
+          "name": "DESICCANTO"
+        },
+        "manufacturer": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      }
+    ]
+  },
+  "https://silicagel.id/silica-gel-food-grade/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/silica-gel-food-grade/#webpage",
+        "url": "https://silicagel.id/silica-gel-food-grade/",
+        "name": "Analisis Ilmiah Silica Gel Food Grade & Keamanan Pangan",
+        "description": "Silica Gel Food Grade: Analisis komparasi struktur material sintetis vs alami, mekanisme adsorpsi uap air, standar mutu dan regulasi keamanan",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/silica-gel-food-grade/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Analisis Ilmiah Silica Gel Food Grade & Keamanan Pangan",
+            "item": "https://silicagel.id/silica-gel-food-grade/"
+          }
+        ]
+      },
+      {
+        "@type": [
+          "TechArticle",
+          "CreativeWork"
+        ],
+        "@id": "https://silicagel.id/silica-gel-food-grade/#article",
+        "headline": "Analisis Ilmiah Silica Gel Food Grade & Keamanan Pangan",
+        "description": "Silica Gel Food Grade: Analisis komparasi struktur material sintetis vs alami, mekanisme adsorpsi uap air, standar mutu dan regulasi keamanan",
+        "url": "https://silicagel.id/silica-gel-food-grade/",
+        "author": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "mainEntityOfPage": {
+          "@id": "https://silicagel.id/silica-gel-food-grade/#webpage"
+        },
+        "inLanguage": "id-ID"
+      }
+    ]
+  },
+  "https://silicagel.id/menghitung-kebutuhan-desiccant-dan-silicagel/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/menghitung-kebutuhan-desiccant-dan-silicagel/#webpage",
+        "url": "https://silicagel.id/menghitung-kebutuhan-desiccant-dan-silicagel/",
+        "name": "Menghitung Kebutuhan Desiccant dan SilicaGel: Metodologi Pengendalian Kelembapan",
+        "description": "Menghitung Kebutuhan Desiccant dan SilicaGel: Metodologi pengendalian kelembapan udara merupakan faktor krusial dalam stabilitas kualitas produk industri.",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/menghitung-kebutuhan-desiccant-dan-silicagel/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Menghitung Kebutuhan Desiccant dan SilicaGel: Metodologi Pengendalian Kelembapan",
+            "item": "https://silicagel.id/menghitung-kebutuhan-desiccant-dan-silicagel/"
+          }
+        ]
+      },
+      {
+        "@type": [
+          "TechArticle",
+          "CreativeWork"
+        ],
+        "@id": "https://silicagel.id/menghitung-kebutuhan-desiccant-dan-silicagel/#article",
+        "headline": "Menghitung Kebutuhan Desiccant dan SilicaGel: Metodologi Pengendalian Kelembapan",
+        "description": "Menghitung Kebutuhan Desiccant dan SilicaGel: Metodologi pengendalian kelembapan udara merupakan faktor krusial dalam stabilitas kualitas produk industri.",
+        "url": "https://silicagel.id/menghitung-kebutuhan-desiccant-dan-silicagel/",
+        "author": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "mainEntityOfPage": {
+          "@id": "https://silicagel.id/menghitung-kebutuhan-desiccant-dan-silicagel/#webpage"
+        },
+        "inLanguage": "id-ID"
+      }
+    ]
+  },
+  "https://silicagel.id/cara-regenerasi-silica-gel-jenuh/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/cara-regenerasi-silica-gel-jenuh/#webpage",
+        "url": "https://silicagel.id/cara-regenerasi-silica-gel-jenuh/",
+        "name": "Analisis Komprehensif Mekanisme, Termodinamika, dan Metodologi Regenerasi Silica Gel Jenuh",
+        "description": "Regenerasi Silica Gel Jenuh yang sangat besar manfaatnya dalam skala operasional harian industri, akan menghemat biaya cukup signifikan dipembelian bahan baku.",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/cara-regenerasi-silica-gel-jenuh/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Analisis Komprehensif Mekanisme, Termodinamika, dan Metodologi Regenerasi Silica Gel Jenuh",
+            "item": "https://silicagel.id/cara-regenerasi-silica-gel-jenuh/"
+          }
+        ]
+      },
+      {
+        "@type": [
+          "TechArticle",
+          "CreativeWork"
+        ],
+        "@id": "https://silicagel.id/cara-regenerasi-silica-gel-jenuh/#article",
+        "headline": "Analisis Komprehensif Mekanisme, Termodinamika, dan Metodologi Regenerasi Silica Gel Jenuh",
+        "description": "Regenerasi Silica Gel Jenuh yang sangat besar manfaatnya dalam skala operasional harian industri, akan menghemat biaya cukup signifikan dipembelian bahan baku.",
+        "url": "https://silicagel.id/cara-regenerasi-silica-gel-jenuh/",
+        "author": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "mainEntityOfPage": {
+          "@id": "https://silicagel.id/cara-regenerasi-silica-gel-jenuh/#webpage"
+        },
+        "inLanguage": "id-ID"
+      }
+    ]
+  },
+  "https://silicagel.id/container-desiccant-standar-ekspor/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/container-desiccant-standar-ekspor/#webpage",
+        "url": "https://silicagel.id/container-desiccant-standar-ekspor/",
+        "name": "Panduan Memilih Container Desiccant Standar Ekspor untuk Cegah Komoditas Rusak",
+        "description": "Dalam dunia logistik global Container Desiccant Standar Ekspor seperti Masterdry sangat menentukan keberhasilan pengiriman SILICAGEL.ID",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/container-desiccant-standar-ekspor/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Panduan Memilih Container Desiccant Standar Ekspor untuk Cegah Komoditas Rusak",
+            "item": "https://silicagel.id/container-desiccant-standar-ekspor/"
+          }
+        ]
+      },
+      {
+        "@type": [
+          "TechArticle",
+          "CreativeWork"
+        ],
+        "@id": "https://silicagel.id/container-desiccant-standar-ekspor/#article",
+        "headline": "Panduan Memilih Container Desiccant Standar Ekspor untuk Cegah Komoditas Rusak",
+        "description": "Dalam dunia logistik global Container Desiccant Standar Ekspor seperti Masterdry sangat menentukan keberhasilan pengiriman SILICAGEL.ID",
+        "url": "https://silicagel.id/container-desiccant-standar-ekspor/",
+        "author": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "mainEntityOfPage": {
+          "@id": "https://silicagel.id/container-desiccant-standar-ekspor/#webpage"
+        },
+        "inLanguage": "id-ID"
+      }
+    ]
+  },
+  "https://silicagel.id/silica-gel-chromatography-powder/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/silica-gel-chromatography-powder/#webpage",
+        "url": "https://silicagel.id/silica-gel-chromatography-powder/",
+        "name": "Silica Gel Chromatography Powder: Karakteristik dan Aplikasi",
+        "description": "Silica Gel Chromatography Powder adalah material silika berpori untuk pemisahan senyawa, perbedaan dan aplikasi khususnya - SILICAGEL.ID",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/silica-gel-chromatography-powder/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Silica Gel Chromatography Powder: Karakteristik dan Aplikasi",
+            "item": "https://silicagel.id/silica-gel-chromatography-powder/"
+          }
+        ]
+      },
+      {
+        "@type": "Product",
+        "@id": "https://silicagel.id/silica-gel-chromatography-powder/#product",
+        "name": "Silica Gel Chromatography Powder: Karakteristik dan Aplikasi",
+        "description": "Silica Gel Chromatography Powder adalah material silika berpori untuk pemisahan senyawa, perbedaan dan aplikasi khususnya - SILICAGEL.ID",
+        "url": "https://silicagel.id/silica-gel-chromatography-powder/",
+        "brand": {
+          "@type": "Brand",
+          "name": "DESICCANTO"
+        },
+        "manufacturer": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      }
+    ]
+  },
+  "https://silicagel.id/silica-gel-flowers/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/silica-gel-flowers/#webpage",
+        "url": "https://silicagel.id/silica-gel-flowers/",
+        "name": "Silica Gel Flowers Desiccanto | SILICAGEL.ID",
+        "description": "Tutorial lengkap pengawetan bunga sampai berhasil. Atasi kegagalan dengan teknik takaran volume Silica Gel Flowers yang pas SILICAGEL.ID",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/silica-gel-flowers/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Silica Gel Flowers Desiccanto | SILICAGEL.ID",
+            "item": "https://silicagel.id/silica-gel-flowers/"
+          }
+        ]
+      },
+      {
+        "@type": "Product",
+        "@id": "https://silicagel.id/silica-gel-flowers/#product",
+        "name": "Silica Gel Flowers Desiccanto | SILICAGEL.ID",
+        "description": "Tutorial lengkap pengawetan bunga sampai berhasil. Atasi kegagalan dengan teknik takaran volume Silica Gel Flowers yang pas SILICAGEL.ID",
+        "url": "https://silicagel.id/silica-gel-flowers/",
+        "brand": {
+          "@type": "Brand",
+          "name": "DESICCANTO"
+        },
+        "manufacturer": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      }
+    ]
+  },
+  "https://silicagel.id/silica-gel-blue/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/silica-gel-blue/#webpage",
+        "url": "https://silicagel.id/silica-gel-blue/",
+        "name": "Silica Gel Blue: Panduan Pemakaian Aman",
+        "description": "Kenali silica gel blue secara mendalam mekanisme indikator warna, membaca tingkat kejenuhan, risiko cobalt chloride, dan penggunaan tepatnya.",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/silica-gel-blue/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Silica Gel Blue: Panduan Pemakaian Aman",
+            "item": "https://silicagel.id/silica-gel-blue/"
+          }
+        ]
+      },
+      {
+        "@type": "Product",
+        "@id": "https://silicagel.id/silica-gel-blue/#product",
+        "name": "Silica Gel Blue: Panduan Pemakaian Aman",
+        "description": "Kenali silica gel blue secara mendalam mekanisme indikator warna, membaca tingkat kejenuhan, risiko cobalt chloride, dan penggunaan tepatnya.",
+        "url": "https://silicagel.id/silica-gel-blue/",
+        "brand": {
+          "@type": "Brand",
+          "name": "DESICCANTO"
+        },
+        "manufacturer": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      }
+    ]
+  },
+  "https://silicagel.id/silica-gel-natural/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/silica-gel-natural/#webpage",
+        "url": "https://silicagel.id/silica-gel-natural/",
+        "name": "Silica Gel Natural: Fungsi, Manfaat, dan Cara Penggunaannya",
+        "description": "Silica Gel Natural: Analisis, penjelasan lengkap, fungsi, cara kerjanya, manfaat, dan cara memilihnya untuk membantu mengendalikan kelembapan",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/silica-gel-natural/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Silica Gel Natural: Fungsi, Manfaat, dan Cara Penggunaannya",
+            "item": "https://silicagel.id/silica-gel-natural/"
+          }
+        ]
+      },
+      {
+        "@type": "Product",
+        "@id": "https://silicagel.id/silica-gel-natural/#product",
+        "name": "Silica Gel Natural: Fungsi, Manfaat, dan Cara Penggunaannya",
+        "description": "Silica Gel Natural: Analisis, penjelasan lengkap, fungsi, cara kerjanya, manfaat, dan cara memilihnya untuk membantu mengendalikan kelembapan",
+        "url": "https://silicagel.id/silica-gel-natural/",
+        "brand": {
+          "@type": "Brand",
+          "name": "DESICCANTO"
+        },
+        "manufacturer": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      }
+    ]
+  },
+  "https://silicagel.id/silica-gel-white/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/silica-gel-white/#webpage",
+        "url": "https://silicagel.id/silica-gel-white/",
+        "name": "Silica Gel White: Penyerap Lembab untuk Makanan dan Non-Makanan.",
+        "description": "Silica gel white dapat digunakan untuk berbagai kebutuhan untuk makanan dan non-makanan berdasarkan spesifikasi dan kemasan. SILICAGEL.ID",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/silica-gel-white/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Silica Gel White: Penyerap Lembab untuk Makanan dan Non-Makanan.",
+            "item": "https://silicagel.id/silica-gel-white/"
+          }
+        ]
+      },
+      {
+        "@type": "Product",
+        "@id": "https://silicagel.id/silica-gel-white/#product",
+        "name": "Silica Gel White: Penyerap Lembab untuk Makanan dan Non-Makanan.",
+        "description": "Silica gel white dapat digunakan untuk berbagai kebutuhan untuk makanan dan non-makanan berdasarkan spesifikasi dan kemasan. SILICAGEL.ID",
+        "url": "https://silicagel.id/silica-gel-white/",
+        "brand": {
+          "@type": "Brand",
+          "name": "DESICCANTO"
+        },
+        "manufacturer": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      }
+    ]
+  },
+  "https://silicagel.id/jika-silica-gel-tertelan/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/jika-silica-gel-tertelan/#webpage",
+        "url": "https://silicagel.id/jika-silica-gel-tertelan/",
+        "name": "Jika Silica Gel Tertelan: Panduan P3K",
+        "description": "Panduan Jika Silica Gel Tertelan akan dijelaskan secara lengkap metode pertolongan pertama yang benar - Guide & Tips - SILICAGEL.ID",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/jika-silica-gel-tertelan/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Jika Silica Gel Tertelan: Panduan P3K",
+            "item": "https://silicagel.id/jika-silica-gel-tertelan/"
+          }
+        ]
+      },
+      {
+        "@type": [
+          "TechArticle",
+          "CreativeWork"
+        ],
+        "@id": "https://silicagel.id/jika-silica-gel-tertelan/#article",
+        "headline": "Jika Silica Gel Tertelan: Panduan P3K",
+        "description": "Panduan Jika Silica Gel Tertelan akan dijelaskan secara lengkap metode pertolongan pertama yang benar - Guide & Tips - SILICAGEL.ID",
+        "url": "https://silicagel.id/jika-silica-gel-tertelan/",
+        "author": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "mainEntityOfPage": {
+          "@id": "https://silicagel.id/jika-silica-gel-tertelan/#webpage"
+        },
+        "inLanguage": "id-ID"
+      }
+    ]
+  },
+  "https://silicagel.id/hubungan-silicagel-terhadap-lembab/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/hubungan-silicagel-terhadap-lembab/#webpage",
+        "url": "https://silicagel.id/hubungan-silicagel-terhadap-lembab/",
+        "name": "Hubungan Silica Gel Terhadap Lembab | SILICAGEL.ID",
+        "description": "Hubungan Silicagel Terhadap Lembab: Penjelasan komperhensif volume ruang, dan suhu sangat mempengaruhi kebutuhan silicagel yang anda butuhkan",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/hubungan-silicagel-terhadap-lembab/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Hubungan Silica Gel Terhadap Lembab | SILICAGEL.ID",
+            "item": "https://silicagel.id/hubungan-silicagel-terhadap-lembab/"
+          }
+        ]
+      },
+      {
+        "@type": [
+          "TechArticle",
+          "CreativeWork"
+        ],
+        "@id": "https://silicagel.id/hubungan-silicagel-terhadap-lembab/#article",
+        "headline": "Hubungan Silica Gel Terhadap Lembab | SILICAGEL.ID",
+        "description": "Hubungan Silicagel Terhadap Lembab: Penjelasan komperhensif volume ruang, dan suhu sangat mempengaruhi kebutuhan silicagel yang anda butuhkan",
+        "url": "https://silicagel.id/hubungan-silicagel-terhadap-lembab/",
+        "author": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "mainEntityOfPage": {
+          "@id": "https://silicagel.id/hubungan-silicagel-terhadap-lembab/#webpage"
+        },
+        "inLanguage": "id-ID"
+      }
+    ]
+  },
+  "https://silicagel.id/volume-ruang-terhadap-desiccant/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/volume-ruang-terhadap-desiccant/#webpage",
+        "url": "https://silicagel.id/volume-ruang-terhadap-desiccant/",
+        "name": "Volume Ruang Terhadap Desiccant | SILICAGEL.ID",
+        "description": "Hubungan antara volume ruang tertutup dan kebutuhan desiccant dikendalikan oleh hukum-hukum psikrometri udara lembap. - SILICAGEL.ID",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/volume-ruang-terhadap-desiccant/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Volume Ruang Terhadap Desiccant | SILICAGEL.ID",
+            "item": "https://silicagel.id/volume-ruang-terhadap-desiccant/"
+          }
+        ]
+      },
+      {
+        "@type": [
+          "TechArticle",
+          "CreativeWork"
+        ],
+        "@id": "https://silicagel.id/volume-ruang-terhadap-desiccant/#article",
+        "headline": "Volume Ruang Terhadap Desiccant | SILICAGEL.ID",
+        "description": "Hubungan antara volume ruang tertutup dan kebutuhan desiccant dikendalikan oleh hukum-hukum psikrometri udara lembap. - SILICAGEL.ID",
+        "url": "https://silicagel.id/volume-ruang-terhadap-desiccant/",
+        "author": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "mainEntityOfPage": {
+          "@id": "https://silicagel.id/volume-ruang-terhadap-desiccant/#webpage"
+        },
+        "inLanguage": "id-ID"
+      }
+    ]
+  },
+  "https://silicagel.id/silica-gel-blue-kamera/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/silica-gel-blue-kamera/#webpage",
+        "url": "https://silicagel.id/silica-gel-blue-kamera/",
+        "name": "Silica Gel Blue Kamera: Solusi Terbaik Mencegah Jamur Lensa",
+        "description": "Gunakan silica gel blue kamera untuk cegah jamur lensa kamera Anda. Pelajari analisa kimia dan cara pakainya. Bisa beli disini - SILICAGEL.ID",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/silica-gel-blue-kamera/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Silica Gel Blue Kamera: Solusi Terbaik Mencegah Jamur Lensa",
+            "item": "https://silicagel.id/silica-gel-blue-kamera/"
+          }
+        ]
+      },
+      {
+        "@type": [
+          "TechArticle",
+          "CreativeWork"
+        ],
+        "@id": "https://silicagel.id/silica-gel-blue-kamera/#article",
+        "headline": "Silica Gel Blue Kamera: Solusi Terbaik Mencegah Jamur Lensa",
+        "description": "Gunakan silica gel blue kamera untuk cegah jamur lensa kamera Anda. Pelajari analisa kimia dan cara pakainya. Bisa beli disini - SILICAGEL.ID",
+        "url": "https://silicagel.id/silica-gel-blue-kamera/",
+        "author": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "mainEntityOfPage": {
+          "@id": "https://silicagel.id/silica-gel-blue-kamera/#webpage"
+        },
+        "inLanguage": "id-ID"
+      }
+    ]
+  },
+  "https://silicagel.id/silica-gel-untuk-makanan/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/silica-gel-untuk-makanan/#webpage",
+        "url": "https://silicagel.id/silica-gel-untuk-makanan/",
+        "name": "Silica Gel untuk Makanan, Apakah Aman?",
+        "description": "Silica Gel untuk Makanan membantu menjaga keripik, biskuit, dan produk kering lainnya agar tetap kering dan berkualitas - SILICAGEL.ID",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/silica-gel-untuk-makanan/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Silica Gel untuk Makanan, Apakah Aman?",
+            "item": "https://silicagel.id/silica-gel-untuk-makanan/"
+          }
+        ]
+      },
+      {
+        "@type": [
+          "TechArticle",
+          "CreativeWork"
+        ],
+        "@id": "https://silicagel.id/silica-gel-untuk-makanan/#article",
+        "headline": "Silica Gel untuk Makanan, Apakah Aman?",
+        "description": "Silica Gel untuk Makanan membantu menjaga keripik, biskuit, dan produk kering lainnya agar tetap kering dan berkualitas - SILICAGEL.ID",
+        "url": "https://silicagel.id/silica-gel-untuk-makanan/",
+        "author": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "mainEntityOfPage": {
+          "@id": "https://silicagel.id/silica-gel-untuk-makanan/#webpage"
+        },
+        "inLanguage": "id-ID"
+      }
+    ]
+  },
+  "https://silicagel.id/silica-gel-vs-desiccant/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/silica-gel-vs-desiccant/#webpage",
+        "url": "https://silicagel.id/silica-gel-vs-desiccant/",
+        "name": "Silica Gel vs Desiccant, Apa Bedanya?",
+        "description": "Silica gel bukan satu-satunya desiccant. Baca tentang perbandingan silica gel vs desiccant secara mendalam - Informasi Produk - SILICAGEL.ID",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/silica-gel-vs-desiccant/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Silica Gel vs Desiccant, Apa Bedanya?",
+            "item": "https://silicagel.id/silica-gel-vs-desiccant/"
+          }
+        ]
+      },
+      {
+        "@type": [
+          "TechArticle",
+          "CreativeWork"
+        ],
+        "@id": "https://silicagel.id/silica-gel-vs-desiccant/#article",
+        "headline": "Silica Gel vs Desiccant, Apa Bedanya?",
+        "description": "Silica gel bukan satu-satunya desiccant. Baca tentang perbandingan silica gel vs desiccant secara mendalam - Informasi Produk - SILICAGEL.ID",
+        "url": "https://silicagel.id/silica-gel-vs-desiccant/",
+        "author": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "mainEntityOfPage": {
+          "@id": "https://silicagel.id/silica-gel-vs-desiccant/#webpage"
+        },
+        "inLanguage": "id-ID"
+      }
+    ]
+  },
+  "https://silicagel.id/silica-gel-desiccanto-surabaya/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/silica-gel-desiccanto-surabaya/#webpage",
+        "url": "https://silicagel.id/silica-gel-desiccanto-surabaya/",
+        "name": "Silica Gel Desiccanto Surabaya – SILICAGEL.ID",
+        "description": "Silica Gel Desiccanto adalah Distributor Terbesar di Surabaya untuk rantai pasok kebutuhan Retail & kebutuhan Industri - SILICAGEL.ID",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/silica-gel-desiccanto-surabaya/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Silica Gel Desiccanto Surabaya – SILICAGEL.ID",
+            "item": "https://silicagel.id/silica-gel-desiccanto-surabaya/"
+          }
+        ]
+      },
+      {
+        "@type": [
+          "TechArticle",
+          "CreativeWork"
+        ],
+        "@id": "https://silicagel.id/silica-gel-desiccanto-surabaya/#article",
+        "headline": "Silica Gel Desiccanto Surabaya – SILICAGEL.ID",
+        "description": "Silica Gel Desiccanto adalah Distributor Terbesar di Surabaya untuk rantai pasok kebutuhan Retail & kebutuhan Industri - SILICAGEL.ID",
+        "url": "https://silicagel.id/silica-gel-desiccanto-surabaya/",
+        "author": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "mainEntityOfPage": {
+          "@id": "https://silicagel.id/silica-gel-desiccanto-surabaya/#webpage"
+        },
+        "inLanguage": "id-ID"
+      }
+    ]
+  },
+  "https://silicagel.id/analisis-keamanan-silica-gel-blue/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/analisis-keamanan-silica-gel-blue/#webpage",
+        "url": "https://silicagel.id/analisis-keamanan-silica-gel-blue/",
+        "name": "Analisis Silica Gel Blue",
+        "description": "Pelajari Analisis Batas Aman Penggunaan Silica Gel Blue termasuk evaluasi toksikologi, prosedur penanganan darurat, & kajian regulasi global",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/analisis-keamanan-silica-gel-blue/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Analisis Silica Gel Blue",
+            "item": "https://silicagel.id/analisis-keamanan-silica-gel-blue/"
+          }
+        ]
+      },
+      {
+        "@type": [
+          "TechArticle",
+          "CreativeWork"
+        ],
+        "@id": "https://silicagel.id/analisis-keamanan-silica-gel-blue/#article",
+        "headline": "Analisis Silica Gel Blue",
+        "description": "Pelajari Analisis Batas Aman Penggunaan Silica Gel Blue termasuk evaluasi toksikologi, prosedur penanganan darurat, & kajian regulasi global",
+        "url": "https://silicagel.id/analisis-keamanan-silica-gel-blue/",
+        "author": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "mainEntityOfPage": {
+          "@id": "https://silicagel.id/analisis-keamanan-silica-gel-blue/#webpage"
+        },
+        "inLanguage": "id-ID"
+      }
+    ]
+  },
+  "https://silicagel.id/scented-desiccant-artinya/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/scented-desiccant-artinya/#webpage",
+        "url": "https://silicagel.id/scented-desiccant-artinya/",
+        "name": "Scented Desiccant Artinya – SILICAGEL.ID",
+        "description": "Scented Desiccant Artinya: desikan pelepas aroma dan komposisi SiO₂·nH₂O, mekanisme adsorpsi-uap aromatik, kinetika pelepasan & aplikasinya.",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/scented-desiccant-artinya/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Scented Desiccant Artinya – SILICAGEL.ID",
+            "item": "https://silicagel.id/scented-desiccant-artinya/"
+          }
+        ]
+      },
+      {
+        "@type": [
+          "TechArticle",
+          "CreativeWork"
+        ],
+        "@id": "https://silicagel.id/scented-desiccant-artinya/#article",
+        "headline": "Scented Desiccant Artinya – SILICAGEL.ID",
+        "description": "Scented Desiccant Artinya: desikan pelepas aroma dan komposisi SiO₂·nH₂O, mekanisme adsorpsi-uap aromatik, kinetika pelepasan & aplikasinya.",
+        "url": "https://silicagel.id/scented-desiccant-artinya/",
+        "author": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "mainEntityOfPage": {
+          "@id": "https://silicagel.id/scented-desiccant-artinya/#webpage"
+        },
+        "inLanguage": "id-ID"
+      }
+    ]
+  },
+  "https://silicagel.id/produsen-silica-gel-desiccanto/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/produsen-silica-gel-desiccanto/#webpage",
+        "url": "https://silicagel.id/produsen-silica-gel-desiccanto/",
+        "name": "Produsen Silica Gel Desiccanto – SILICAGEL.ID",
+        "description": "Produsen Silica Gel Desiccanto Mampu Melayani Skala Besar Untuk Industri. Pembelian Call +6281331949115 - Silica Gel Products SILICAGEL.ID",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/produsen-silica-gel-desiccanto/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Produsen Silica Gel Desiccanto – SILICAGEL.ID",
+            "item": "https://silicagel.id/produsen-silica-gel-desiccanto/"
+          }
+        ]
+      },
+      {
+        "@type": [
+          "TechArticle",
+          "CreativeWork"
+        ],
+        "@id": "https://silicagel.id/produsen-silica-gel-desiccanto/#article",
+        "headline": "Produsen Silica Gel Desiccanto – SILICAGEL.ID",
+        "description": "Produsen Silica Gel Desiccanto Mampu Melayani Skala Besar Untuk Industri. Pembelian Call +6281331949115 - Silica Gel Products SILICAGEL.ID",
+        "url": "https://silicagel.id/produsen-silica-gel-desiccanto/",
+        "author": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "mainEntityOfPage": {
+          "@id": "https://silicagel.id/produsen-silica-gel-desiccanto/#webpage"
+        },
+        "inLanguage": "id-ID"
+      }
+    ]
+  },
+  "https://silicagel.id/silica-gel-white-surabaya/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/silica-gel-white-surabaya/#webpage",
+        "url": "https://silicagel.id/silica-gel-white-surabaya/",
+        "name": "Silica Gel White Surabaya – DESICCANTO",
+        "description": "Pelajari karakteristik material, mekanisme adsorpsi, & aplikasi industri untuk kebutuhan manufaktur Silica Gel White di Surabaya SILICAGEL.ID",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/silica-gel-white-surabaya/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Silica Gel White Surabaya – DESICCANTO",
+            "item": "https://silicagel.id/silica-gel-white-surabaya/"
+          }
+        ]
+      },
+      {
+        "@type": [
+          "TechArticle",
+          "CreativeWork"
+        ],
+        "@id": "https://silicagel.id/silica-gel-white-surabaya/#article",
+        "headline": "Silica Gel White Surabaya – DESICCANTO",
+        "description": "Pelajari karakteristik material, mekanisme adsorpsi, & aplikasi industri untuk kebutuhan manufaktur Silica Gel White di Surabaya SILICAGEL.ID",
+        "url": "https://silicagel.id/silica-gel-white-surabaya/",
+        "author": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "mainEntityOfPage": {
+          "@id": "https://silicagel.id/silica-gel-white-surabaya/#webpage"
+        },
+        "inLanguage": "id-ID"
+      }
+    ]
+  },
+  "https://silicagel.id/silica-gel-orange/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/silica-gel-orange/#webpage",
+        "url": "https://silicagel.id/silica-gel-orange/",
+        "name": "Silica Gel Orange: EcoFriendly Desiccant",
+        "description": "Silica Gel Orange sebagai solusi mutakhir yang bebas kobalt, ramah lingkungan, sekaligus memiliki performa penyerapan air yang sangat tinggi.",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/silica-gel-orange/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Silica Gel Orange: EcoFriendly Desiccant",
+            "item": "https://silicagel.id/silica-gel-orange/"
+          }
+        ]
+      },
+      {
+        "@type": "Product",
+        "@id": "https://silicagel.id/silica-gel-orange/#product",
+        "name": "Silica Gel Orange: EcoFriendly Desiccant",
+        "description": "Silica Gel Orange sebagai solusi mutakhir yang bebas kobalt, ramah lingkungan, sekaligus memiliki performa penyerapan air yang sangat tinggi.",
+        "url": "https://silicagel.id/silica-gel-orange/",
+        "brand": {
+          "@type": "Brand",
+          "name": "DESICCANTO"
+        },
+        "manufacturer": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      }
+    ]
+  },
+  "https://silicagel.id/silica-gel-di-surabaya/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/silica-gel-di-surabaya/#webpage",
+        "url": "https://silicagel.id/silica-gel-di-surabaya/",
+        "name": "Sintesis, Karakterisasi, dan Aplikasi Silica Gel Di Surabaya: Inovasi Material Berbasis Limbah Agroindustri hingga Komersialisasi Desikan Industri",
+        "description": "Produk Silica Gel di Surabaya sebagai bentuk dukungan supply chain untuk pusat logistik, perdagangan, dan kawasan manufaktur terbesar",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/silica-gel-di-surabaya/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Sintesis, Karakterisasi, dan Aplikasi Silica Gel Di Surabaya: Inovasi Material Berbasis Limbah Agroindustri hingga Komersialisasi Desikan Industri",
+            "item": "https://silicagel.id/silica-gel-di-surabaya/"
+          }
+        ]
+      },
+      {
+        "@type": [
+          "TechArticle",
+          "CreativeWork"
+        ],
+        "@id": "https://silicagel.id/silica-gel-di-surabaya/#article",
+        "headline": "Sintesis, Karakterisasi, dan Aplikasi Silica Gel Di Surabaya: Inovasi Material Berbasis Limbah Agroindustri hingga Komersialisasi Desikan Industri",
+        "description": "Produk Silica Gel di Surabaya sebagai bentuk dukungan supply chain untuk pusat logistik, perdagangan, dan kawasan manufaktur terbesar",
+        "url": "https://silicagel.id/silica-gel-di-surabaya/",
+        "author": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "mainEntityOfPage": {
+          "@id": "https://silicagel.id/silica-gel-di-surabaya/#webpage"
+        },
+        "inLanguage": "id-ID"
+      }
+    ]
+  },
+  "https://silicagel.id/apa-itu-desiccant/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/apa-itu-desiccant/#webpage",
+        "url": "https://silicagel.id/apa-itu-desiccant/",
+        "name": "Apa Itu Desiccant?",
+        "description": "Apa Itu Desiccant? Definisi dan penjelasan lengkap ada disini termasuk jenis - jenis desiccant dan fungsinya - SILICAGEL.ID",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/apa-itu-desiccant/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Apa Itu Desiccant?",
+            "item": "https://silicagel.id/apa-itu-desiccant/"
+          }
+        ]
+      },
+      {
+        "@type": [
+          "TechArticle",
+          "CreativeWork"
+        ],
+        "@id": "https://silicagel.id/apa-itu-desiccant/#article",
+        "headline": "Apa Itu Desiccant?",
+        "description": "Apa Itu Desiccant? Definisi dan penjelasan lengkap ada disini termasuk jenis - jenis desiccant dan fungsinya - SILICAGEL.ID",
+        "url": "https://silicagel.id/apa-itu-desiccant/",
+        "author": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "mainEntityOfPage": {
+          "@id": "https://silicagel.id/apa-itu-desiccant/#webpage"
+        },
+        "inLanguage": "id-ID"
+      }
+    ]
+  },
+  "https://silicagel.id/silica-gel-white-vs-silica-gel-blue/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/silica-gel-white-vs-silica-gel-blue/#webpage",
+        "url": "https://silicagel.id/silica-gel-white-vs-silica-gel-blue/",
+        "name": "Analisis Komparatif Silica Gel White vs Silica Gel Blue",
+        "description": "Perbedaan Silica Gel White vs Silica Gel Blue : Analisis Komparatif Fisikokimia, Mekanisme Dan Penjelasan - Silica Gel Products SILICAGEL.ID",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/silica-gel-white-vs-silica-gel-blue/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Analisis Komparatif Silica Gel White vs Silica Gel Blue",
+            "item": "https://silicagel.id/silica-gel-white-vs-silica-gel-blue/"
+          }
+        ]
+      },
+      {
+        "@type": [
+          "TechArticle",
+          "CreativeWork"
+        ],
+        "@id": "https://silicagel.id/silica-gel-white-vs-silica-gel-blue/#article",
+        "headline": "Analisis Komparatif Silica Gel White vs Silica Gel Blue",
+        "description": "Perbedaan Silica Gel White vs Silica Gel Blue : Analisis Komparatif Fisikokimia, Mekanisme Dan Penjelasan - Silica Gel Products SILICAGEL.ID",
+        "url": "https://silicagel.id/silica-gel-white-vs-silica-gel-blue/",
+        "author": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "mainEntityOfPage": {
+          "@id": "https://silicagel.id/silica-gel-white-vs-silica-gel-blue/#webpage"
+        },
+        "inLanguage": "id-ID"
+      }
+    ]
+  },
+  "https://silicagel.id/apa-itu-silica-gel/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/apa-itu-silica-gel/#webpage",
+        "url": "https://silicagel.id/apa-itu-silica-gel/",
+        "name": "Apa Itu Silica Gel? Fungsi, Jenis, Manfaat, dan Cara Menggunakannya",
+        "description": "Pelajari fungsi, cara kerja, jenis, manfaat, penggunaan, keamanan, dan cara menentukan kebutuhan silica gel untuk berbagai produk.",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/apa-itu-silica-gel/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Apa Itu Silica Gel? Fungsi, Jenis, Manfaat, dan Cara Menggunakannya",
+            "item": "https://silicagel.id/apa-itu-silica-gel/"
+          }
+        ]
+      },
+      {
+        "@type": [
+          "TechArticle",
+          "CreativeWork"
+        ],
+        "@id": "https://silicagel.id/apa-itu-silica-gel/#article",
+        "headline": "Apa Itu Silica Gel? Fungsi, Jenis, Manfaat, dan Cara Menggunakannya",
+        "description": "Pelajari fungsi, cara kerja, jenis, manfaat, penggunaan, keamanan, dan cara menentukan kebutuhan silica gel untuk berbagai produk.",
+        "url": "https://silicagel.id/apa-itu-silica-gel/",
+        "author": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "mainEntityOfPage": {
+          "@id": "https://silicagel.id/apa-itu-silica-gel/#webpage"
+        },
+        "inLanguage": "id-ID"
+      }
+    ]
+  },
+  "https://silicagel.id/desiccant/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/desiccant/#webpage",
+        "url": "https://silicagel.id/desiccant/",
+        "name": "Desiccant: Jenis Material, Mekanisme Kerja, dan Aplikasi Industri",
+        "description": "Pelajari jenis desiccant, cara kerja, karakteristik material, dan aplikasinya untuk kemasan, industri, gudang, serta kontainer ekspor - SILICAGEL.ID",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/desiccant/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Desiccant: Jenis Material, Mekanisme Kerja, dan Aplikasi Industri",
+            "item": "https://silicagel.id/desiccant/"
+          }
+        ]
+      },
+      {
+        "@type": [
+          "TechArticle",
+          "CreativeWork"
+        ],
+        "@id": "https://silicagel.id/desiccant/#article",
+        "headline": "Desiccant: Jenis Material, Mekanisme Kerja, dan Aplikasi Industri",
+        "description": "Pelajari jenis desiccant, cara kerja, karakteristik material, dan aplikasinya untuk kemasan, industri, gudang, serta kontainer ekspor - SILICAGEL.ID",
+        "url": "https://silicagel.id/desiccant/",
+        "author": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "mainEntityOfPage": {
+          "@id": "https://silicagel.id/desiccant/#webpage"
+        },
+        "inLanguage": "id-ID"
+      }
+    ]
+  },
+  "https://silicagel.id/articles/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/articles/#webpage",
+        "url": "https://silicagel.id/articles/",
+        "name": "Articles Silica Gel & Desiccant",
+        "description": "Baca Artikel Silica Gel untuk memahami cara kerja desiccant dan solusi pengendalian kelembapan yang sesuai dengan kebutuhan Anda.",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/articles/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Articles Silica Gel & Desiccant",
+            "item": "https://silicagel.id/articles/"
+          }
+        ]
+      },
+      {
+        "@type": [
+          "TechArticle",
+          "CreativeWork"
+        ],
+        "@id": "https://silicagel.id/articles/#article",
+        "headline": "Articles Silica Gel & Desiccant",
+        "description": "Baca Artikel Silica Gel untuk memahami cara kerja desiccant dan solusi pengendalian kelembapan yang sesuai dengan kebutuhan Anda.",
+        "url": "https://silicagel.id/articles/",
+        "author": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "mainEntityOfPage": {
+          "@id": "https://silicagel.id/articles/#webpage"
+        },
+        "inLanguage": "id-ID"
+      }
+    ]
+  },
+  "https://silicagel.id/kebijakan-cookie/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/kebijakan-cookie/#webpage",
+        "url": "https://silicagel.id/kebijakan-cookie/",
+        "name": "Kebijakan Cookie",
+        "description": "Kebijakan Cookie SilicaGel.id menjelaskan penggunaan cookies, analitik, iklan, layanan pihak ketiga, dan cara mengelola cookies.",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/kebijakan-cookie/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Kebijakan Cookie",
+            "item": "https://silicagel.id/kebijakan-cookie/"
+          }
+        ]
+      }
+    ]
+  },
+  "https://silicagel.id/silica-gel/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/silica-gel/#webpage",
+        "url": "https://silicagel.id/silica-gel/",
+        "name": "Silica Gel: Jenis, Struktur dan Fungsi | SILICAGEL.ID",
+        "description": "Silica gel adalah material berbasis silikon dioksida sebagai pengendali kelembapan untuk menjaga produk tetap kering selama penyimpanan pengemasan & pengiriman.",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/silica-gel/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Silica Gel: Jenis, Struktur dan Fungsi | SILICAGEL.ID",
+            "item": "https://silicagel.id/silica-gel/"
+          }
+        ]
+      },
+      {
+        "@type": [
+          "TechArticle",
+          "CreativeWork"
+        ],
+        "@id": "https://silicagel.id/silica-gel/#article",
+        "headline": "Silica Gel: Jenis, Struktur dan Fungsi | SILICAGEL.ID",
+        "description": "Silica gel adalah material berbasis silikon dioksida sebagai pengendali kelembapan untuk menjaga produk tetap kering selama penyimpanan pengemasan & pengiriman.",
+        "url": "https://silicagel.id/silica-gel/",
+        "author": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "mainEntityOfPage": {
+          "@id": "https://silicagel.id/silica-gel/#webpage"
+        },
+        "inLanguage": "id-ID"
+      }
+    ]
+  },
+  "https://silicagel.id/terms-conditions/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/terms-conditions/#webpage",
+        "url": "https://silicagel.id/terms-conditions/",
+        "name": "Syarat & Ketentuan",
+        "description": "Syarat dan Ketentuan penggunaan termasuk penggunaan informasi, konten, kalkulator, tautan pihak ketiga, dan batas tanggung jawab.",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/terms-conditions/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Syarat & Ketentuan",
+            "item": "https://silicagel.id/terms-conditions/"
+          }
+        ]
+      }
+    ]
+  },
+  "https://silicagel.id/hubungi-kami/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/hubungi-kami/#webpage",
+        "url": "https://silicagel.id/hubungi-kami/",
+        "name": "Kontak",
+        "description": "Silahkan Hubungi Kami Konsultasikan kebutuhan bisnis anda, kami siap membantu dan memberikan informasi dan pelayanan terbaik. SILICAGEL.ID",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/hubungi-kami/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Kontak",
+            "item": "https://silicagel.id/hubungi-kami/"
+          }
+        ]
+      },
+      {
+        "@type": [
+          "TechArticle",
+          "CreativeWork"
+        ],
+        "@id": "https://silicagel.id/hubungi-kami/#article",
+        "headline": "Kontak",
+        "description": "Silahkan Hubungi Kami Konsultasikan kebutuhan bisnis anda, kami siap membantu dan memberikan informasi dan pelayanan terbaik. SILICAGEL.ID",
+        "url": "https://silicagel.id/hubungi-kami/",
+        "author": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "mainEntityOfPage": {
+          "@id": "https://silicagel.id/hubungi-kami/#webpage"
+        },
+        "inLanguage": "id-ID"
+      }
+    ]
+  },
+  "https://silicagel.id/kalkulator-silica-gel-dan-desiccant/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/kalkulator-silica-gel-dan-desiccant/#webpage",
+        "url": "https://silicagel.id/kalkulator-silica-gel-dan-desiccant/",
+        "name": "Kalkulator",
+        "description": "Hitung kebutuhan silica gel dan desiccant berdasarkan volume, jenis material, dan durasi penyimpanan untuk aplikasi industri dan household.",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/kalkulator-silica-gel-dan-desiccant/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Kalkulator",
+            "item": "https://silicagel.id/kalkulator-silica-gel-dan-desiccant/"
+          }
+        ]
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://silicagel.id/kalkulator-silica-gel-dan-desiccant/#webapp",
+        "name": "Kalkulator",
+        "url": "https://silicagel.id/kalkulator-silica-gel-dan-desiccant/",
+        "description": "Hitung kebutuhan silica gel dan desiccant berdasarkan volume, jenis material, dan durasi penyimpanan untuk aplikasi industri dan household.",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "All",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "IDR"
+        },
+        "provider": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      }
+    ]
+  },
+  "https://silicagel.id/price-list-products/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/price-list-products/#webpage",
+        "url": "https://silicagel.id/price-list-products/",
+        "name": "Price List Products",
+        "description": "Lihat daftar harga silica gel dan desiccant lengkap untuk kebutuhan industri, packaging, elektronik, dan penyimpanan. Pesan produk berkualitas di SILICAGEL.ID.",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/price-list-products/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Price List Products",
+            "item": "https://silicagel.id/price-list-products/"
+          }
+        ]
+      },
+      {
+        "@type": [
+          "TechArticle",
+          "CreativeWork"
+        ],
+        "@id": "https://silicagel.id/price-list-products/#article",
+        "headline": "Price List Products",
+        "description": "Lihat daftar harga silica gel dan desiccant lengkap untuk kebutuhan industri, packaging, elektronik, dan penyimpanan. Pesan produk berkualitas di SILICAGEL.ID.",
+        "url": "https://silicagel.id/price-list-products/",
+        "author": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "mainEntityOfPage": {
+          "@id": "https://silicagel.id/price-list-products/#webpage"
+        },
+        "inLanguage": "id-ID"
+      }
+    ]
+  },
+  "https://silicagel.id/tentang-desiccanto/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/tentang-desiccanto/#webpage",
+        "url": "https://silicagel.id/tentang-desiccanto/",
+        "name": "Tentang Desiccanto",
+        "description": "Desiccanto adalah brand yang berfokus pada solusi pengendalian kelembapan untuk melindungi produk selama penyimpanan dan pengiriman.",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/tentang-desiccanto/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Tentang Desiccanto",
+            "item": "https://silicagel.id/tentang-desiccanto/"
+          }
+        ]
+      },
+      {
+        "@type": [
+          "TechArticle",
+          "CreativeWork"
+        ],
+        "@id": "https://silicagel.id/tentang-desiccanto/#article",
+        "headline": "Tentang Desiccanto",
+        "description": "Desiccanto adalah brand yang berfokus pada solusi pengendalian kelembapan untuk melindungi produk selama penyimpanan dan pengiriman.",
+        "url": "https://silicagel.id/tentang-desiccanto/",
+        "author": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "mainEntityOfPage": {
+          "@id": "https://silicagel.id/tentang-desiccanto/#webpage"
+        },
+        "inLanguage": "id-ID"
+      }
+    ]
+  },
+  "https://silicagel.id/kebijakan-privasi/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/kebijakan-privasi/#webpage",
+        "url": "https://silicagel.id/kebijakan-privasi/",
+        "name": "Kebijakan Privasi",
+        "description": "Kebijakan Privasi SilicaGel.id menjelaskan pengumpulan, penggunaan, cookies, analitik, iklan, dan perlindungan informasi pengunjung.",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/kebijakan-privasi/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Kebijakan Privasi",
+            "item": "https://silicagel.id/kebijakan-privasi/"
+          }
+        ]
+      }
+    ]
+  },
+  "https://silicagel.id/disclaimer/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/disclaimer/#webpage",
+        "url": "https://silicagel.id/disclaimer/",
+        "name": "Disclaimer",
+        "description": "Disclaimer SILICAGEL.ID Kami bertujuan untuk mengedukasi masyarakat umum yang kurang memahami tentang Desiccant dan Silica Gel.",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/disclaimer/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Disclaimer",
+            "item": "https://silicagel.id/disclaimer/"
+          }
+        ]
+      }
+    ]
+  },
+  "https://silicagel.id/category/application/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/category/application/#webpage",
+        "url": "https://silicagel.id/category/application/",
+        "name": "Application",
+        "description": "Application adalah pengunaan silica gel dan desiccant untuk aplikasi makanan, elektronik, kayu, industri, penyimpanan, pengiriman dan penggunaan lainya",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/category/application/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Application",
+            "item": "https://silicagel.id/category/application/"
+          }
+        ]
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": "https://silicagel.id/category/application/#collection",
+        "name": "Application",
+        "url": "https://silicagel.id/category/application/",
+        "description": "Application adalah pengunaan silica gel dan desiccant untuk aplikasi makanan, elektronik, kayu, industri, penyimpanan, pengiriman dan penggunaan lainya",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        }
+      }
+    ]
+  },
+  "https://silicagel.id/category/desiccant-products/container-desiccant/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/category/desiccant-products/container-desiccant/#webpage",
+        "url": "https://silicagel.id/category/desiccant-products/container-desiccant/",
+        "name": "Container Desiccant",
+        "description": "Pelajari container desiccant, fungsi dan cara kerjanya untuk membantu mengendalikan kelembapan dan kondensasi selama pengiriman dalam kontainer.",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/category/desiccant-products/container-desiccant/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Container Desiccant",
+            "item": "https://silicagel.id/category/desiccant-products/container-desiccant/"
+          }
+        ]
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": "https://silicagel.id/category/desiccant-products/container-desiccant/#collection",
+        "name": "Container Desiccant",
+        "url": "https://silicagel.id/category/desiccant-products/container-desiccant/",
+        "description": "Pelajari container desiccant, fungsi dan cara kerjanya untuk membantu mengendalikan kelembapan dan kondensasi selama pengiriman dalam kontainer.",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        }
+      }
+    ]
+  },
+  "https://silicagel.id/category/desiccant-products/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/category/desiccant-products/#webpage",
+        "url": "https://silicagel.id/category/desiccant-products/",
+        "name": "Desiccant Products",
+        "description": "Desiccant Products adalah kategori yang mempelajari semua produk desiccant antara lain silica gel, kalsium klorida, bentonite, zeolite dan molecular sieve",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/category/desiccant-products/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Desiccant Products",
+            "item": "https://silicagel.id/category/desiccant-products/"
+          }
+        ]
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": "https://silicagel.id/category/desiccant-products/#collection",
+        "name": "Desiccant Products",
+        "url": "https://silicagel.id/category/desiccant-products/",
+        "description": "Desiccant Products adalah kategori yang mempelajari semua produk desiccant antara lain silica gel, kalsium klorida, bentonite, zeolite dan molecular sieve",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        }
+      }
+    ]
+  },
+  "https://silicagel.id/category/desiccant-products/desiccant-serap-lembab-gantung/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/category/desiccant-products/desiccant-serap-lembab-gantung/#webpage",
+        "url": "https://silicagel.id/category/desiccant-products/desiccant-serap-lembab-gantung/",
+        "name": "Desiccant Serap Lembab Gantung",
+        "description": "Pelajari desiccant serap lembab gantung untuk menyerap kelembapan di dalam lemari baju gantung, cara penggunaan, dan untuk menjaga barang tetap kering.",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/category/desiccant-products/desiccant-serap-lembab-gantung/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Desiccant Serap Lembab Gantung",
+            "item": "https://silicagel.id/category/desiccant-products/desiccant-serap-lembab-gantung/"
+          }
+        ]
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": "https://silicagel.id/category/desiccant-products/desiccant-serap-lembab-gantung/#collection",
+        "name": "Desiccant Serap Lembab Gantung",
+        "url": "https://silicagel.id/category/desiccant-products/desiccant-serap-lembab-gantung/",
+        "description": "Pelajari desiccant serap lembab gantung untuk menyerap kelembapan di dalam lemari baju gantung, cara penggunaan, dan untuk menjaga barang tetap kering.",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        }
+      }
+    ]
+  },
+  "https://silicagel.id/category/desiccant-products/desiccant-serap-lembab-ruangan/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/category/desiccant-products/desiccant-serap-lembab-ruangan/#webpage",
+        "url": "https://silicagel.id/category/desiccant-products/desiccant-serap-lembab-ruangan/",
+        "name": "Desiccant Serap Lembab Ruangan",
+        "description": "Pelajari desiccant serap lembab ruangan untuk membantu mengendalikan kelembapan ruangan, fungsi, cara penggunaan, dan penggunaan lainnya - SILICAGEL.ID",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/category/desiccant-products/desiccant-serap-lembab-ruangan/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Desiccant Serap Lembab Ruangan",
+            "item": "https://silicagel.id/category/desiccant-products/desiccant-serap-lembab-ruangan/"
+          }
+        ]
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": "https://silicagel.id/category/desiccant-products/desiccant-serap-lembab-ruangan/#collection",
+        "name": "Desiccant Serap Lembab Ruangan",
+        "url": "https://silicagel.id/category/desiccant-products/desiccant-serap-lembab-ruangan/",
+        "description": "Pelajari desiccant serap lembab ruangan untuk membantu mengendalikan kelembapan ruangan, fungsi, cara penggunaan, dan penggunaan lainnya - SILICAGEL.ID",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        }
+      }
+    ]
+  },
+  "https://silicagel.id/category/guide-tips/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/category/guide-tips/#webpage",
+        "url": "https://silicagel.id/category/guide-tips/",
+        "name": "Guide Tips",
+        "description": "Guide & Tips adalah panduan silica gel dan desiccant memilih, menggunakan, dan menghitung kebutuhan silica gel serta desiccant untuk berbagai aplikasi.",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/category/guide-tips/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Guide Tips",
+            "item": "https://silicagel.id/category/guide-tips/"
+          }
+        ]
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": "https://silicagel.id/category/guide-tips/#collection",
+        "name": "Guide Tips",
+        "url": "https://silicagel.id/category/guide-tips/",
+        "description": "Guide & Tips adalah panduan silica gel dan desiccant memilih, menggunakan, dan menghitung kebutuhan silica gel serta desiccant untuk berbagai aplikasi.",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        }
+      }
+    ]
+  },
+  "https://silicagel.id/category/informasi-produk/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/category/informasi-produk/#webpage",
+        "url": "https://silicagel.id/category/informasi-produk/",
+        "name": "Informasi Produk",
+        "description": "Informasi Produk ini berisi kumpulan artikel yang membahas khusus tentang product knowledge atau info penting seputar produk disajikan secara lengkap.",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/category/informasi-produk/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Informasi Produk",
+            "item": "https://silicagel.id/category/informasi-produk/"
+          }
+        ]
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": "https://silicagel.id/category/informasi-produk/#collection",
+        "name": "Informasi Produk",
+        "url": "https://silicagel.id/category/informasi-produk/",
+        "description": "Informasi Produk ini berisi kumpulan artikel yang membahas khusus tentang product knowledge atau info penting seputar produk disajikan secara lengkap.",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        }
+      }
+    ]
+  },
+  "https://silicagel.id/category/packaging-storage/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/category/packaging-storage/#webpage",
+        "url": "https://silicagel.id/category/packaging-storage/",
+        "name": "Packaging Storage",
+        "description": "Packaging & Storage mempelajari penggunaan silica gel dan desiccant untuk packaging, penyimpanan, perlindungan produk, dan kelembapan. SILICAGEL.ID",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/category/packaging-storage/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Packaging Storage",
+            "item": "https://silicagel.id/category/packaging-storage/"
+          }
+        ]
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": "https://silicagel.id/category/packaging-storage/#collection",
+        "name": "Packaging Storage",
+        "url": "https://silicagel.id/category/packaging-storage/",
+        "description": "Packaging & Storage mempelajari penggunaan silica gel dan desiccant untuk packaging, penyimpanan, perlindungan produk, dan kelembapan. SILICAGEL.ID",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        }
+      }
+    ]
+  },
+  "https://silicagel.id/category/silica-gel-products/silica-gel-non-foodgrade/silica-gel-blue/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/category/silica-gel-products/silica-gel-non-foodgrade/silica-gel-blue/#webpage",
+        "url": "https://silicagel.id/category/silica-gel-products/silica-gel-non-foodgrade/silica-gel-blue/",
+        "name": "Silica Gel Blue",
+        "description": "Semua artikel yang membahas blue silica gel sintetis, karakteristik indikator warna, fungsi, kegunaan, dan penggunaannya sebagai desiccant.",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/category/silica-gel-products/silica-gel-non-foodgrade/silica-gel-blue/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Silica Gel Blue",
+            "item": "https://silicagel.id/category/silica-gel-products/silica-gel-non-foodgrade/silica-gel-blue/"
+          }
+        ]
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": "https://silicagel.id/category/silica-gel-products/silica-gel-non-foodgrade/silica-gel-blue/#collection",
+        "name": "Silica Gel Blue",
+        "url": "https://silicagel.id/category/silica-gel-products/silica-gel-non-foodgrade/silica-gel-blue/",
+        "description": "Semua artikel yang membahas blue silica gel sintetis, karakteristik indikator warna, fungsi, kegunaan, dan penggunaannya sebagai desiccant.",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        }
+      }
+    ]
+  },
+  "https://silicagel.id/category/silica-gel-products/silica-gel-non-foodgrade/silica-gel-flowers/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/category/silica-gel-products/silica-gel-non-foodgrade/silica-gel-flowers/#webpage",
+        "url": "https://silicagel.id/category/silica-gel-products/silica-gel-non-foodgrade/silica-gel-flowers/",
+        "name": "Silica Gel Flowers",
+        "description": "Kumpulan artikel mempelajari cara tepat menggunakan silica gel flowers untuk membantu mengawetkan dan mempertahankan bentuk dan warna bunga. SILICAGEL.ID",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/category/silica-gel-products/silica-gel-non-foodgrade/silica-gel-flowers/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Silica Gel Flowers",
+            "item": "https://silicagel.id/category/silica-gel-products/silica-gel-non-foodgrade/silica-gel-flowers/"
+          }
+        ]
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": "https://silicagel.id/category/silica-gel-products/silica-gel-non-foodgrade/silica-gel-flowers/#collection",
+        "name": "Silica Gel Flowers",
+        "url": "https://silicagel.id/category/silica-gel-products/silica-gel-non-foodgrade/silica-gel-flowers/",
+        "description": "Kumpulan artikel mempelajari cara tepat menggunakan silica gel flowers untuk membantu mengawetkan dan mempertahankan bentuk dan warna bunga. SILICAGEL.ID",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        }
+      }
+    ]
+  },
+  "https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/#webpage",
+        "url": "https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/",
+        "name": "Silica Gel Foodgrade",
+        "description": "Pelajari silica gel foodgrade, fungsi, jenis, karakteristik, dan penggunaannya untuk membantu mengendalikan kelembapan pada kemasan makanan.",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Silica Gel Foodgrade",
+            "item": "https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/"
+          }
+        ]
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": "https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/#collection",
+        "name": "Silica Gel Foodgrade",
+        "url": "https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/",
+        "description": "Pelajari silica gel foodgrade, fungsi, jenis, karakteristik, dan penggunaannya untuk membantu mengendalikan kelembapan pada kemasan makanan.",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        }
+      }
+    ]
+  },
+  "https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/silica-gel-natural/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/silica-gel-natural/#webpage",
+        "url": "https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/silica-gel-natural/",
+        "name": "Silica Gel Natural",
+        "description": "Pelajari silica gel natural, fungsi, karakteristik, kegunaan, dan aplikasinya sebagai desiccant untuk pengendalian kelembapan.",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/silica-gel-natural/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Silica Gel Natural",
+            "item": "https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/silica-gel-natural/"
+          }
+        ]
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": "https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/silica-gel-natural/#collection",
+        "name": "Silica Gel Natural",
+        "url": "https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/silica-gel-natural/",
+        "description": "Pelajari silica gel natural, fungsi, karakteristik, kegunaan, dan aplikasinya sebagai desiccant untuk pengendalian kelembapan.",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        }
+      }
+    ]
+  },
+  "https://silicagel.id/category/silica-gel-products/silica-gel-non-foodgrade/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/category/silica-gel-products/silica-gel-non-foodgrade/#webpage",
+        "url": "https://silicagel.id/category/silica-gel-products/silica-gel-non-foodgrade/",
+        "name": "Silica Gel Non Foodgrade",
+        "description": "Silica Gel Non-Foodgrade mempelajari jenis silica gel kimia sintetis, fungsi, karakteristik, untuk kebutuhan pengendalian kelembapan. - SILICAGEL.ID",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/category/silica-gel-products/silica-gel-non-foodgrade/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Silica Gel Non Foodgrade",
+            "item": "https://silicagel.id/category/silica-gel-products/silica-gel-non-foodgrade/"
+          }
+        ]
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": "https://silicagel.id/category/silica-gel-products/silica-gel-non-foodgrade/#collection",
+        "name": "Silica Gel Non Foodgrade",
+        "url": "https://silicagel.id/category/silica-gel-products/silica-gel-non-foodgrade/",
+        "description": "Silica Gel Non-Foodgrade mempelajari jenis silica gel kimia sintetis, fungsi, karakteristik, untuk kebutuhan pengendalian kelembapan. - SILICAGEL.ID",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        }
+      }
+    ]
+  },
+  "https://silicagel.id/category/silica-gel-products/silica-gel-non-foodgrade/silica-gel-orange/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/category/silica-gel-products/silica-gel-non-foodgrade/silica-gel-orange/#webpage",
+        "url": "https://silicagel.id/category/silica-gel-products/silica-gel-non-foodgrade/silica-gel-orange/",
+        "name": "Silica Gel Orange",
+        "description": "Artikel yang mempelajari apasaja tentang orange silica gel, karakteristik indikator warna, fungsi, kegunaan, dan penggunaannya sebagai desiccant.",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/category/silica-gel-products/silica-gel-non-foodgrade/silica-gel-orange/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Silica Gel Orange",
+            "item": "https://silicagel.id/category/silica-gel-products/silica-gel-non-foodgrade/silica-gel-orange/"
+          }
+        ]
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": "https://silicagel.id/category/silica-gel-products/silica-gel-non-foodgrade/silica-gel-orange/#collection",
+        "name": "Silica Gel Orange",
+        "url": "https://silicagel.id/category/silica-gel-products/silica-gel-non-foodgrade/silica-gel-orange/",
+        "description": "Artikel yang mempelajari apasaja tentang orange silica gel, karakteristik indikator warna, fungsi, kegunaan, dan penggunaannya sebagai desiccant.",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        }
+      }
+    ]
+  },
+  "https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/silica-gel-oxyfree/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/silica-gel-oxyfree/#webpage",
+        "url": "https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/silica-gel-oxyfree/",
+        "name": "Silica Gel Oxyfree",
+        "description": "Penjelasan lengkap Silica Gel Oxyfree tentang karakteristik, fungsi, kegunaan, dan aplikasinya untuk makanan berminyak anti bau tengik SILICAGEL.ID",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/silica-gel-oxyfree/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Silica Gel Oxyfree",
+            "item": "https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/silica-gel-oxyfree/"
+          }
+        ]
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": "https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/silica-gel-oxyfree/#collection",
+        "name": "Silica Gel Oxyfree",
+        "url": "https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/silica-gel-oxyfree/",
+        "description": "Penjelasan lengkap Silica Gel Oxyfree tentang karakteristik, fungsi, kegunaan, dan aplikasinya untuk makanan berminyak anti bau tengik SILICAGEL.ID",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        }
+      }
+    ]
+  },
+  "https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/silica-gel-white/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "LocalBusiness"
+        ],
+        "@id": "https://silicagel.id/#organization",
+        "name": "CV. Desiccanto",
+        "alternateName": "SILICAGEL.ID",
+        "url": "https://silicagel.id/",
+        "telephone": "+6281331949115",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60223",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://silicagel.id/#website",
+        "url": "https://silicagel.id/",
+        "name": "SILICAGEL.ID",
+        "publisher": {
+          "@id": "https://silicagel.id/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/silica-gel-white/#webpage",
+        "url": "https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/silica-gel-white/",
+        "name": "Silica Gel White",
+        "description": "Pelajari white silica gel, karakteristik, fungsi, kegunaan, dan cara kerjanya sebagai desiccant untuk mengendalikan kelembapan. SILICAGEL.ID",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        },
+        "about": {
+          "@id": "https://silicagel.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/silica-gel-white/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://silicagel.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Silica Gel White",
+            "item": "https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/silica-gel-white/"
+          }
+        ]
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": "https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/silica-gel-white/#collection",
+        "name": "Silica Gel White",
+        "url": "https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/silica-gel-white/",
+        "description": "Pelajari white silica gel, karakteristik, fungsi, kegunaan, dan cara kerjanya sebagai desiccant untuk mengendalikan kelembapan. SILICAGEL.ID",
+        "isPartOf": {
+          "@id": "https://silicagel.id/#website"
+        }
+      }
+    ]
+  }
+}
