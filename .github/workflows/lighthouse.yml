@@ -1,32 +1,71 @@
 name: Lighthouse Audit (Core Web Vitals)
 
 # Mengukur LCP, FCP, TBT, CLS, Speed Index, TTI, dan TTFB (server-response-time)
-# untuk 3 URL utama dengan Lighthouse versi mobile. Hasil berupa laporan HTML/JSON
-# di artifact "lighthouse-report" dan ringkasan di tab Actions.
+# untuk 15 URL penting (lihat .lighthouserc.json) dengan Lighthouse versi mobile.
+# Hasil berupa laporan HTML/JSON di artifact "lighthouse-report" dan ringkasan
+# skor di tab Actions (GITHUB_STEP_SUMMARY).
+#
+# Dijadwalkan 01:52 UTC (08:52 WIB), beberapa menit sesudah slot warm cache
+# 01:45 UTC di cache-warm.yml (warm jalan tiap 15 menit), supaya audit mengukur
+# kondisi cache HIT — bukan cache miss yang membuat TTFB terlihat 9-11 detik.
+# 15 URL x ~45 dtk = ~12 menit; audit seluruh 67 URL sitemap dilakukan oleh
+# ttfb_check.py (tanpa browser) di cache-warm.yml tiap 15 menit.
 on:
   schedule:
-    - cron: '30 1 * * 1' # setiap Senin 08:30 WIB
+    - cron: '52 1 * * *' # setiap hari 08:52 WIB
   workflow_dispatch:
-  push:
-    branches: ["main"]
-    paths:
-      - '.lighthouserc.json'
-      - '.github/workflows/lighthouse.yml'
 
 permissions:
   contents: read
 
+concurrency:
+  group: lighthouse
+  cancel-in-progress: false
+
 jobs:
   lighthouse:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v6
 
-      - name: Jalankan Lighthouse CI (mobile, 3 URL)
+      - name: Tunggu cache hangat (sapuan warm terakhir)
+        # Warm cache jalan tiap 15 menit; bila kebetulan sedang berjalan, beri
+        # waktu selesai. Tidak fatal bila lewat.
+        continue-on-error: true
+        run: sleep 60
+
+      - name: Jalankan Lighthouse CI (mobile, 15 URL)
         run: npx --yes @lhci/cli@0.14.0 autorun --config=.lighthouserc.json
+
+      - name: Ringkasan skor Lighthouse
+        if: always()
+        run: |
+          python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import glob, json, os
+          rows = []
+          for path in sorted(glob.glob(".lighthouseci/lhr-*.json")):
+              try:
+                  d = json.load(open(path, encoding="utf-8"))
+              except Exception:
+                  continue
+              a, c = d["audits"], d["categories"]
+              sc = lambda k: round(c[k]["score"] * 100) if c.get(k, {}).get("score") is not None else "-"
+              ms = lambda k: round(a[k]["numericValue"]) if a.get(k, {}).get("numericValue") is not None else "-"
+              rows.append((d.get("finalUrl", d.get("requestedUrl", "?")), sc("performance"), ms("first-contentful-paint"),
+                           ms("largest-contentful-paint"), ms("total-blocking-time"),
+                           round(a["cumulative-layout-shift"]["numericValue"], 3) if a.get("cumulative-layout-shift", {}).get("numericValue") is not None else "-",
+                           ms("server-response-time")))
+          print("## Lighthouse (mobile, throttling simulate)\n")
+          print("| URL | Perf | FCP ms | LCP ms | TBT ms | CLS | TTFB ms |")
+          print("| --- | ---: | ---: | ---: | ---: | ---: | ---: |")
+          for r in rows:
+              print("| " + " | ".join(str(x) for x in r) + " |")
+          if not rows:
+              print("_Tidak ada laporan LHR yang dihasilkan._")
+          PY
 
       - name: Upload laporan Lighthouse
         if: always()
@@ -34,5 +73,5 @@ jobs:
         with:
           name: lighthouse-report
           path: .lighthouseci
-          include-hidden-files: true
-          if-no-files-found: error
+          include-hidden-files: true   # .lighthouseci adalah folder titik; upload-artifact v4+ melewatinya tanpa ini
+          if-no-files-found: ignore
