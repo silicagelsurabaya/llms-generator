@@ -1,0 +1,37 @@
+name: Lighthouse Audit (Core Web Vitals)
+
+# Mengukur LCP, FCP, TBT, CLS, Speed Index, TTI, dan TTFB (server-response-time)
+# untuk 3 URL utama dengan Lighthouse versi mobile. Hasil berupa laporan HTML/JSON
+# di artifact "lighthouse-report" dan ringkasan di tab Actions.
+on:
+  schedule:
+    - cron: '30 1 * * 1' # setiap Senin 08:30 WIB
+  workflow_dispatch:
+  push:
+    branches: ["main"]
+    paths:
+      - '.lighthouserc.json'
+      - '.github/workflows/lighthouse.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  lighthouse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Jalankan Lighthouse CI (mobile, 3 URL)
+        run: npx --yes @lhci/cli@0.14.0 autorun --config=.lighthouserc.json
+
+      - name: Upload laporan Lighthouse
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: lighthouse-report
+          path: .lighthouseci
+          if-no-files-found: warn

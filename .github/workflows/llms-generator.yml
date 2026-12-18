@@ -1,0 +1,96 @@
+name: LLMS Generator & Auto-Heal
+
+on:
+  schedule:
+    - cron: '0 */8 * * *' # Jalan otomatis setiap 8 jam (3 kali dalam 24 jam)
+  workflow_dispatch:
+  push:
+    branches: ["main"]
+    paths:
+      - 'generate_llms.py'
+      - 'build_schemas.py'
+      - 'schema_builder.py'
+      - '.github/workflows/llms-generator.yml'
+
+permissions:
+  contents: write
+
+# Cegah dua proses menulis file yang sama bersamaan.
+concurrency:
+  group: llms-generator
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install requests beautifulsoup4 trafilatura ftfy json-repair google-genai python-dotenv
+
+      - name: Jalankan tes
+        run: python -m unittest discover -s tests -v
+
+      # 1. llms.txt & llms-full.txt (generate_llms.py lama yang dipulihkan; butuh GEMINI_API_KEY).
+      - name: Generate & Auto-Heal llms.txt & llms-full.txt
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python generate_llms.py
+
+      # 2. schemas.json dari WP REST API (tidak butuh Gemini, hanya library standar).
+      - name: Generate schemas.json dari WP REST API
+        run: python build_schemas.py
+
+      - name: Validasi schemas.json
+        run: |
+          python - <<'PY'
+          import json
+          with open("schemas.json", encoding="utf-8") as fh:
+              data = json.load(fh)
+          assert isinstance(data, dict) and data, "schemas.json kosong"
+          for url, schema in data.items():
+              assert schema.get("@context") == "https://schema.org", url
+              assert schema.get("@graph"), url
+              ids = [n.get("@id") for n in schema["@graph"] if n.get("@id")]
+              assert len(ids) == len(set(ids)), f"@id ganda di {url}"
+          print(f"schemas.json valid: {len(data)} URL")
+          PY
+
+      - name: Upload Artifact (Cadangan)
+        uses: actions/upload-artifact@v6
+        with:
+          name: llms-files
+          path: |
+            llms-full.txt
+            llms.txt
+            schemas.json
+
+      - name: Commit dan Push perubahan
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add llms-full.txt llms.txt schemas.json
+          if git diff --cached --quiet; then
+            echo "Tidak ada perubahan untuk di-commit."
+            exit 0
+          fi
+          git commit -m "chore: auto-heal & update llms-full.txt, llms.txt, schemas.json"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push
+
+      # Panaskan cache halaman (LiteSpeed di origin, lalu edge HCDN) supaya
+      # pengunjung berikutnya mendapat HIT, bukan MISS. Tidak fatal bila gagal.
+      - name: Warm cache halaman
+        continue-on-error: true
+        run: python warm_cache.py
