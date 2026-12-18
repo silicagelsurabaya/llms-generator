@@ -18,174 +18,25 @@ URL: https://silicagel.id/
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "CV. DESICCANTO",
-  "image": "https://silicagel.id/wp-content/uploads/2026/10/cropped-logo-silicagel-id-1.png",
-  "url": "https://silicagel.id/",
-  "telephone": "+6281331949115",
-  "priceRange": "Rp. 30.000 - Rp. 150.000",
-  "@id": "https://silicagel.id/#localbusiness",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Jl. Gunungsari Indah blok U No. 5, Kedurus, Karangpilang,",
-    "addressLocality": "Surabaya",
-    "addressRegion": "East Java",
-    "postalCode": "60223",
-    "addressCountry": "id-ID, Indonesia"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": "-7.3157728812290959",
-    "longitude": "112.70304810292646"
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Monday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Monday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Tuesday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Tuesday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Wednesday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Wednesday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Thursday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Thursday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Friday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Friday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Saturday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Saturday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    }
-  ]
-}
-```
-
-```json
-{
-  "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Organization",
+      "@type": [
+        "Organization",
+        "LocalBusiness"
+      ],
       "@id": "https://silicagel.id/#organization",
-      "name": "SILICAGEL.ID",
+      "name": "CV. Desiccanto",
+      "alternateName": "SILICAGEL.ID",
       "url": "https://silicagel.id/",
-      "description": "Pusat informasi dan produsen silica gel dan desiccant.",
       "telephone": "+6281331949115",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Jl. Raya Tenggilis No. 45",
+        "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
         "addressLocality": "Surabaya",
         "addressRegion": "Jawa Timur",
-        "postalCode": "60292",
+        "postalCode": "60223",
         "addressCountry": "ID"
-      },
-      "sameAs": [
-        "https://silicagel.id/tentang-desiccanto/",
-        "https://silicagel.id/hubungi-kami/"
-      ]
+      }
     },
     {
       "@type": "WebSite",
@@ -196,192 +47,31 @@ URL: https://silicagel.id/
         "@id": "https://silicagel.id/#organization"
       }
     },
-    {
-      "@type": "WebPage",
-      "@id": "https://silicagel.id/#webpage",
-      "url": "https://silicagel.id/",
-      "name": "Silica Gel Indonesia | Supplier & Produsen Desiccant",
-      "isPartOf": {
-        "@id": "https://silicagel.id/#website"
-      },
-      "about": {
-        "@id": "https://silicagel.id/#organization"
-      }
-    }
-  ]
-}
-```
-
-```json
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebSite",
-      "@id": "https://silicagel.id/#website",
-      "name": "Silica Gel & Desiccant Surabaya | SILICAGEL.ID",
-      "alternateName": "silica gel surabaya",
-      "description": "Produsen dan distributor produk silica gel & desiccant industri di Surabaya. Menyediakan produk berkualitas tinggi dengan analisis ilmiah dan insight teknis.",
-      "url": "https://silicagel.id",
-      "publisher": {
-        "@id": "https://silicagel.id/#organization"
-      }
-    }
-  ]
-}
-```
-
-```json
-{
-  "@context": "https://schema.org",
-  "@graph": [
     {
       "@type": "WebPage",
       "@id": "https://silicagel.id/#webpage",
       "url": "https://silicagel.id/",
       "name": "SILICAGEL.ID | Silica Gel dan Desiccant Indonesia",
-      "headline": "SILICAGEL.ID | Silica Gel dan Desiccant Indonesia",
-      "datePublished": "2026-10-22T14:04:00+07:00",
-      "dateModified": "2026-12-12T14:18:57+07:00",
-      "inLanguage": "id",
-      "mainEntityOfPage": {
-        "@id": "https://silicagel.id/#webpage"
-      },
+      "description": "SILICAGEL.ID | Pusat informasi teknis silica gel & desiccant serta solusi pengendalian kelembapan dari DESICCANTO untuk kebutuhan industri dan ekspor Indonesia.",
       "isPartOf": {
         "@id": "https://silicagel.id/#website"
       },
-      "description": "Pusat Informasi Teknis dan Produsen Solusi Moisture Control Terpercaya SILICAGEL.ID hadir sebagai pusat informasi teknis mengenai silica gel dan desiccant sekaligus platform informasi produk dan solusi pengendalian kelembapan (moisture control) dari DESICCANTO, produsen dan penyedia produk pengendali kelembapan untuk kebutuhan industri, manufaktur, penyimpanan, dan pengiriman ekspor di Indonesia. Kelembapan berlebih pada kemasan, gudang, maupun kontainer ... Baca Selengkapnya",
-      "image": "https://silicagel.id/wp-content/uploads/2026/10/silica-gel-desiccant-surabaya-silicagel-id.webp",
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://silicagel.id/#organization",
-        "name": "CV. DESICCANTO",
-        "url": "https://silicagel.id"
-      }
-    }
-  ]
-}
-```
-
-```json
-{
-  "@context": "https://schema.org",
-  "@graph": [
+      "about": {
+        "@id": "https://silicagel.id/#organization"
+      },
+      "inLanguage": "id-ID"
+    },
     {
-      "@type": "Organization",
-      "@id": "https://silicagel.id/#organization",
-      "name": "CV. DESICCANTO",
-      "url": "https://silicagel.id/",
-      "identifier": {
-        "@type": "PropertyValue",
-        "propertyID": "NIB",
-        "value": "0220001562103"
-      },
-      "taxID": "94.916.001.4-609-000",
-      "image": "https://silicagel.id/wp-content/uploads/2026/08/gambar-kantor.webp",
-      "telephone": "+6281331949115",
-      "priceRange": "Rp. 30.000 - Rp. 150.000",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": -7.315772881229096,
-        "longitude": 112.70304810292646
-      },
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Gunungsari Indah Blok U No. 5, Kedurus, Karangpilang",
-        "addressLocality": "Surabaya",
-        "postalCode": "60223",
-        "addressCountry": "ID"
-      },
-      "openingHoursSpecification": [
+      "@type": "BreadcrumbList",
+      "@id": "https://silicagel.id/#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Monday",
-          "opens": "09:00",
-          "closes": "12:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Tuesday",
-          "opens": "09:00",
-          "closes": "12:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Wednesday",
-          "opens": "09:00",
-          "closes": "12:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Thursday",
-          "opens": "09:00",
-          "closes": "12:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Friday",
-          "opens": "09:00",
-          "closes": "12:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Saturday",
-          "opens": "09:00",
-          "closes": "12:00"
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Beranda",
+          "item": "https://silicagel.id/"
         }
       ]
-    },
-    {
-      "@type": "Person",
-      "@id": "https://silicagel.id/#author-desiccanto-team",
-      "name": "Desiccanto Team",
-      "worksFor": {
-        "@id": "https://silicagel.id/#organization"
-      }
-    }
-  ]
-}
-```
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "@id": "https://silicagel.id/#faq",
-  "url": "https://silicagel.id/",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Mengapa Pengendalian Kelembapan Sangat Penting?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Setiap produk memiliki tingkat sensitivitas yang berbeda terhadap kelembapan relatif (Relative Humidity). Tanpa perlindungan yang tepat, perubahan suhu selama pengiriman—terutama pengiriman kargo laut—dapat menyebabkan fenomena container rain (kondensasi air di dalam kontainer). Penggunaan pengering desiccant berkualitas berfungsi untuk menyerap kelebihan uap air di udara sehingga menciptakan lingkungan yang kering stabil. Ini adalah solusi penggunan serap lembab & desiccant di Surabaya Beberapa lini industri yang sangat bergantung pada perlindungan penyerap kelembapan antara lain: Industri Makanan & Farmasi: Silica sachet mencegah gumpalan pada bubuk, menjaga kerenyahan makanan kering, serta mempertahankan stabilitas bahan aktif obat. Elektronik: Melindungi komponen sirkuit dari bahaya korosi, short circuit & embun pada lensa optik. Tekstil, Kulit, & Baju Export: Mencegah timbulnya bintik jamur (mould) & aroma tidak sedap pada tas, sepatu, serta pakaian selama pengiriman. Logistik Kontainer & Komoditas: Melindungi kargo ekspor skala besar dari kerusakan akibat kelembapan ekstrem di jalur pelayaran."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "1. Apa perbedaan utama silicagel biasa dengan MasterDry Container Desiccant untuk kebutuhan industri & ekspor?+",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Silica gel konvensional (seperti white, blue, dan food grade) dirancang untuk perlindungan kelembapan di ruang tertutup berskala kecil hingga menengah, seperti kemasan makanan, obat-obatan, produk kulit, dan perangkat elektronik, dengan daya serap sekitar 30 hingga 40 persen dari beratnya. Sebaliknya, MasterDry Container Desiccant diformulasikan khusus menggunakan kalsium klorida tingkat tinggi untuk melindungi muatan selama pengiriman laut jarak jauh. Produk ini mampu menyerap uap air hingga lebih dari 300 persen dari beratnya dan langsung mengubah cairan menjadi gel kental sehingga tidak bocor, efektif mencegah fenomena hujan kontainer (container rain) serta jamur selama berminggu-minggu."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "2. Bagaimana cara memilih jenis silicagel yang paling aman juga tepat sesuai spesifikasi produk saya?+",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Pemilihan jenis pengering harus disesuaikan langsung dengan karakteristik barang dan tingkat sensitivitasnya terhadap kelembapan. Untuk produk konsumsi seperti makanan kering, suplemen, dan farmasi, wajib menggunakan Silica Gel Food Grade atau Natural yang bebas bahan kimia beracun serta memenuhi standar keamanan pangan. Untuk perangkat elektronik, mesin presisi, dan peralatan optik, Silica Gel Blue atau Orange sangat ideal karena memiliki indikator perubahan warna yang memudahkan pemantauan saat media sudah jenuh. Sementara itu, untuk pengiriman barang ekspor dalam kontainer ukuran 20 hingga 40 feet, penggunaan MasterDry Container Desiccant menjadi solusi paling krusial dan ekonomis."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "3. Mengapa pengendalian kelembapan menggunakan produk DESICCANTO sangat menentukan kualitas pengiriman barang?+",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Fluktuasi suhu ekstrem antara siang dan malam selama proses penyimpanan di gudang maupun pelayaran laut memicu kondensasi uap air yang merusak kualitas barang. Kelembapan berlebih menyebabkan korosi pada logam, pertumbuhan jamur pada tekstil, kerusakan kemasan karton, hingga penurunan mutu bahan baku industri. Produk silicagel dan MasterDry dari DESICCANTO bekerja aktif menurunkan dan menjaga kestabilan Relative Humidity (RH) di bawah titik embun secara konsisten. Dengan kapasitas serap teruji, kemasan anti-sobek berlapis ganda, serta ketersediaan stok siap kirim dari Surabaya ke seluruh Indonesia, risiko klaim retur dan kerugian finansial perusahaan Anda dapat ditekan secara maksimal."
-      }
     }
   ]
 }
@@ -434,346 +124,81 @@ URL: https://silicagel.id/kalkulator-silica-gel-dan-desiccant/
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "CV. DESICCANTO",
-  "image": "https://silicagel.id/wp-content/uploads/2026/10/cropped-logo-silicagel-id-1.png",
-  "url": "https://silicagel.id/",
-  "telephone": "+6281331949115",
-  "priceRange": "Rp. 30.000 - Rp. 150.000",
-  "@id": "https://silicagel.id/kalkulator-silica-gel-dan-desiccant/#localbusiness",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Jl. Gunungsari Indah blok U No. 5, Kedurus, Karangpilang,",
-    "addressLocality": "Surabaya",
-    "addressRegion": "East Java",
-    "postalCode": "60223",
-    "addressCountry": "id-ID, Indonesia"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": "-7.3157728812290959",
-    "longitude": "112.70304810292646"
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Monday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Monday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Tuesday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Tuesday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Wednesday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Wednesday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Thursday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Thursday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Friday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Friday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Saturday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Saturday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    }
-  ]
-}
-```
-
-```json
-{
-  "@context": "https://schema.org",
-  "name": "Breadcrumb",
-  "@type": "BreadcrumbList",
-  "@id": "https://silicagel.id/kalkulator-silica-gel-dan-desiccant/#breadcrumb",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "item": {
-        "@type": "WebPage",
-        "@id": "https://silicagel.id",
-        "url": "https://silicagel.id",
-        "name": "Home"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "item": {
-        "@type": "WebPage",
-        "@id": "https://silicagel.id/kalkulator-silica-gel-dan-desiccant/",
-        "url": "https://silicagel.id/kalkulator-silica-gel-dan-desiccant/",
-        "name": "Kalkulator Silica Gel dan Desiccant"
-      }
-    }
-  ]
-}
-```
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "WebApplication",
-  "name": "Kalkulator Silica Gel & Desiccant",
-  "url": "https://silicagel.id/kalkulator-silica-gel-dan-desiccant/",
-  "description": "Hitung kebutuhan silica gel dan desiccant berdasarkan volume, jenis material, dan durasi penyimpanan untuk aplikasi industri dan household.",
-  "applicationCategory": "UtilitiesApplication",
-  "operatingSystem": "Any",
-  "image": "https://silicagel.id/wp-content/uploads/2026/09/kalkulator-silicagel-id-2-1024x1024.webp",
-  "screenshot": "https://silicagel.id/wp-content/uploads/2026/09/kalkulator-silicagel-id-2-1024x1024.webp",
-  "inLanguage": "id",
-  "isAccessibleForFree": true,
-  "offers": {
-    "@type": "Offer",
-    "price": 0,
-    "priceCurrency": "IDR"
-  },
-  "featureList": [
-    "Kalkulator kebutuhan Silica Gel untuk kemasan ritel berdasarkan dimensi atau volume kemasan",
-    "Kalkulator kebutuhan Desiccant untuk kontainer, gudang, dan ruang penyimpanan besar",
-    "3 kategori komoditas: Hasil Bumi & Produk Alami, Produk Non-Logam, Produk Industri & Elektronik",
-    "Pengaturan material kemasan (WVTR) dan parameter lingkungan (suhu, RH awal, RH target)",
-    "Safety factor yang dapat disesuaikan untuk kebutuhan ekspor/industri",
-    "Hasil rekomendasi jumlah dan ukuran sachet secara otomatis"
-  ],
-  "provider": {
-    "@type": "Organization",
-    "name": "DESICCANTO",
-    "url": "https://silicagel.id"
-  }
-}
-```
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "HowTo",
-  "name": "Cara Menggunakan Kalkulator Silica Gel & Desiccant",
-  "description": "Panduan 5 langkah menghitung kebutuhan silica gel atau desiccant untuk melindungi produk dari kelembapan selama penyimpanan atau pengiriman.",
-  "image": "https://silicagel.id/wp-content/uploads/2026/09/kalkulator-silicagel-id-2-1024x1024.webp",
-  "step": [
-    {
-      "@type": "HowToStep",
-      "position": 1,
-      "name": "Pilih jenis kalkulator",
-      "text": "Pilih Kalkulator Silica Gel DESICCANTO untuk kemasan kecil/ritel (kotak sepatu, bungkus makanan, kardus produk), atau Kalkulator Desiccant MASTERDRY untuk ruang besar seperti kontainer, gudang kecil, atau kendaraan pengiriman."
-    },
-    {
-      "@type": "HowToStep",
-      "position": 2,
-      "name": "Pilih kategori barang atau komoditas",
-      "text": "Pilih kategori yang paling mendekati jenis produk Anda: Hasil Bumi & Produk Alami, Produk Non-Logam, atau Produk Industri & Elektronik. Setiap kategori punya karakteristik kelembapan dan rumus perhitungan yang berbeda."
-    },
-    {
-      "@type": "HowToStep",
-      "position": 3,
-      "name": "Pilih jenis barang",
-      "text": "Setelah kategori dipilih, pilih jenis barang yang paling spesifik sesuai produk Anda. Jika tidak ada yang sama persis, pilih yang paling mendekati."
-    },
-    {
-      "@type": "HowToStep",
-      "position": 4,
-      "name": "Masukkan data kemasan atau ruang",
-      "text": "Untuk Kalkulator Silica Gel: masukkan dimensi atau volume kemasan, jumlah kemasan, lama penyimpanan, dan material kemasan. Untuk Kalkulator Desiccant: masukkan volume head space (volume ruang kosong dikurangi volume barang), jumlah ruang/kemasan, dan lama penyimpanan. Pengaturan lingkungan (suhu, RH awal, RH target) dan safety factor bisa disesuaikan secara opsional."
-    },
-    {
-      "@type": "HowToStep",
-      "position": 5,
-      "name": "Klik Hitung Kebutuhan",
-      "text": "Klik tombol Hitung Kebutuhan untuk melihat total kebutuhan silica gel atau desiccant dalam gram, rekomendasi jumlah dan ukuran sachet/unit, serta rincian perhitungannya."
-    }
-  ]
-}
-```
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "@id": "https://silicagel.id/kalkulator-silica-gel-dan-desiccant/#softwareapplication",
-  "name": "Kalkulator Silica Gel dan Desiccant",
-  "url": "https://silicagel.id/kalkulator-silica-gel-dan-desiccant/",
-  "applicationCategory": "CalculatorApplication",
-  "operatingSystem": "Web",
-  "description": "Kalkulator online untuk membantu menghitung kebutuhan silica gel dan desiccant.",
-  "isAccessibleForFree": true
-}
-```
-
-```json
-{
-  "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Organization",
+      "@type": [
+        "Organization",
+        "LocalBusiness"
+      ],
       "@id": "https://silicagel.id/#organization",
-      "name": "CV. DESICCANTO",
+      "name": "CV. Desiccanto",
+      "alternateName": "SILICAGEL.ID",
       "url": "https://silicagel.id/",
-      "identifier": {
-        "@type": "PropertyValue",
-        "propertyID": "NIB",
-        "value": "0220001562103"
-      },
-      "taxID": "94.916.001.4-609-000",
-      "image": "https://silicagel.id/wp-content/uploads/2026/08/gambar-kantor.webp",
       "telephone": "+6281331949115",
-      "priceRange": "Rp. 30.000 - Rp. 150.000",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": -7.315772881229096,
-        "longitude": 112.70304810292646
-      },
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Gunungsari Indah Blok U No. 5, Kedurus, Karangpilang",
+        "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
         "addressLocality": "Surabaya",
+        "addressRegion": "Jawa Timur",
         "postalCode": "60223",
         "addressCountry": "ID"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://silicagel.id/#website",
+      "url": "https://silicagel.id/",
+      "name": "SILICAGEL.ID",
+      "publisher": {
+        "@id": "https://silicagel.id/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://silicagel.id/kalkulator-silica-gel-dan-desiccant/#webpage",
+      "url": "https://silicagel.id/kalkulator-silica-gel-dan-desiccant/",
+      "name": "Kalkulator",
+      "description": "Hitung kebutuhan silica gel dan desiccant berdasarkan volume, jenis material, dan durasi penyimpanan untuk aplikasi industri dan household.",
+      "isPartOf": {
+        "@id": "https://silicagel.id/#website"
       },
-      "openingHoursSpecification": [
+      "about": {
+        "@id": "https://silicagel.id/#organization"
+      },
+      "inLanguage": "id-ID"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://silicagel.id/kalkulator-silica-gel-dan-desiccant/#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Monday",
-          "opens": "09:00",
-          "closes": "12:00"
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Beranda",
+          "item": "https://silicagel.id/"
         },
         {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Tuesday",
-          "opens": "09:00",
-          "closes": "12:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Wednesday",
-          "opens": "09:00",
-          "closes": "12:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Thursday",
-          "opens": "09:00",
-          "closes": "12:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Friday",
-          "opens": "09:00",
-          "closes": "12:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Saturday",
-          "opens": "09:00",
-          "closes": "12:00"
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Kalkulator",
+          "item": "https://silicagel.id/kalkulator-silica-gel-dan-desiccant/"
         }
       ]
     },
     {
-      "@type": "Person",
-      "@id": "https://silicagel.id/#author-desiccanto-team",
-      "name": "Desiccanto Team",
-      "worksFor": {
+      "@type": "WebApplication",
+      "@id": "https://silicagel.id/kalkulator-silica-gel-dan-desiccant/#webapp",
+      "name": "Kalkulator",
+      "url": "https://silicagel.id/kalkulator-silica-gel-dan-desiccant/",
+      "description": "Hitung kebutuhan silica gel dan desiccant berdasarkan volume, jenis material, dan durasi penyimpanan untuk aplikasi industri dan household.",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "All",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "IDR"
+      },
+      "provider": {
         "@id": "https://silicagel.id/#organization"
       }
     }
@@ -827,18 +252,8 @@ Hasil akan muncul secara otomatis di bawah tombol. Anda akan melihat:
 - Total kebutuhan silica gel / desiccant (gram)
 - Rekomendasi sachet/unit (jumlah dan ukuran yang disarankan)
 - Rincian perhitungan agar transparan
+Kalkulator memberikan estimasi awal, bukan jaminan performa. Hasil aktual dipengaruhi kondisi produk, kemasan, lingkungan, proses penyimpanan, dan spesifikasi desiccant. Konsultasikan kebutuhan khusus kepada tim teknis DESICCANTO.
 Pertanyaan Umum (FAQ Singkat) Kalkulator Silica Gel & Desiccant
-Kalkulator Silica Gel & Desiccant
-Hitung kebutuhan perlindungan kelembapan sesuai jenis barang dan kebutuhan Anda.
-Pilih Jenis Kalkulator
-Pilih produk yang ingin Anda hitung kebutuhannya.
-Pilih Kategori Barang
-Pilih kategori yang paling sesuai dengan barang Anda.
-Pilih Jenis Barang
-Pilih jenis barang yang paling mendekati produk Anda.
-Data Kemasan
-Masukkan informasi kemasan yang ingin dilindungi dari kelembapan.
-Rekomendasi DESICCANTO
 Tips Tambahan Kalkulator Silica Gel dan Desiccant
 Perhitungan di atas menggunakan asumsi kondisi kemasan dan kontainer dalam keadaan standar, rapat, dan bersih. Jika pengiriman dilakukan pada musim hujan dengan kelembapan ekstrem (di atas 85% RH), atau kontainer dalam kondisi lantai kayu yang basah, Anda disarankan untuk menambah dosis desiccant sekitar 10% hingga 20% dari hasil kalkulator di atas sebagai langkah proteksi tambahan.
 Jika Anda memiliki pertanyaan spesifik mengenai hasil perhitungan atau ingin memesan produk sesuai rekomendasi di atas, silakan hubungi tim teknis kami melalui WhatsApp +6281331949115
@@ -901,128 +316,6 @@ Pelajari lebih lanjut:
 → Artikel
 → Hubungi Kami
 Baca juga artikel-artikel menarik kami yang lain :
-
----
-
-### Container Desiccant
-URL: https://silicagel.id/category/desiccant-products/container-desiccant/
-
-Apa Itu Container Desiccant? Container Desiccant adalah bahan penyerap kelembapan berkapasitas tinggi (umumnya diformulasikan berbahan dasar Kalsium Klorida (CaCl2), Bentonite Aktif dan Starch) yang dirancang khusus untuk mengontrol tingkat kelembapan relatif di dalam ruang kontainer selama pengiriman ekspor. Penggunaan desikan kontainer bertujuan mencegah terjadinya kondensasi udara—yang dikenal sebagai container rain—akibat fluktuasi suhu ekstrem selama transportasi … Baca Selengkapnya
-Masterdry Container Desiccant merupakan keberhasilan rantai pasok global sangat bergantung pada kualitas produk saat tiba di tujuan. Sayangnya, banyak eksportir mengabaikan ancaman kelembapan selama proses pengiriman laut. Fluktuasi suhu di lautan terbuka sering memicu kondensasi hebat di dalam kontainer. Kondisi ini bisa merusak kargo bernilai miliaran rupiah hanya dalam hitungan hari. Oleh karena itu, Anda … Baca Selengkapnya
-Pendahuluan: Masalah Kelembaban yang Sering Terabaikan MasterDry Desiccant by DESICCANTO hadir sebagai solusi pengendalian kelembaban yang efektif dan terpercaya. Produsen membuat produk Masterdry secara khusus dalam skala besar sehingga menjadi andalan berbagai industri yang memerlukan perlindungan optimal terhadap kelembapan. Pernahkah Anda membuka gudang penyimpanan dan mencium bau apek yang menyengat? Atau menemukan kemasan kardus yang lembek … Baca Selengkapnya
-Kelembapan udara di dalam kontainer adalah musuh utama para eksportir. Selama perjalanan laut yang memakan waktu berminggu-minggu, perubahan suhu ekstrem sering kali memicu fenomena yang disebut cargo sweat atau hujan kontainer. Akibatnya, komoditas seperti biji kopi, cokelat, furnitur kayu, hingga produk tekstil tiba di negara tujuan dalam kondisi berjamur, basah, atau berkarat. Untuk melindungi reputasi … Baca Selengkapnya
-
----
-
-### Desiccant Products
-URL: https://silicagel.id/category/desiccant-products/
-
-1. Abstrak Bentonite Desiccant Clay Active merupakan material pengering alami berbasis kalsium montmorillonit yang banyak digunakan oleh Masterdry Container Desiccant. Selain itu, material ini bekerja secara efektif untuk mengontrol kelembapan relatif di dalam container tertutup. Oleh karena itu, penelitian atau tinjauan ini membahas struktur kimia, mekanisme adsorpsi fisik, serta metode aktivasi material tersebut. Di sisi … Baca Selengkapnya
-1. Abstrak Penggunaan bio-based desiccant sebagai alternatif pengering sintetis konvensional telah menarik perhatian dunia industri karena sifatnya yang dapat terurai secara alami dan ramah lingkungan. Penelitian ini mengkaji struktur kimia, mekanisme adsorpsi, serta efisiensi termodinamika dari material biopolimer seperti kitosan, selulosa, dan pati termodifikasi dalam menyerap molekul uap air dari lingkungan sekitar. Berdasarkan analisis isoterm … Baca Selengkapnya
-Abstrak : Kajian Ilmiah Arsitektur Material Hibrida Adsorben–Pelepas Aroma dan Mekanisme Kerjanya Scented desiccant artinya sebuah sistem material hibrida multifungsi yang dirancang secara khusus untuk menjalankan dua mekanisme fisikokimia secara simultan: mengadsorpsi molekul kelembapan (uap air) dari lingkungan sekitarnya sekaligus melepaskan senyawa volatil (aroma) secara terkontrol ke dalam ruang tertutup. Dalam ranah rekayasa material dan … Baca Selengkapnya
-Apa Itu Container Desiccant? Container Desiccant adalah bahan penyerap kelembapan berkapasitas tinggi (umumnya diformulasikan berbahan dasar Kalsium Klorida (CaCl2), Bentonite Aktif dan Starch) yang dirancang khusus untuk mengontrol tingkat kelembapan relatif di dalam ruang kontainer selama pengiriman ekspor. Penggunaan desikan kontainer bertujuan mencegah terjadinya kondensasi udara—yang dikenal sebagai container rain—akibat fluktuasi suhu ekstrem selama transportasi … Baca Selengkapnya
-Masterdry Container Desiccant merupakan keberhasilan rantai pasok global sangat bergantung pada kualitas produk saat tiba di tujuan. Sayangnya, banyak eksportir mengabaikan ancaman kelembapan selama proses pengiriman laut. Fluktuasi suhu di lautan terbuka sering memicu kondensasi hebat di dalam kontainer. Kondisi ini bisa merusak kargo bernilai miliaran rupiah hanya dalam hitungan hari. Oleh karena itu, Anda … Baca Selengkapnya
-Abstrak Magic Dry Desiccanto Kelembapan relatif yang tinggi pada daerah beriklim tropis memicu timbulnya kerusakan material biologis maupun sintetis. Udara lembab dalam wadah tertutup mendorong pembentukan titik embun yang mendukung pertumbuhan spora jamur dan reaksi korosi. Penelitian ini mengkaji efektivitas teknologi dehumidifier box pasif Magic Dry 600ml buatan Desiccanto. Perangkat ini menggunakan kombinasi hibrida Kalsium … Baca Selengkapnya
-1. Pendahuluan: Kondisi Kelembaban dan Suhu dalam Ruang Lingkup Tertentu di Lemari Pakaian dan Ancaman Kerugian Ekonomi Serap Air Gantung 100ml sangat penting untuk lemari pakaian gantung sering kali dianggap sebagai tempat teraman. Untuk menyimpan investasi sandang berharga seperti setelan jas wol, jaket kulit, hingga gaun sutra. Namun, dari sudut pandang sains material dan lingkungan, … Baca Selengkapnya
-Pendahuluan: Masalah Kelembaban yang Sering Terabaikan MasterDry Desiccant by DESICCANTO hadir sebagai solusi pengendalian kelembaban yang efektif dan terpercaya. Produsen membuat produk Masterdry secara khusus dalam skala besar sehingga menjadi andalan berbagai industri yang memerlukan perlindungan optimal terhadap kelembapan. Pernahkah Anda membuka gudang penyimpanan dan mencium bau apek yang menyengat? Atau menemukan kemasan kardus yang lembek … Baca Selengkapnya
-Kelembapan udara di dalam kontainer adalah musuh utama para eksportir. Selama perjalanan laut yang memakan waktu berminggu-minggu, perubahan suhu ekstrem sering kali memicu fenomena yang disebut cargo sweat atau hujan kontainer. Akibatnya, komoditas seperti biji kopi, cokelat, furnitur kayu, hingga produk tekstil tiba di negara tujuan dalam kondisi berjamur, basah, atau berkarat. Untuk melindungi reputasi … Baca Selengkapnya
-Desiccant adalah material yang digunakan untuk membantu mengurangi atau mengendalikan kelembapan dalam suatu ruang atau kemasan. Desiccant banyak digunakan untuk melindungi produk yang sensitif terhadap kelembapan selama penyimpanan, packaging, dan pengiriman. Contohnya dapat ditemukan pada kemasan: Makanan kering Elektronik Sepatu Produk kulit Komponen logam Obat-obatan Produk industri Barang ekspor Salah satu desiccant yang paling dikenal … Baca Selengkapnya
-
----
-
-### Desiccant Serap Lembab Gantung
-URL: https://silicagel.id/category/desiccant-products/desiccant-serap-lembab-gantung/
-
-1. Pendahuluan: Kondisi Kelembaban dan Suhu dalam Ruang Lingkup Tertentu di Lemari Pakaian dan Ancaman Kerugian Ekonomi Serap Air Gantung 100ml sangat penting untuk lemari pakaian gantung sering kali dianggap sebagai tempat teraman. Untuk menyimpan investasi sandang berharga seperti setelan jas wol, jaket kulit, hingga gaun sutra. Namun, dari sudut pandang sains material dan lingkungan, … Baca Selengkapnya
-
----
-
-### Desiccant Serap Lembab Ruangan
-URL: https://silicagel.id/category/desiccant-products/desiccant-serap-lembab-ruangan/
-
-Abstrak Magic Dry Desiccanto Kelembapan relatif yang tinggi pada daerah beriklim tropis memicu timbulnya kerusakan material biologis maupun sintetis. Udara lembab dalam wadah tertutup mendorong pembentukan titik embun yang mendukung pertumbuhan spora jamur dan reaksi korosi. Penelitian ini mengkaji efektivitas teknologi dehumidifier box pasif Magic Dry 600ml buatan Desiccanto. Perangkat ini menggunakan kombinasi hibrida Kalsium … Baca Selengkapnya
-
----
-
-### Informasi Produk
-URL: https://silicagel.id/category/informasi-produk/
-
-Istilah adsorpsi vs absorpsi terdengar hampir sama, tetapi keduanya memiliki arti yang berbeda. Perbedaan adsorpsi vs absorpsi ini penting untuk dipahami ketika membahas desiccant, karena tidak semua material pengendali kelembapan bekerja dengan mekanisme yang sama. Secara sederhana: Adsorpsi terjadi ketika molekul menempel pada permukaan suatu material. Absorpsi terjadi ketika suatu zat masuk dan tersebar ke … Baca Selengkapnya
-Perbedaan Silica Gel vs Desiccant penting terutama ketika memilih bahan pengendali kelembapan untuk makanan dalam kemasan, elektronik, produk industri, atau pengiriman ekspor. Istilah silica gel dan desiccant sering digunakan secara bergantian. Padahal, keduanya tidak memiliki arti yang sama. Secara sederhana, silica gel adalah salah satu jenis desiccant. Sementara itu, desiccant adalah istilah umum untuk material … Baca Selengkapnya
-
----
-
-### Silica Gel Blue
-URL: https://silicagel.id/category/silica-gel-products/silica-gel-non-foodgrade/silica-gel-blue/
-
-Abstrak Penggunaan Silica Gel Blue di Surabaya menjadi solusi krusial bagi sektor industri lokal dalam mengendalikan kelembapan udara yang ekstrem. Kota Surabaya menghadapi tingkat kelembapan relatif tinggi yang memicu korosi dan kerusakan produk logistik. Penelitian ini mengkaji karakteristik fisiokimia desikan berbasis silikon dioksida yang didoping garam kobalt klorida. Material ini memiliki luas permukaan spesifik besar … Baca Selengkapnya
-Abstrak Kajian ini menganalisis karakteristik fisikokimia silica gel blue kamera sebagai agen desikan untuk pencegahan kelembapan ekstrem pada peralatan fotografi. Selain itu, iklim tropis sering memicu pertumbuhan spora jamur pada elemen lensa optik yang sensitif. Oleh karena itu, penggunaan desikan menjadi kebutuhan mutlak bagi fotografer profesional. Sebagai catatan, material ini berbasis silikon dioksida amorf dengan … Baca Selengkapnya
-1. Pendahuluan Analisis Batas Aman Penggunaan Silica Gel Blue Analisis Batas Aman Penggunaan Silica Gel Blue ini untuk memberikan indikasi visual mengenai tingkat kejenuhan kelembapan, zat penunjuk warna (indicating agent) diimpregnasikan ke dalam matriks silica gel. Pada varian Silica Gel Blue (silica gel biru), senyawa indikator yang digunakan secara konvensional adalah garam anorganik kobalt(II) klorida … Baca Selengkapnya
-Silica gel blue sering dianggap sebagai versi "lebih pintar" dari silica gel biasa karena dapat berubah warna ketika menyerap kelembapan. Namun, ada satu kesalahan umum yang masih sering terjadi: perubahan warna dianggap sebagai ukuran pasti bahwa silica gel sudah tidak mampu menyerap air lagi. Padahal, warna pada silica gel blue lebih tepat dipahami sebagai sinyal … Baca Selengkapnya
-
----
-
-### Silica Gel Flowers
-URL: https://silicagel.id/category/silica-gel-products/silica-gel-non-foodgrade/silica-gel-flowers/
-
-Silica Gel Chromatography Powder adalah material silika dioksida amorf (SiO₂) berpori yang berbentuk serbuk atau partikel halus dan digunakan terutama sebagai fase diam (stationary phase) dalam teknik pemisahan kromatografi. Material ini memiliki luas permukaan spesifik yang relatif tinggi, struktur pori internal, serta gugus silanol (Si–OH) pada permukaannya. Karakteristik tersebut memungkinkan terjadinya interaksi fisikokimia dengan berbagai … Baca Selengkapnya
-Sebagai solusinya pengawetan bunga hidup, penggunaan Silica Gel Flowers adalah silica gel khusus untuk mengawetkan bunga berbentuk bubuk halus adalah metode terbaik yang terbukti secara ilmiah mampu mengunci keindahan kelopak flora secara sempurna jika diaplikasikan dengan rumus perbandingan yang benar. Menyimpan bunga kenangan dari momen berharga—seperti buket pernikahan, mahkota bunga wisuda, atau hasil panen terbaik … Baca Selengkapnya
-
----
-
-### Silica Gel Foodgrade
-URL: https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/
-
-Abstrak Analisis Ilmiah Silica Gel Food Grade & Keamanan Pangan didefinisikan sebagai material desikan amorf berbasis silikon dioksida sintetis murni yang berfungsi mengendalikan kelembapan dalam kemasan pangan secara aman. Artikel ini mengkaji perbedaan mendasar antara silica gel sintetis putih dan mineral alami seperti zeolit melalui analisis struktur material, mekanisme adsorpsi, serta status regulasi internasional dan … Baca Selengkapnya
-Abstrak Kajian komprehensif mengenai Silica Gel White Surabaya ini menganalisis karakteristik material desikan amorf, mekanisme adsorpsi fisis, serta relevansi aplikasinya bagi sektor industri di Jawa Timur. Iklim tropis basah di kawasan industri Surabaya dan sekitarnya menghadirkan tantangan kelembapan relatif (RH) ekstrem antara 70–95%, yang memicu risiko degradasi produk seperti korosi pada komponen presisi dan pertumbuhan … Baca Selengkapnya
-Pendahuluan: Degradasi Material Akibat Kelembaban dan Urgensi Silica Gel White Sachet dan Curah Guna menekan kerugian ekonomi makro tersebut, penggunaan agen pengering atau desikan menjadi solusi standar emas dalam industri pengemasan modern. Berdasarkan interaksi fasa aktifnya dengan molekul air, desikan dikelompokkan ke dalam dua mekanisme operasional utama, yaitu adsorpsi fisik (fisisorpsi) dan absorpsi kimia. Di … Baca Selengkapnya
-Pendahuluan Silica Gel Oxyfree Silica Gel Oxyfree sachet hampir selalu ada di produk UMKM dalam bungkus keripik atau snack lainnya. Pernahkah Anda membuka kemasan keripik kesukaan, hanya untuk mendapati rasanya sudah tidak renyah lagi? Atau mencium bau tengik yang tidak sedap dari kacang goreng yang baru beberapa hari disimpan? Atau mungkin Anda menjalankan usaha makanan … Baca Selengkapnya
-Ketika membahas bahan penyerap kelembapan, istilah silica gel natural cukup familiar di Indonesia. Material ini sering dikaitkan dengan kebutuhan untuk membantu melindungi barang dari kondisi lembap selama penyimpanan maupun pengiriman. Namun, istilah tersebut tidak cukup untuk menjelaskan seluruh karakteristik produk. Ada beberapa hal yang perlu dipahami sebelum memilihnya, mulai dari jenis material, bentuk fisik, kemampuan … Baca Selengkapnya
-Ketika mencari desiccant untuk melindungi produk dari kelembapan, silica gel white atau silica gel putih sering menjadi salah satu pilihan yang ditemukan di pasaran. Bentuknya dapat berupa butiran putih yang dikemas dalam sachet dan ditempatkan di dalam kemasan produk. Namun, ada satu hal penting yang sering terlewat: warna putih bukanlah satu-satunya dasar untuk menentukan kesesuaian … Baca Selengkapnya
-Silica gel sering ditemukan dalam kemasan makanan kering, terutama produk yang membutuhkan perlindungan dari kelembapan. Bentuknya biasanya berupa sachet kecil yang diletakkan di dalam kemasan untuk membantu menjaga kondisi produk tetap kering. Namun, muncul pertanyaan yang cukup umum: Apakah silica gel aman digunakan untuk makanan? Jawabannya bergantung pada jenis silica gel, material pembungkus sachet, spesifikasi … Baca Selengkapnya
-
----
-
-### Silica Gel Natural
-URL: https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/silica-gel-natural/
-
-Ketika membahas bahan penyerap kelembapan, istilah silica gel natural cukup familiar di Indonesia. Material ini sering dikaitkan dengan kebutuhan untuk membantu melindungi barang dari kondisi lembap selama penyimpanan maupun pengiriman. Namun, istilah tersebut tidak cukup untuk menjelaskan seluruh karakteristik produk. Ada beberapa hal yang perlu dipahami sebelum memilihnya, mulai dari jenis material, bentuk fisik, kemampuan … Baca Selengkapnya
-
----
-
-### Silica Gel Non Foodgrade
-URL: https://silicagel.id/category/silica-gel-products/silica-gel-non-foodgrade/
-
-Silica Gel Chromatography Powder adalah material silika dioksida amorf (SiO₂) berpori yang berbentuk serbuk atau partikel halus dan digunakan terutama sebagai fase diam (stationary phase) dalam teknik pemisahan kromatografi. Material ini memiliki luas permukaan spesifik yang relatif tinggi, struktur pori internal, serta gugus silanol (Si–OH) pada permukaannya. Karakteristik tersebut memungkinkan terjadinya interaksi fisikokimia dengan berbagai … Baca Selengkapnya
-Abstrak Penggunaan Silica Gel Blue di Surabaya menjadi solusi krusial bagi sektor industri lokal dalam mengendalikan kelembapan udara yang ekstrem. Kota Surabaya menghadapi tingkat kelembapan relatif tinggi yang memicu korosi dan kerusakan produk logistik. Penelitian ini mengkaji karakteristik fisiokimia desikan berbasis silikon dioksida yang didoping garam kobalt klorida. Material ini memiliki luas permukaan spesifik besar … Baca Selengkapnya
-Abstrak Kajian ini menganalisis karakteristik fisikokimia silica gel blue kamera sebagai agen desikan untuk pencegahan kelembapan ekstrem pada peralatan fotografi. Selain itu, iklim tropis sering memicu pertumbuhan spora jamur pada elemen lensa optik yang sensitif. Oleh karena itu, penggunaan desikan menjadi kebutuhan mutlak bagi fotografer profesional. Sebagai catatan, material ini berbasis silikon dioksida amorf dengan … Baca Selengkapnya
-1. Pendahuluan Analisis Batas Aman Penggunaan Silica Gel Blue Analisis Batas Aman Penggunaan Silica Gel Blue ini untuk memberikan indikasi visual mengenai tingkat kejenuhan kelembapan, zat penunjuk warna (indicating agent) diimpregnasikan ke dalam matriks silica gel. Pada varian Silica Gel Blue (silica gel biru), senyawa indikator yang digunakan secara konvensional adalah garam anorganik kobalt(II) klorida … Baca Selengkapnya
-Kelembaban udara di dalam ruang penyimpanan tertutup merupakan parameter kritis yang memengaruhi integritas fisik, stabilitas kimia, dan umur simpan berbagai komoditas berharga. Secara global, diperkirakan sekitar 10% dari total barang bernilai tinggi yang didistribusikan setiap tahunnya mengalami kerusakan atau penurunan mutu akibat paparan uap air yang tidak terkendali. Kerusakan tersebut meliputi korosi pada logam, hubungan … Baca Selengkapnya
-Sebagai solusinya pengawetan bunga hidup, penggunaan Silica Gel Flowers adalah silica gel khusus untuk mengawetkan bunga berbentuk bubuk halus adalah metode terbaik yang terbukti secara ilmiah mampu mengunci keindahan kelopak flora secara sempurna jika diaplikasikan dengan rumus perbandingan yang benar. Menyimpan bunga kenangan dari momen berharga—seperti buket pernikahan, mahkota bunga wisuda, atau hasil panen terbaik … Baca Selengkapnya
-Silica gel blue sering dianggap sebagai versi "lebih pintar" dari silica gel biasa karena dapat berubah warna ketika menyerap kelembapan. Namun, ada satu kesalahan umum yang masih sering terjadi: perubahan warna dianggap sebagai ukuran pasti bahwa silica gel sudah tidak mampu menyerap air lagi. Padahal, warna pada silica gel blue lebih tepat dipahami sebagai sinyal … Baca Selengkapnya
-
----
-
-### Silica Gel Orange
-URL: https://silicagel.id/category/silica-gel-products/silica-gel-non-foodgrade/silica-gel-orange/
-
-Kelembaban udara di dalam ruang penyimpanan tertutup merupakan parameter kritis yang memengaruhi integritas fisik, stabilitas kimia, dan umur simpan berbagai komoditas berharga. Secara global, diperkirakan sekitar 10% dari total barang bernilai tinggi yang didistribusikan setiap tahunnya mengalami kerusakan atau penurunan mutu akibat paparan uap air yang tidak terkendali. Kerusakan tersebut meliputi korosi pada logam, hubungan … Baca Selengkapnya
-
----
-
-### Silica Gel Oxyfree
-URL: https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/silica-gel-oxyfree/
-
-Pendahuluan Silica Gel Oxyfree Silica Gel Oxyfree sachet hampir selalu ada di produk UMKM dalam bungkus keripik atau snack lainnya. Pernahkah Anda membuka kemasan keripik kesukaan, hanya untuk mendapati rasanya sudah tidak renyah lagi? Atau mencium bau tengik yang tidak sedap dari kacang goreng yang baru beberapa hari disimpan? Atau mungkin Anda menjalankan usaha makanan … Baca Selengkapnya
-
----
-
-### Silica Gel White
-URL: https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/silica-gel-white/
-
-Abstrak Kajian komprehensif mengenai Silica Gel White Surabaya ini menganalisis karakteristik material desikan amorf, mekanisme adsorpsi fisis, serta relevansi aplikasinya bagi sektor industri di Jawa Timur. Iklim tropis basah di kawasan industri Surabaya dan sekitarnya menghadirkan tantangan kelembapan relatif (RH) ekstrem antara 70–95%, yang memicu risiko degradasi produk seperti korosi pada komponen presisi dan pertumbuhan … Baca Selengkapnya
-Pendahuluan: Degradasi Material Akibat Kelembaban dan Urgensi Silica Gel White Sachet dan Curah Guna menekan kerugian ekonomi makro tersebut, penggunaan agen pengering atau desikan menjadi solusi standar emas dalam industri pengemasan modern. Berdasarkan interaksi fasa aktifnya dengan molekul air, desikan dikelompokkan ke dalam dua mekanisme operasional utama, yaitu adsorpsi fisik (fisisorpsi) dan absorpsi kimia. Di … Baca Selengkapnya
-Ketika mencari desiccant untuk melindungi produk dari kelembapan, silica gel white atau silica gel putih sering menjadi salah satu pilihan yang ditemukan di pasaran. Bentuknya dapat berupa butiran putih yang dikemas dalam sachet dan ditempatkan di dalam kemasan produk. Namun, ada satu hal penting yang sering terlewat: warna putih bukanlah satu-satunya dasar untuk menentukan kesesuaian … Baca Selengkapnya
 
 ---
 
@@ -1194,276 +487,79 @@ URL: https://silicagel.id/container-desiccant/
 ```json
 {
   "@context": "https://schema.org",
-  "name": "Breadcrumb",
-  "@type": "BreadcrumbList",
-  "@id": "https://silicagel.id/container-desiccant/#breadcrumb",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "item": {
-        "@type": "WebPage",
-        "@id": "https://silicagel.id/category/desiccant-products/",
-        "url": "https://silicagel.id/category/desiccant-products/",
-        "name": "Desiccant Products"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "item": {
-        "@type": "WebPage",
-        "@id": "https://silicagel.id/category/desiccant-products/container-desiccant/",
-        "url": "https://silicagel.id/category/desiccant-products/container-desiccant/",
-        "name": "Container Desiccant"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "item": {
-        "@type": "WebPage",
-        "@id": "https://silicagel.id/container-desiccant/",
-        "url": "https://silicagel.id/container-desiccant/",
-        "name": "Container Desiccant"
-      }
-    }
-  ]
-}
-```
-
-```json
-{
-  "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "TechArticle",
-      "@id": "https://silicagel.id/container-desiccant/#techarticle",
+      "@type": [
+        "Organization",
+        "LocalBusiness"
+      ],
+      "@id": "https://silicagel.id/#organization",
+      "name": "CV. Desiccanto",
+      "alternateName": "SILICAGEL.ID",
+      "url": "https://silicagel.id/",
+      "telephone": "+6281331949115",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+        "addressLocality": "Surabaya",
+        "addressRegion": "Jawa Timur",
+        "postalCode": "60223",
+        "addressCountry": "ID"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://silicagel.id/#website",
+      "url": "https://silicagel.id/",
+      "name": "SILICAGEL.ID",
+      "publisher": {
+        "@id": "https://silicagel.id/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://silicagel.id/container-desiccant/#webpage",
       "url": "https://silicagel.id/container-desiccant/",
       "name": "Container Desiccant: Masterdry Moisture Protect Solution",
-      "headline": "Container Desiccant: Masterdry Moisture Protect Solution",
-      "datePublished": "2026-10-07T00:00:00+07:00",
-      "dateModified": "2026-12-15T06:44:39+07:00",
-      "inLanguage": "id",
-      "mainEntityOfPage": {
-        "@id": "https://silicagel.id/container-desiccant/#techarticle"
-      },
+      "description": "Container Desiccant: Masterdry menjawab solusi kondensasi di dalam container export dan mencegah kerusakan komoditi akibat lembab di gudang - SILICAGEL.ID",
       "isPartOf": {
         "@id": "https://silicagel.id/#website"
       },
-      "description": "Apa Itu Container Desiccant? Container Desiccant adalah bahan penyerap kelembapan berkapasitas tinggi (umumnya diformulasikan berbahan dasar Kalsium Klorida (CaCl2), Bentonite Aktif dan Starch) yang dirancang khusus untuk mengontrol tingkat kelembapan relatif di dalam ruang kontainer selama pengiriman ekspor. Penggunaan desikan kontainer bertujuan mencegah terjadinya kondensasi udara—yang dikenal sebagai container rain—akibat fluktuasi suhu ekstrem selama transportasi ... Baca Selengkapnya",
-      "image": "https://silicagel.id/wp-content/uploads/2026/10/Masterdry-container-desiccant-on-coffee-commodity.webp",
-      "author": {
-        "@type": "Person",
-        "name": "DESICCANTO",
-        "url": "https://silicagel.id/author/donnycp09gmail-com/"
+      "about": {
+        "@id": "https://silicagel.id/#organization"
       },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://silicagel.id/#organization",
-        "name": "CV. DESICCANTO",
-        "url": "https://silicagel.id"
-      }
-    }
-  ]
-}
-```
-
-```json
-{
-  "@context": "https://schema.org",
-  "@graph": [
+      "inLanguage": "id-ID"
+    },
     {
-      "@type": "Organization",
-      "@id": "https://silicagel.id/#organization",
-      "name": "CV. DESICCANTO",
-      "url": "https://silicagel.id/",
-      "identifier": {
-        "@type": "PropertyValue",
-        "propertyID": "NIB",
-        "value": "0220001562103"
-      },
-      "taxID": "94.916.001.4-609-000",
-      "image": "https://silicagel.id/wp-content/uploads/2026/08/gambar-kantor.webp",
-      "telephone": "+6281331949115",
-      "priceRange": "Rp. 30.000 - Rp. 150.000",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": -7.315772881229096,
-        "longitude": 112.70304810292646
-      },
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Gunungsari Indah Blok U No. 5, Kedurus, Karangpilang",
-        "addressLocality": "Surabaya",
-        "postalCode": "60223",
-        "addressCountry": "ID"
-      },
-      "openingHoursSpecification": [
+      "@type": "BreadcrumbList",
+      "@id": "https://silicagel.id/container-desiccant/#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Monday",
-          "opens": "09:00",
-          "closes": "12:00"
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Beranda",
+          "item": "https://silicagel.id/"
         },
         {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Tuesday",
-          "opens": "09:00",
-          "closes": "12:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Wednesday",
-          "opens": "09:00",
-          "closes": "12:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Thursday",
-          "opens": "09:00",
-          "closes": "12:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Friday",
-          "opens": "09:00",
-          "closes": "12:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Saturday",
-          "opens": "09:00",
-          "closes": "12:00"
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Container Desiccant: Masterdry Moisture Protect Solution",
+          "item": "https://silicagel.id/container-desiccant/"
         }
       ]
     },
     {
-      "@type": "Person",
-      "@id": "https://silicagel.id/#author-desiccanto-team",
-      "name": "Desiccanto Team",
-      "worksFor": {
+      "@type": "Product",
+      "@id": "https://silicagel.id/container-desiccant/#product",
+      "name": "Container Desiccant: Masterdry Moisture Protect Solution",
+      "description": "Container Desiccant: Masterdry menjawab solusi kondensasi di dalam container export dan mencegah kerusakan komoditi akibat lembab di gudang - SILICAGEL.ID",
+      "url": "https://silicagel.id/container-desiccant/",
+      "brand": {
+        "@type": "Brand",
+        "name": "DESICCANTO"
+      },
+      "manufacturer": {
         "@id": "https://silicagel.id/#organization"
-      }
-    }
-  ]
-}
-```
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "@id": "https://silicagel.id/container-desiccant/#faq",
-  "url": "https://silicagel.id/container-desiccant/",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Apa Itu Container Desiccant?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Container Desiccant adalah bahan penyerap kelembapan berkapasitas tinggi (umumnya diformulasikan berbahan dasar Kalsium Klorida (CaCl2), Bentonite Aktif dan Starch) yang dirancang khusus untuk mengontrol tingkat kelembapan relatif di dalam ruang kontainer selama pengiriman ekspor. Penggunaan desikan kontainer bertujuan mencegah terjadinya kondensasi udara—yang dikenal sebagai container rain—akibat fluktuasi suhu ekstrem selama transportasi laut jalur panjang. Dengan daya serap tinggi dalam volume besar, media ini melindungi kargo industri seperti produk makanan, farmasi, tekstil, komoditas pertanian, dan perangkat elektronik dari risiko korosi, jamur, serta kerusakan kemasan. https://silicagel.id/hubungi-kami/"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Apa itu Masterdry Container Desiccant?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Masterdry Container Desiccant adalah bahan penyerap kelembapan yang digunakan di dalam kontainer pengiriman. Produk ini membantu mengurangi uap air di udara yang dapat menyebabkan kondensasi, kelembapan berlebih, dan kerusakan pada barang selama perjalanan. Desiccant biasanya ditempatkan di dalam kontainer sebelum proses pengiriman dimulai."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Bagaimana cara kerjanya?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Desiccant menyerap kelembapan dari udara di sekitarnya dan menahannya di dalam material penyerap. Dengan berkurangnya uap air, risiko terbentuknya tetesan air pada dinding atau langit-langit kontainer dapat ditekan. Efektivitasnya bergantung pada kondisi muatan, lama perjalanan, kelembapan awal, serta jumlah dan penempatan produk."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Barang apa yang dapat dilindungi?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Produk ini dapat dipertimbangkan untuk berbagai muatan yang sensitif terhadap kelembapan, seperti furnitur, tekstil, kertas, kemasan, produk elektronik, dan barang berbahan logam. Kebutuhan perlindungan setiap jenis muatan berbeda. Karena itu, pertimbangkan sifat barang, jenis kemasan, serta kondisi rute sebelum menentukan penggunaannya."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Bagaimana menentukan jumlah dan penempatannya?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Jumlah yang diperlukan tidak selalu sama untuk setiap pengiriman. Faktor seperti ukuran kontainer, durasi perjalanan, iklim, dan tingkat kelembapan barang perlu diperhitungkan. Ikuti petunjuk penggunaan produk dan rekomendasi pemasok. Pastikan desiccant terpasang dengan aman, tidak menghalangi muatan, dan ditempatkan sesuai instruksi pada kemasan."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Apakah desiccant menggantikan persiapan kontainer yang baik?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Tidak. Desiccant merupakan salah satu langkah pengendalian kelembapan, bukan pengganti pemeriksaan kontainer. Sebelum memuat barang, pastikan kontainer bersih, kering, dan tidak bocor. Gunakan kemasan yang sesuai, hindari memasukkan barang dalam keadaan basah, dan periksa kondisi muatan saat tiba. Kombinasi langkah tersebut membantu mengurangi risiko kerusakan selama pengiriman."
-      }
-    }
-  ]
-}
-```
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "url": "https://silicagel.id/container-desiccant/",
-  "@id": "https://silicagel.id/container-desiccant/",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "url": "https://silicagel.id/container-desiccant/#apa-itu-masterdry-container-desiccant",
-      "name": "Apa itu Masterdry Container Desiccant?",
-      "answerCount": 1,
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "<p>Masterdry Container Desiccant adalah bahan penyerap kelembapan yang digunakan di dalam kontainer pengiriman. Produk ini membantu mengurangi uap air di udara yang dapat menyebabkan kondensasi, kelembapan berlebih, dan kerusakan pada barang selama perjalanan. Desiccant biasanya ditempatkan di dalam kontainer sebelum proses pengiriman dimulai.</p>"
-      }
-    },
-    {
-      "@type": "Question",
-      "url": "https://silicagel.id/container-desiccant/#bagaimana-cara-kerjanya",
-      "name": "Bagaimana cara kerjanya?",
-      "answerCount": 1,
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "<p>Desiccant menyerap kelembapan dari udara di sekitarnya dan menahannya di dalam material penyerap. Dengan berkurangnya uap air, risiko terbentuknya tetesan air pada dinding atau langit-langit kontainer dapat ditekan. Efektivitasnya bergantung pada kondisi muatan, lama perjalanan, kelembapan awal, serta jumlah dan penempatan produk.</p>"
-      }
-    },
-    {
-      "@type": "Question",
-      "url": "https://silicagel.id/container-desiccant/#barang-apa-yang-dapat-dilindungi",
-      "name": "Barang apa yang dapat dilindungi?",
-      "answerCount": 1,
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "<p>Produk ini dapat dipertimbangkan untuk berbagai muatan yang sensitif terhadap kelembapan, seperti furnitur, tekstil, kertas, kemasan, produk elektronik, dan barang berbahan logam. Kebutuhan perlindungan setiap jenis muatan berbeda. Karena itu, pertimbangkan sifat barang, jenis kemasan, serta kondisi rute sebelum menentukan penggunaannya.</p>"
-      }
-    },
-    {
-      "@type": "Question",
-      "url": "https://silicagel.id/container-desiccant/#bagaimana-menentukan-jumlah-dan-penempatannya",
-      "name": "Bagaimana menentukan jumlah dan penempatannya?",
-      "answerCount": 1,
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "<p>Jumlah yang diperlukan tidak selalu sama untuk setiap pengiriman. Faktor seperti ukuran kontainer, durasi perjalanan, iklim, dan tingkat kelembapan barang perlu diperhitungkan. Ikuti petunjuk penggunaan produk dan rekomendasi pemasok. Pastikan desiccant terpasang dengan aman, tidak menghalangi muatan, dan ditempatkan sesuai instruksi pada kemasan.</p>"
-      }
-    },
-    {
-      "@type": "Question",
-      "url": "https://silicagel.id/container-desiccant/#apakah-desiccant-menggantikan-persiapan-kontainer-yang-baik",
-      "name": "Apakah desiccant menggantikan persiapan kontainer yang baik?",
-      "answerCount": 1,
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "<p>Tidak. Desiccant merupakan salah satu langkah pengendalian kelembapan, bukan pengganti pemeriksaan kontainer. Sebelum memuat barang, pastikan kontainer bersih, kering, dan tidak bocor. Gunakan kemasan yang sesuai, hindari memasukkan barang dalam keadaan basah, dan periksa kondisi muatan saat tiba. Kombinasi langkah tersebut membantu mengurangi risiko kerusakan selama pengiriman.</p>"
       }
     }
   ]
@@ -1931,323 +1027,79 @@ URL: https://silicagel.id/masterdry-desiccant/
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "CV. DESICCANTO",
-  "image": "https://silicagel.id/wp-content/uploads/2026/10/cropped-logo-silicagel-id-1.png",
-  "url": "https://silicagel.id/",
-  "telephone": "+6281331949115",
-  "priceRange": "Rp. 30.000 - Rp. 150.000",
-  "@id": "https://silicagel.id/masterdry-desiccant/#localbusiness",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Jl. Gunungsari Indah blok U No. 5, Kedurus, Karangpilang,",
-    "addressLocality": "Surabaya",
-    "addressRegion": "East Java",
-    "postalCode": "60223",
-    "addressCountry": "id-ID, Indonesia"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": "-7.3157728812290959",
-    "longitude": "112.70304810292646"
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Monday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Monday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Tuesday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Tuesday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Wednesday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Wednesday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Thursday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Thursday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Friday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Friday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Saturday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Saturday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    }
-  ]
-}
-```
-
-```json
-{
-  "@context": "https://schema.org",
-  "name": "Breadcrumb",
-  "@type": "BreadcrumbList",
-  "@id": "https://silicagel.id/masterdry-desiccant/#breadcrumb",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "item": {
-        "@type": "WebPage",
-        "@id": "https://silicagel.id/category/desiccant-products/",
-        "url": "https://silicagel.id/category/desiccant-products/",
-        "name": "Desiccant Products"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "item": {
-        "@type": "WebPage",
-        "@id": "https://silicagel.id/category/desiccant-products/container-desiccant/",
-        "url": "https://silicagel.id/category/desiccant-products/container-desiccant/",
-        "name": "Container Desiccant"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "item": {
-        "@type": "WebPage",
-        "@id": "https://silicagel.id/masterdry-desiccant/",
-        "url": "https://silicagel.id/masterdry-desiccant/",
-        "name": "MasterDry Desiccant"
-      }
-    }
-  ]
-}
-```
-
-```json
-{
-  "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "TechArticle",
-      "@id": "https://silicagel.id/masterdry-desiccant/#techarticle",
+      "@type": [
+        "Organization",
+        "LocalBusiness"
+      ],
+      "@id": "https://silicagel.id/#organization",
+      "name": "CV. Desiccanto",
+      "alternateName": "SILICAGEL.ID",
+      "url": "https://silicagel.id/",
+      "telephone": "+6281331949115",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+        "addressLocality": "Surabaya",
+        "addressRegion": "Jawa Timur",
+        "postalCode": "60223",
+        "addressCountry": "ID"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://silicagel.id/#website",
+      "url": "https://silicagel.id/",
+      "name": "SILICAGEL.ID",
+      "publisher": {
+        "@id": "https://silicagel.id/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://silicagel.id/masterdry-desiccant/#webpage",
       "url": "https://silicagel.id/masterdry-desiccant/",
-      "name": "MasterDry Desiccant: Solusi Atasi Kelembaban Gudang &amp; Container",
-      "headline": "MasterDry Desiccant: Solusi Atasi Kelembaban Gudang &amp; Container",
-      "datePublished": "2026-09-03T00:00:00+07:00",
-      "dateModified": "2026-12-10T20:02:37+07:00",
-      "inLanguage": "id",
-      "mainEntityOfPage": {
-        "@id": "https://silicagel.id/masterdry-desiccant/#techarticle"
-      },
+      "name": "MasterDry Desiccant: Solusi Atasi Kelembaban Gudang & Container",
+      "description": "MasterDry Desiccant sebagai solusi pengendalian kelembaban yang efektif dan menjadi andalan industri komoditi ekspor serta perlindungan jamur di gudang",
       "isPartOf": {
         "@id": "https://silicagel.id/#website"
       },
-      "description": "Pendahuluan: Masalah Kelembaban yang Sering Terabaikan MasterDry Desiccant by DESICCANTO&nbsp;hadir sebagai solusi pengendalian kelembaban yang efektif dan terpercaya. Produsen membuat produk Masterdry secara khusus dalam skala besar sehingga menjadi andalan berbagai industri yang memerlukan perlindungan optimal terhadap kelembapan. Pernahkah Anda membuka gudang penyimpanan dan mencium bau apek yang menyengat? Atau menemukan kemasan kardus yang lembek ... Baca Selengkapnya",
-      "image": "https://silicagel.id/wp-content/uploads/2026/09/MTD-1000.webp",
-      "author": {
-        "@type": "Person",
-        "name": "DESICCANTO",
-        "url": "https://silicagel.id/author/donnycp09gmail-com/"
+      "about": {
+        "@id": "https://silicagel.id/#organization"
       },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://silicagel.id/#organization",
-        "name": "CV. DESICCANTO",
-        "url": "https://silicagel.id"
-      }
-    }
-  ]
-}
-```
-
-```json
-{
-  "@context": "https://schema.org",
-  "@graph": [
+      "inLanguage": "id-ID"
+    },
     {
-      "@type": "Organization",
-      "@id": "https://silicagel.id/#organization",
-      "name": "CV. DESICCANTO",
-      "url": "https://silicagel.id/",
-      "identifier": {
-        "@type": "PropertyValue",
-        "propertyID": "NIB",
-        "value": "0220001562103"
-      },
-      "taxID": "94.916.001.4-609-000",
-      "image": "https://silicagel.id/wp-content/uploads/2026/08/gambar-kantor.webp",
-      "telephone": "+6281331949115",
-      "priceRange": "Rp. 30.000 - Rp. 150.000",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": -7.315772881229096,
-        "longitude": 112.70304810292646
-      },
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Gunungsari Indah Blok U No. 5, Kedurus, Karangpilang",
-        "addressLocality": "Surabaya",
-        "postalCode": "60223",
-        "addressCountry": "ID"
-      },
-      "openingHoursSpecification": [
+      "@type": "BreadcrumbList",
+      "@id": "https://silicagel.id/masterdry-desiccant/#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Monday",
-          "opens": "09:00",
-          "closes": "12:00"
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Beranda",
+          "item": "https://silicagel.id/"
         },
         {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Tuesday",
-          "opens": "09:00",
-          "closes": "12:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Wednesday",
-          "opens": "09:00",
-          "closes": "12:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Thursday",
-          "opens": "09:00",
-          "closes": "12:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Friday",
-          "opens": "09:00",
-          "closes": "12:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Saturday",
-          "opens": "09:00",
-          "closes": "12:00"
+          "@type": "ListItem",
+          "position": 2,
+          "name": "MasterDry Desiccant: Solusi Atasi Kelembaban Gudang & Container",
+          "item": "https://silicagel.id/masterdry-desiccant/"
         }
       ]
     },
     {
-      "@type": "Person",
-      "@id": "https://silicagel.id/#author-desiccanto-team",
-      "name": "Desiccanto Team",
-      "worksFor": {
+      "@type": "Product",
+      "@id": "https://silicagel.id/masterdry-desiccant/#product",
+      "name": "MasterDry Desiccant: Solusi Atasi Kelembaban Gudang & Container",
+      "description": "MasterDry Desiccant sebagai solusi pengendalian kelembaban yang efektif dan menjadi andalan industri komoditi ekspor serta perlindungan jamur di gudang",
+      "url": "https://silicagel.id/masterdry-desiccant/",
+      "brand": {
+        "@type": "Brand",
+        "name": "DESICCANTO"
+      },
+      "manufacturer": {
         "@id": "https://silicagel.id/#organization"
-      }
-    }
-  ]
-}
-```
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "@id": "https://silicagel.id/masterdry-desiccant/#faq",
-  "url": "https://silicagel.id/masterdry-desiccant/",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Apa Itu MasterDry Container Desiccant?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Produsen merancang MasterDry Container Desiccant sebagai produk pengering berukuran besar untuk menyerap kelembapan dalam ruangan atau wadah bervolume signifikan. Berbeda dengan silica gel sachet kecil yang biasa ditemukan dalam kemasan makanan, MasterDry hadir dalam kemasan besar (250 gram, 1 kg, dan 2 kg) yang mampu menyerap kelembaban dalam jumlah yang jauh lebih banyak Produk ini sangat cocok untuk: Container ekspor: Melindungi barang selama pengiriman laut yang bisa memakan waktu berminggu-minggu Gudang penyimpanan: Menjaga kelembaban ruangan tetap terkendali Ruang penyimpanan besar: Seperti showroom, ruang pameran, dan fasilitas produksi MasterDry Container Desiccant bekerja dengan cara menyerap uap air dari udara di sekitarnya, sehingga menurunkan tingkat kelembaban relatif (RH) di dalam ruangan atau wadah tertutup. Dengan menjaga kelembaban tetap rendah, MasterDry Container Desiccant mencegah terjadinya kondensasi yang dapat merusak barang-barang di sekitarnya. https://silicagel.id/container-desiccant-standar-ekspor/"
       }
     }
   ]
@@ -2503,349 +1355,79 @@ URL: https://silicagel.id/silica-gel-oxyfree/
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "CV. DESICCANTO",
-  "image": "https://silicagel.id/wp-content/uploads/2026/10/cropped-logo-silicagel-id-1.png",
-  "url": "https://silicagel.id/",
-  "telephone": "+6281331949115",
-  "priceRange": "Rp. 30.000 - Rp. 150.000",
-  "@id": "https://silicagel.id/silica-gel-oxyfree/#localbusiness",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Jl. Gunungsari Indah blok U No. 5, Kedurus, Karangpilang,",
-    "addressLocality": "Surabaya",
-    "addressRegion": "East Java",
-    "postalCode": "60223",
-    "addressCountry": "id-ID, Indonesia"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": "-7.3157728812290959",
-    "longitude": "112.70304810292646"
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Monday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Monday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Tuesday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Tuesday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Wednesday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Wednesday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Thursday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Thursday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Friday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Friday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Saturday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Saturday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    }
-  ]
-}
-```
-
-```json
-{
-  "@context": "https://schema.org",
-  "name": "Breadcrumb",
-  "@type": "BreadcrumbList",
-  "@id": "https://silicagel.id/silica-gel-oxyfree/#breadcrumb",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "item": {
-        "@type": "WebPage",
-        "@id": "https://silicagel.id/category/silica-gel-products/",
-        "url": "https://silicagel.id/category/silica-gel-products/",
-        "name": "Silica Gel Products"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "item": {
-        "@type": "WebPage",
-        "@id": "https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/",
-        "url": "https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/",
-        "name": "Silica Gel Foodgrade"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "item": {
-        "@type": "WebPage",
-        "@id": "https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/silica-gel-oxyfree/",
-        "url": "https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/silica-gel-oxyfree/",
-        "name": "Silica Gel Oxyfree"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 4,
-      "item": {
-        "@type": "WebPage",
-        "@id": "https://silicagel.id/silica-gel-oxyfree/",
-        "url": "https://silicagel.id/silica-gel-oxyfree/",
-        "name": "Silica Gel Oxyfree DESICCANTO"
-      }
-    }
-  ]
-}
-```
-
-```json
-{
-  "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "TechArticle",
-      "@id": "https://silicagel.id/silica-gel-oxyfree/#techarticle",
+      "@type": [
+        "Organization",
+        "LocalBusiness"
+      ],
+      "@id": "https://silicagel.id/#organization",
+      "name": "CV. Desiccanto",
+      "alternateName": "SILICAGEL.ID",
+      "url": "https://silicagel.id/",
+      "telephone": "+6281331949115",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+        "addressLocality": "Surabaya",
+        "addressRegion": "Jawa Timur",
+        "postalCode": "60223",
+        "addressCountry": "ID"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://silicagel.id/#website",
+      "url": "https://silicagel.id/",
+      "name": "SILICAGEL.ID",
+      "publisher": {
+        "@id": "https://silicagel.id/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://silicagel.id/silica-gel-oxyfree/#webpage",
       "url": "https://silicagel.id/silica-gel-oxyfree/",
-      "name": "Silica Gel Oxyfree: Solusi Untuk Makanan Kering &amp; Berminyak",
-      "headline": "Silica Gel Oxyfree: Solusi Untuk Makanan Kering &amp; Berminyak",
-      "datePublished": "2026-08-31T00:00:00+07:00",
-      "dateModified": "2026-12-07T11:58:40+07:00",
-      "inLanguage": "id",
-      "mainEntityOfPage": {
-        "@id": "https://silicagel.id/silica-gel-oxyfree/#techarticle"
-      },
+      "name": "Silica Gel Oxyfree: Solusi Untuk Makanan Kering & Berminyak",
+      "description": "Silica Gel Oxyfree sachet hampir selalu ada di produk UMKM dalam bungkus keripik atau snack lainnya. Beli disini 081331949115 - SILICAGEL.ID",
       "isPartOf": {
         "@id": "https://silicagel.id/#website"
       },
-      "description": "Pendahuluan Silica Gel Oxyfree Silica Gel Oxyfree sachet hampir selalu ada di produk UMKM dalam bungkus keripik atau snack lainnya. Pernahkah Anda membuka kemasan keripik kesukaan, hanya untuk mendapati rasanya sudah tidak renyah lagi? Atau mencium bau tengik yang tidak sedap dari kacang goreng yang baru beberapa hari disimpan? Atau mungkin Anda menjalankan usaha makanan ... Baca Selengkapnya",
-      "image": "https://silicagel.id/wp-content/uploads/2026/08/silica-gel-oxyfree-DESICCANTO.webp",
-      "author": {
-        "@type": "Person",
-        "name": "DESICCANTO",
-        "url": "https://silicagel.id/author/donnycp09gmail-com/"
+      "about": {
+        "@id": "https://silicagel.id/#organization"
       },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://silicagel.id/#organization",
-        "name": "CV. DESICCANTO",
-        "url": "https://silicagel.id"
-      }
-    }
-  ]
-}
-```
-
-```json
-{
-  "@context": "https://schema.org",
-  "@graph": [
+      "inLanguage": "id-ID"
+    },
     {
-      "@type": "Organization",
-      "@id": "https://silicagel.id/#organization",
-      "name": "CV. DESICCANTO",
-      "url": "https://silicagel.id/",
-      "identifier": {
-        "@type": "PropertyValue",
-        "propertyID": "NIB",
-        "value": "0220001562103"
-      },
-      "taxID": "94.916.001.4-609-000",
-      "image": "https://silicagel.id/wp-content/uploads/2026/08/gambar-kantor.webp",
-      "telephone": "+6281331949115",
-      "priceRange": "Rp. 30.000 - Rp. 150.000",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": -7.315772881229096,
-        "longitude": 112.70304810292646
-      },
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Gunungsari Indah Blok U No. 5, Kedurus, Karangpilang",
-        "addressLocality": "Surabaya",
-        "postalCode": "60223",
-        "addressCountry": "ID"
-      },
-      "openingHoursSpecification": [
+      "@type": "BreadcrumbList",
+      "@id": "https://silicagel.id/silica-gel-oxyfree/#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Monday",
-          "opens": "09:00",
-          "closes": "12:00"
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Beranda",
+          "item": "https://silicagel.id/"
         },
         {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Tuesday",
-          "opens": "09:00",
-          "closes": "12:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Wednesday",
-          "opens": "09:00",
-          "closes": "12:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Thursday",
-          "opens": "09:00",
-          "closes": "12:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Friday",
-          "opens": "09:00",
-          "closes": "12:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Saturday",
-          "opens": "09:00",
-          "closes": "12:00"
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Silica Gel Oxyfree: Solusi Untuk Makanan Kering & Berminyak",
+          "item": "https://silicagel.id/silica-gel-oxyfree/"
         }
       ]
     },
     {
-      "@type": "Person",
-      "@id": "https://silicagel.id/#author-desiccanto-team",
-      "name": "Desiccanto Team",
-      "worksFor": {
+      "@type": "Product",
+      "@id": "https://silicagel.id/silica-gel-oxyfree/#product",
+      "name": "Silica Gel Oxyfree: Solusi Untuk Makanan Kering & Berminyak",
+      "description": "Silica Gel Oxyfree sachet hampir selalu ada di produk UMKM dalam bungkus keripik atau snack lainnya. Beli disini 081331949115 - SILICAGEL.ID",
+      "url": "https://silicagel.id/silica-gel-oxyfree/",
+      "brand": {
+        "@type": "Brand",
+        "name": "DESICCANTO"
+      },
+      "manufacturer": {
         "@id": "https://silicagel.id/#organization"
-      }
-    }
-  ]
-}
-```
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "@id": "https://silicagel.id/silica-gel-oxyfree/#faq",
-  "url": "https://silicagel.id/silica-gel-oxyfree/",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Apa Itu Silica Gel Oxyfree?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Silica Gel Oxyfree adalah inovasi dalam dunia pengawetan makanan. Berbeda dengan silica gel biasa yang hanya berfungsi menyerap kelembapan, Silica Gel Oxyfree DESICCANTO dirancang untuk melindungi makanan dari dua ancaman sekaligus: kelembapan dan oksigen. Produk ini dikemas dalam sachet kecil berukuran praktis (3 x 4,5 cm) dengan isi 1 gram per sachet, namun jangan remehkan kemampuannya. Di balik ukurannya yang mungil, tersimpan teknologi pengawetan yang sangat efektif. Silica Gel Oxyfree bekerja dengan cara menyerap oksigen dalam kemasan, sehingga makanan tetap segar seperti saat baru diproduksi. Dengan kata lain, Oxyfree adalah pelindung ganda untuk produk makanan Anda—menjaga agar tetap kering, renyah, dan bebas dari bau tengik untuk waktu yang jauh lebih lama. https://silicagel.id/silica-gel-untuk-makanan/"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Mengapa BOPP Food Grade?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "BOPP adalah jenis plastik yang telah melalui proses peregangan dua arah (biaksial) sehingga menghasilkan film yang kuat, transparan, dan memiliki sifat penghalang (barrier) yang baik. Yang membuat BOPP istimewa untuk kemasan sachet Oxyfree adalah sifatnya yang semi-permeabel—artinya, bahan ini memiliki pori-pori yang cukup kecil untuk menjaga agar isi sachet tidak keluar, tetapi cukup besar untuk membiarkan molekul air, oksigen, dan bau masuk ke dalam sachet untuk diserap oleh zeolit dan karbon aktif. Dengan kata lain, BOPP bertindak seperti \"pintu satu arah\" : udara dan uap air bisa masuk ke dalam sachet, tetapi bahan aktif di dalamnya tidak bisa keluar. Keunggulan BOPP Food Grade: Aman untuk kontak langsung dengan makanan (food grade) Transparan sehingga memudahkan inspeksi Kuat dan tidak mudah robek—mencegah kebocoran Semi-permeabel—optimal untuk kerja bahan aktif Tahan terhadap minyak dan lemak—sangat cocok untuk makanan berminyak"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "FAQ: Mengapa Memilih Silica Gel Oxyfree DESICCANTO?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Setelah melihat banyak produk silica gel oxyfree (pengering) yang beredar di pasaran. Namun, DESICCANTO memiliki beberapa keunggulan yang membuatnya berbeda: https://silicagel.id/hubungi-kami/"
       }
     }
   ]
@@ -3649,333 +2231,79 @@ URL: https://silicagel.id/silica-gel-flowers/
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "CV. DESICCANTO",
-  "image": "https://silicagel.id/wp-content/uploads/2026/10/cropped-logo-silicagel-id-1.png",
-  "url": "https://silicagel.id/",
-  "telephone": "+6281331949115",
-  "priceRange": "Rp. 30.000 - Rp. 150.000",
-  "@id": "https://silicagel.id/silica-gel-flowers/#localbusiness",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Jl. Gunungsari Indah blok U No. 5, Kedurus, Karangpilang,",
-    "addressLocality": "Surabaya",
-    "addressRegion": "East Java",
-    "postalCode": "60223",
-    "addressCountry": "id-ID, Indonesia"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": "-7.3157728812290959",
-    "longitude": "112.70304810292646"
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Monday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Monday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Tuesday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Tuesday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Wednesday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Wednesday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Thursday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Thursday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Friday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Friday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Saturday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Saturday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    }
-  ]
-}
-```
-
-```json
-{
-  "@context": "https://schema.org",
-  "name": "Breadcrumb",
-  "@type": "BreadcrumbList",
-  "@id": "https://silicagel.id/silica-gel-flowers/#breadcrumb",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "item": {
-        "@type": "WebPage",
-        "@id": "https://silicagel.id/category/silica-gel-products/",
-        "url": "https://silicagel.id/category/silica-gel-products/",
-        "name": "Silica Gel Products"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "item": {
-        "@type": "WebPage",
-        "@id": "https://silicagel.id/category/silica-gel-products/silica-gel-non-foodgrade/",
-        "url": "https://silicagel.id/category/silica-gel-products/silica-gel-non-foodgrade/",
-        "name": "Silica Gel Non-Foodgrade"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "item": {
-        "@type": "WebPage",
-        "@id": "https://silicagel.id/category/silica-gel-products/silica-gel-non-foodgrade/silica-gel-flowers/",
-        "url": "https://silicagel.id/category/silica-gel-products/silica-gel-non-foodgrade/silica-gel-flowers/",
-        "name": "Silica Gel Flowers"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 4,
-      "item": {
-        "@type": "WebPage",
-        "@id": "https://silicagel.id/silica-gel-flowers/",
-        "url": "https://silicagel.id/silica-gel-flowers/",
-        "name": "Silica Gel Flowers"
-      }
-    }
-  ]
-}
-```
-
-```json
-{
-  "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "TechArticle",
-      "@id": "https://silicagel.id/silica-gel-flowers/#techarticle",
+      "@type": [
+        "Organization",
+        "LocalBusiness"
+      ],
+      "@id": "https://silicagel.id/#organization",
+      "name": "CV. Desiccanto",
+      "alternateName": "SILICAGEL.ID",
+      "url": "https://silicagel.id/",
+      "telephone": "+6281331949115",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+        "addressLocality": "Surabaya",
+        "addressRegion": "Jawa Timur",
+        "postalCode": "60223",
+        "addressCountry": "ID"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://silicagel.id/#website",
+      "url": "https://silicagel.id/",
+      "name": "SILICAGEL.ID",
+      "publisher": {
+        "@id": "https://silicagel.id/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://silicagel.id/silica-gel-flowers/#webpage",
       "url": "https://silicagel.id/silica-gel-flowers/",
       "name": "Silica Gel Flowers Desiccanto | SILICAGEL.ID",
-      "headline": "Silica Gel Flowers Desiccanto | SILICAGEL.ID",
-      "datePublished": "2026-08-24T00:00:00+07:00",
-      "dateModified": "2026-11-13T11:41:56+07:00",
-      "inLanguage": "id",
-      "mainEntityOfPage": {
-        "@id": "https://silicagel.id/silica-gel-flowers/#techarticle"
-      },
+      "description": "Tutorial lengkap pengawetan bunga sampai berhasil. Atasi kegagalan dengan teknik takaran volume Silica Gel Flowers yang pas SILICAGEL.ID",
       "isPartOf": {
         "@id": "https://silicagel.id/#website"
       },
-      "description": "Sebagai solusinya pengawetan bunga hidup, penggunaan Silica Gel Flowers adalah silica gel khusus untuk mengawetkan bunga berbentuk bubuk halus adalah metode terbaik yang terbukti secara ilmiah mampu mengunci keindahan kelopak flora secara sempurna jika diaplikasikan dengan rumus perbandingan yang benar. Menyimpan bunga kenangan dari momen berharga—seperti buket pernikahan, mahkota bunga wisuda, atau hasil panen terbaik ... Baca Selengkapnya",
-      "image": "https://silicagel.id/wp-content/uploads/2026/08/sgf-realistic-good.webp",
-      "author": {
-        "@type": "Person",
-        "name": "DESICCANTO",
-        "url": "https://silicagel.id/author/donnycp09gmail-com/"
+      "about": {
+        "@id": "https://silicagel.id/#organization"
       },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://silicagel.id/#organization",
-        "name": "CV. DESICCANTO",
-        "url": "https://silicagel.id"
-      }
-    }
-  ]
-}
-```
-
-```json
-{
-  "@context": "https://schema.org",
-  "@graph": [
+      "inLanguage": "id-ID"
+    },
     {
-      "@type": "Organization",
-      "@id": "https://silicagel.id/#organization",
-      "name": "CV. DESICCANTO",
-      "url": "https://silicagel.id/",
-      "identifier": {
-        "@type": "PropertyValue",
-        "propertyID": "NIB",
-        "value": "0220001562103"
-      },
-      "taxID": "94.916.001.4-609-000",
-      "image": "https://silicagel.id/wp-content/uploads/2026/08/gambar-kantor.webp",
-      "telephone": "+6281331949115",
-      "priceRange": "Rp. 30.000 - Rp. 150.000",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": -7.315772881229096,
-        "longitude": 112.70304810292646
-      },
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Gunungsari Indah Blok U No. 5, Kedurus, Karangpilang",
-        "addressLocality": "Surabaya",
-        "postalCode": "60223",
-        "addressCountry": "ID"
-      },
-      "openingHoursSpecification": [
+      "@type": "BreadcrumbList",
+      "@id": "https://silicagel.id/silica-gel-flowers/#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Monday",
-          "opens": "09:00",
-          "closes": "12:00"
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Beranda",
+          "item": "https://silicagel.id/"
         },
         {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Tuesday",
-          "opens": "09:00",
-          "closes": "12:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Wednesday",
-          "opens": "09:00",
-          "closes": "12:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Thursday",
-          "opens": "09:00",
-          "closes": "12:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Friday",
-          "opens": "09:00",
-          "closes": "12:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Saturday",
-          "opens": "09:00",
-          "closes": "12:00"
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Silica Gel Flowers Desiccanto | SILICAGEL.ID",
+          "item": "https://silicagel.id/silica-gel-flowers/"
         }
       ]
     },
     {
-      "@type": "Person",
-      "@id": "https://silicagel.id/#author-desiccanto-team",
-      "name": "Desiccanto Team",
-      "worksFor": {
+      "@type": "Product",
+      "@id": "https://silicagel.id/silica-gel-flowers/#product",
+      "name": "Silica Gel Flowers Desiccanto | SILICAGEL.ID",
+      "description": "Tutorial lengkap pengawetan bunga sampai berhasil. Atasi kegagalan dengan teknik takaran volume Silica Gel Flowers yang pas SILICAGEL.ID",
+      "url": "https://silicagel.id/silica-gel-flowers/",
+      "brand": {
+        "@type": "Brand",
+        "name": "DESICCANTO"
+      },
+      "manufacturer": {
         "@id": "https://silicagel.id/#organization"
-      }
-    }
-  ]
-}
-```
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "@id": "https://silicagel.id/silica-gel-flowers/#faq",
-  "url": "https://silicagel.id/silica-gel-flowers/",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Mengapa Harus Menggunakan Jenis Silica Gel Powder Flowers Dari DESICCANTO?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Bagi Anda yang terbiasa melihat silica gel berbentuk butiran bulat (beads) di dalam kotak sepatu, jenis tersebut sangat tidak direkomendasikan untuk mahkota tanaman. Untuk hasil yang presisi dan tidak merusak bentuk, Anda wajib menggunakan silica gel powder flowers atau biasa disebut silica pasir halus. Tekstur Lembut Sifatnya Mikro: Bentuknya yang halus seperti pasir pantai memungkinkan zat pengering ini masuk ke sela-sela kelopak bunga yang paling padat dan sensitif tanpa merusak, menekan, atau mengubah geometri asli bunga. Penyerapan Kelembapan Instan: Zat aktifnya menarik kadar air dari jaringan tanaman secara konstan dan cepat sebelum sel tanaman sempat mengalami oksidasi yang memicu warna cokelat mati. Indikator Warna Otomatis: Silica gel bunga berkualitas umumnya dilengkapi dengan butiran indikator warna (biru atau oranye). Jika warnanya memudar atau berubah menjadi merah muda/hijau, itu tandanya zat pengering sudah jenuh air dan harus diaktifkan kembali. https://silicagel.id/silica-gel-desiccanto-surabaya/"
       }
     }
   ]
@@ -4081,359 +2409,79 @@ URL: https://silicagel.id/silica-gel-blue/
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "CV. DESICCANTO",
-  "image": "https://silicagel.id/wp-content/uploads/2026/10/cropped-logo-silicagel-id-1.png",
-  "url": "https://silicagel.id/",
-  "telephone": "+6281331949115",
-  "priceRange": "Rp. 30.000 - Rp. 150.000",
-  "@id": "https://silicagel.id/silica-gel-blue/#localbusiness",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Jl. Gunungsari Indah blok U No. 5, Kedurus, Karangpilang,",
-    "addressLocality": "Surabaya",
-    "addressRegion": "East Java",
-    "postalCode": "60223",
-    "addressCountry": "id-ID, Indonesia"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": "-7.3157728812290959",
-    "longitude": "112.70304810292646"
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Monday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Monday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Tuesday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Tuesday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Wednesday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Wednesday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Thursday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Thursday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Friday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Friday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Saturday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Saturday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    }
-  ]
-}
-```
-
-```json
-{
-  "@context": "https://schema.org",
-  "name": "Breadcrumb",
-  "@type": "BreadcrumbList",
-  "@id": "https://silicagel.id/silica-gel-blue/#breadcrumb",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "item": {
-        "@type": "WebPage",
-        "@id": "https://silicagel.id/category/silica-gel-products/",
-        "url": "https://silicagel.id/category/silica-gel-products/",
-        "name": "Silica Gel Products"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "item": {
-        "@type": "WebPage",
-        "@id": "https://silicagel.id/category/silica-gel-products/silica-gel-non-foodgrade/",
-        "url": "https://silicagel.id/category/silica-gel-products/silica-gel-non-foodgrade/",
-        "name": "Silica Gel Non-Foodgrade"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "item": {
-        "@type": "WebPage",
-        "@id": "https://silicagel.id/category/silica-gel-products/silica-gel-non-foodgrade/silica-gel-blue/",
-        "url": "https://silicagel.id/category/silica-gel-products/silica-gel-non-foodgrade/silica-gel-blue/",
-        "name": "Silica Gel Blue"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 4,
-      "item": {
-        "@type": "WebPage",
-        "@id": "https://silicagel.id/silica-gel-blue/",
-        "url": "https://silicagel.id/silica-gel-blue/",
-        "name": "Silica Gel Blue"
-      }
-    }
-  ]
-}
-```
-
-```json
-{
-  "@context": "https:\\/\\/schema.org",
   "@graph": [
     {
-      "@type": "TechArticle",
-      "@id": "https:\\/\\/silicagel.id\\/silica-gel-blue\\/#techarticle",
-      "url": "https:\\/\\/silicagel.id\\/silica-gel-blue\\/",
-      "name": "Silica Gel Blue: Panduan Pemakaian Aman",
-      "headline": "Silica Gel Blue: Panduan Pemakaian Aman",
-      "datePublished": "2026-08-22T00:00:00+07:00",
-      "dateModified": "2026-11-03T11:02:05+07:00",
-      "inLanguage": "id",
-      "mainEntityOfPage": {
-        "@id": "https:\\/\\/silicagel.id\\/silica-gel-blue\\/#techarticle"
-      },
-      "isPartOf": {
-        "@id": "https:\\/\\/silicagel.id\\/#website"
-      },
-      "description": "Silica gel blue sering dianggap sebagai versi \"lebih pintar\" dari silica gel biasa karena dapat berubah warna ketika menyerap kelembapan. Namun, ada satu kesalahan umum yang masih sering terjadi: perubahan warna dianggap sebagai ukuran pasti bahwa silica gel sudah tidak mampu menyerap air lagi. Padahal, warna pada silica gel blue lebih tepat dipahami sebagai sinyal ... Baca Selengkapnya",
-      "image": "https:\\/\\/silicagel.id\\/wp-content\\/uploads\\/2026\\/08\\/sgb-ilustrasi-3.webp",
-      "author": {
-        "@type": "Person",
-        "name": "DESICCANTO",
-        "url": "https:\\/\\/silicagel.id\\/author\\/donnycp09gmail-com\\/"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https:\\/\\/silicagel.id\\/#organization",
-        "name": "CV. DESICCANTO",
-        "url": "https:\\/\\/silicagel.id"
-      }
-    }
-  ]
-}
-```
-
-```json
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Organization",
+      "@type": [
+        "Organization",
+        "LocalBusiness"
+      ],
       "@id": "https://silicagel.id/#organization",
-      "name": "CV. DESICCANTO",
+      "name": "CV. Desiccanto",
+      "alternateName": "SILICAGEL.ID",
       "url": "https://silicagel.id/",
-      "identifier": {
-        "@type": "PropertyValue",
-        "propertyID": "NIB",
-        "value": "0220001562103"
-      },
-      "taxID": "94.916.001.4-609-000",
-      "image": "https://silicagel.id/wp-content/uploads/2026/08/gambar-kantor.webp",
       "telephone": "+6281331949115",
-      "priceRange": "Rp. 30.000 - Rp. 150.000",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": -7.315772881229096,
-        "longitude": 112.70304810292646
-      },
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Gunungsari Indah Blok U No. 5, Kedurus, Karangpilang",
+        "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
         "addressLocality": "Surabaya",
+        "addressRegion": "Jawa Timur",
         "postalCode": "60223",
         "addressCountry": "ID"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://silicagel.id/#website",
+      "url": "https://silicagel.id/",
+      "name": "SILICAGEL.ID",
+      "publisher": {
+        "@id": "https://silicagel.id/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://silicagel.id/silica-gel-blue/#webpage",
+      "url": "https://silicagel.id/silica-gel-blue/",
+      "name": "Silica Gel Blue: Panduan Pemakaian Aman",
+      "description": "Kenali silica gel blue secara mendalam mekanisme indikator warna, membaca tingkat kejenuhan, risiko cobalt chloride, dan penggunaan tepatnya.",
+      "isPartOf": {
+        "@id": "https://silicagel.id/#website"
       },
-      "openingHoursSpecification": [
+      "about": {
+        "@id": "https://silicagel.id/#organization"
+      },
+      "inLanguage": "id-ID"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://silicagel.id/silica-gel-blue/#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Monday",
-          "opens": "09:00",
-          "closes": "12:00"
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Beranda",
+          "item": "https://silicagel.id/"
         },
         {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Tuesday",
-          "opens": "09:00",
-          "closes": "12:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Wednesday",
-          "opens": "09:00",
-          "closes": "12:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Thursday",
-          "opens": "09:00",
-          "closes": "12:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Friday",
-          "opens": "09:00",
-          "closes": "12:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Saturday",
-          "opens": "09:00",
-          "closes": "12:00"
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Silica Gel Blue: Panduan Pemakaian Aman",
+          "item": "https://silicagel.id/silica-gel-blue/"
         }
       ]
     },
     {
-      "@type": "Person",
-      "@id": "https://silicagel.id/#author-desiccanto-team",
-      "name": "Desiccanto Team",
-      "worksFor": {
+      "@type": "Product",
+      "@id": "https://silicagel.id/silica-gel-blue/#product",
+      "name": "Silica Gel Blue: Panduan Pemakaian Aman",
+      "description": "Kenali silica gel blue secara mendalam mekanisme indikator warna, membaca tingkat kejenuhan, risiko cobalt chloride, dan penggunaan tepatnya.",
+      "url": "https://silicagel.id/silica-gel-blue/",
+      "brand": {
+        "@type": "Brand",
+        "name": "DESICCANTO"
+      },
+      "manufacturer": {
         "@id": "https://silicagel.id/#organization"
-      }
-    }
-  ]
-}
-```
-
-```json
-{
-  "@context": "https:\\/\\/schema.org",
-  "@type": "FAQPage",
-  "@id": "https:\\/\\/silicagel.id\\/silica-gel-blue\\/#faq",
-  "url": "https:\\/\\/silicagel.id\\/silica-gel-blue\\/",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Apa Itu Silica Gel Blue?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Silica gel blue adalah jenis desiccant atau bahan penyerap kelembapan berbasis silica gel yang dilengkapi bahan indikator sensitif terhadap air. Silika gel sendiri merupakan material berpori yang mampu mengadsorpsi uap air. Kata mengadsorpsi berbeda dengan menyerap seperti spons. Molekul air terutama tertahan pada permukaan dan struktur pori material. Pada silica gel blue, terdapat indikator berbasis cobalt chloride atau cobalt(II) chloride yang memberikan perubahan warna ketika mengalami hidrasi. Secara umum, perubahan warna yang sering diamati adalah: Biru → ungu\\/lavender → pink Dalam beberapa produk atau kondisi penggunaan tertentu, warna dapat terus tampak memucat hingga mendekati putih. Perubahan tersebut terjadi karena interaksi indikator dengan air. Literatur ilmiah menjelaskan perubahan bertahap dari kondisi biru menuju bentuk terhidrasi yang dapat menghasilkan warna ungu dan kemudian pink. Namun, di sinilah hal yang sering tidak dijelaskan secara lengkap: Warna pink tidak selalu berarti seluruh kapasitas adsorpsi silika gel telah habis. https:\\/\\/silicagel.id\\/analisis-keamanan-silica-gel-blue\\/"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Apakah Silica Gel Blue Aman?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Silica gel biru yang menggunakan cobalt chloride sebagai indikator perlu ditangani dengan memperhatikan informasi keselamatan produk dan dokumen MSDS dari pemasok. Cobalt dichloride tercantum oleh European Chemicals Agency sebagai substance of very high concern dalam konteks regulasi REACH karena klasifikasi bahaya tertentu, termasuk karsinogenisitas dan toksisitas reproduksi. Sumber keselamatan laboratorium juga mencatat bahwa perhatian utama pada self-indicating blue silica gel berkaitan dengan paparan terhadap debu dan kandungan cobalt chloride. Karena itu, penggunaan silica gel blue sebaiknya mempertimbangkan beberapa prinsip: jangan digunakan sembarangan pada aplikasi yang memungkinkan kontak langsung dengan makanan, hindari menghasilkan atau menghirup debu, jangan menghancurkan butiran, gunakan sesuai petunjuk dan SDS produk, simpan jauh dari jangkauan anak-anak, dan gunakan alternatif tanpa cobalt apabila aplikasi membutuhkan pilihan indikator yang lebih sesuai. Catatan penting: komposisi dan klasifikasi dapat berbeda antarproduk. Karena itu, selalu jadikan Safety Data Sheet dari produsen atau pemasok produk yang digunakan sebagai rujukan utama untuk keputusan keselamatan."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Kapan Sebaiknya Menggunakan Silica Gel Blue?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Silica gel blue lebih cocok ketika Anda membutuhkan dua fungsi sekaligus: pengendalian kelembapan + indikasi visual. Contoh penggunaan yang dapat dipertimbangkan: penyimpanan komponen elektronik, instrumen dan peralatan, kemasan industri, ruang atau wadah tertutup, perlindungan produk selama distribusi, aplikasi teknis yang membutuhkan pemeriksaan visual sederhana. Namun, pemilihan jenis desiccant harus selalu disesuaikan dengan aplikasinya. Untuk produk yang memiliki persyaratan keamanan atau regulasi khusus, jangan memilih silica gel hanya berdasarkan warna atau harga. https:\\/\\/silicagel.id\\/kalkulator-silica-gel-dan-desiccant\\/"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Alternatif: Apakah Harus Selalu Memilih Silica Gel Blue?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Tidak. Saat ini terdapat berbagai jenis desiccant indikator dengan bahan indikator yang berbeda. Produsen bahan kimia juga menawarkan produk dengan indikator selain cobalt chloride, termasuk formulasi yang dirancang bebas cobalt. Pertanyaan yang lebih tepat bukan: ",
-        "lain?": "etapi:",
-        "saya?": "tulah cara memilih desiccant yang lebih profesional. https:\\/\\/silicagel.id\\/silica-gel-white\\/"
       }
     }
   ]
@@ -4654,429 +2702,79 @@ URL: https://silicagel.id/silica-gel-natural/
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "CV. DESICCANTO",
-  "image": "https://silicagel.id/wp-content/uploads/2026/10/cropped-logo-silicagel-id-1.png",
-  "url": "https://silicagel.id/",
-  "telephone": "+6281331949115",
-  "priceRange": "Rp. 30.000 - Rp. 150.000",
-  "@id": "https://silicagel.id/silica-gel-natural/#localbusiness",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Jl. Gunungsari Indah blok U No. 5, Kedurus, Karangpilang,",
-    "addressLocality": "Surabaya",
-    "addressRegion": "East Java",
-    "postalCode": "60223",
-    "addressCountry": "id-ID, Indonesia"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": "-7.3157728812290959",
-    "longitude": "112.70304810292646"
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Monday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Monday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Tuesday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Tuesday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Wednesday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Wednesday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Thursday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Thursday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Friday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Friday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Saturday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Saturday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    }
-  ]
-}
-```
-
-```json
-{
-  "@context": "https://schema.org",
-  "name": "Breadcrumb",
-  "@type": "BreadcrumbList",
-  "@id": "https://silicagel.id/silica-gel-natural/#breadcrumb",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "item": {
-        "@type": "WebPage",
-        "@id": "https://silicagel.id/category/silica-gel-products/",
-        "url": "https://silicagel.id/category/silica-gel-products/",
-        "name": "Silica Gel Products"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "item": {
-        "@type": "WebPage",
-        "@id": "https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/",
-        "url": "https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/",
-        "name": "Silica Gel Foodgrade"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "item": {
-        "@type": "WebPage",
-        "@id": "https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/silica-gel-natural/",
-        "url": "https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/silica-gel-natural/",
-        "name": "Silica Gel Natural"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 4,
-      "item": {
-        "@type": "WebPage",
-        "@id": "https://silicagel.id/silica-gel-natural/",
-        "url": "https://silicagel.id/silica-gel-natural/",
-        "name": "Silica Gel Natural"
-      }
-    }
-  ]
-}
-```
-
-```json
-{
-  "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "TechArticle",
-      "@id": "https://silicagel.id/silica-gel-natural/#techarticle",
+      "@type": [
+        "Organization",
+        "LocalBusiness"
+      ],
+      "@id": "https://silicagel.id/#organization",
+      "name": "CV. Desiccanto",
+      "alternateName": "SILICAGEL.ID",
+      "url": "https://silicagel.id/",
+      "telephone": "+6281331949115",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+        "addressLocality": "Surabaya",
+        "addressRegion": "Jawa Timur",
+        "postalCode": "60223",
+        "addressCountry": "ID"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://silicagel.id/#website",
+      "url": "https://silicagel.id/",
+      "name": "SILICAGEL.ID",
+      "publisher": {
+        "@id": "https://silicagel.id/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://silicagel.id/silica-gel-natural/#webpage",
       "url": "https://silicagel.id/silica-gel-natural/",
       "name": "Silica Gel Natural: Fungsi, Manfaat, dan Cara Penggunaannya",
-      "headline": "Silica Gel Natural: Fungsi, Manfaat, dan Cara Penggunaannya",
-      "datePublished": "2026-08-29T00:00:00+07:00",
-      "dateModified": "2026-11-02T17:46:49+07:00",
-      "inLanguage": "id",
-      "mainEntityOfPage": {
-        "@id": "https://silicagel.id/silica-gel-natural/#techarticle"
-      },
+      "description": "Silica Gel Natural: Analisis, penjelasan lengkap, fungsi, cara kerjanya, manfaat, dan cara memilihnya untuk membantu mengendalikan kelembapan",
       "isPartOf": {
         "@id": "https://silicagel.id/#website"
       },
-      "description": "Ketika membahas bahan penyerap kelembapan, istilah silica gel natural cukup familiar di Indonesia. Material ini sering dikaitkan dengan kebutuhan untuk membantu melindungi barang dari kondisi lembap selama penyimpanan maupun pengiriman. Namun, istilah tersebut tidak cukup untuk menjelaskan seluruh karakteristik produk. Ada beberapa hal yang perlu dipahami sebelum memilihnya, mulai dari jenis material, bentuk fisik, kemampuan ... Baca Selengkapnya",
-      "image": "https://silicagel.id/wp-content/uploads/2026/08/natural-1gr-DESICCANTO1.webp",
-      "author": {
-        "@type": "Person",
-        "name": "DESICCANTO",
-        "url": "https://silicagel.id/author/donnycp09gmail-com/"
+      "about": {
+        "@id": "https://silicagel.id/#organization"
       },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://silicagel.id/#organization",
-        "name": "CV. DESICCANTO",
-        "url": "https://silicagel.id"
-      }
-    }
-  ]
-}
-```
-
-```json
-{
-  "@context": "https://schema.org",
-  "@graph": [
+      "inLanguage": "id-ID"
+    },
     {
-      "@type": "Organization",
-      "@id": "https://silicagel.id/#organization",
-      "name": "CV. DESICCANTO",
-      "url": "https://silicagel.id/",
-      "identifier": {
-        "@type": "PropertyValue",
-        "propertyID": "NIB",
-        "value": "0220001562103"
-      },
-      "taxID": "94.916.001.4-609-000",
-      "image": "https://silicagel.id/wp-content/uploads/2026/08/gambar-kantor.webp",
-      "telephone": "+6281331949115",
-      "priceRange": "Rp. 30.000 - Rp. 150.000",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": -7.315772881229096,
-        "longitude": 112.70304810292646
-      },
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Gunungsari Indah Blok U No. 5, Kedurus, Karangpilang",
-        "addressLocality": "Surabaya",
-        "postalCode": "60223",
-        "addressCountry": "ID"
-      },
-      "openingHoursSpecification": [
+      "@type": "BreadcrumbList",
+      "@id": "https://silicagel.id/silica-gel-natural/#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Monday",
-          "opens": "09:00",
-          "closes": "12:00"
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Beranda",
+          "item": "https://silicagel.id/"
         },
         {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Tuesday",
-          "opens": "09:00",
-          "closes": "12:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Wednesday",
-          "opens": "09:00",
-          "closes": "12:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Thursday",
-          "opens": "09:00",
-          "closes": "12:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Friday",
-          "opens": "09:00",
-          "closes": "12:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Saturday",
-          "opens": "09:00",
-          "closes": "12:00"
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Silica Gel Natural: Fungsi, Manfaat, dan Cara Penggunaannya",
+          "item": "https://silicagel.id/silica-gel-natural/"
         }
       ]
     },
     {
-      "@type": "Person",
-      "@id": "https://silicagel.id/#author-desiccanto-team",
-      "name": "Desiccanto Team",
-      "worksFor": {
+      "@type": "Product",
+      "@id": "https://silicagel.id/silica-gel-natural/#product",
+      "name": "Silica Gel Natural: Fungsi, Manfaat, dan Cara Penggunaannya",
+      "description": "Silica Gel Natural: Analisis, penjelasan lengkap, fungsi, cara kerjanya, manfaat, dan cara memilihnya untuk membantu mengendalikan kelembapan",
+      "url": "https://silicagel.id/silica-gel-natural/",
+      "brand": {
+        "@type": "Brand",
+        "name": "DESICCANTO"
+      },
+      "manufacturer": {
         "@id": "https://silicagel.id/#organization"
-      }
-    }
-  ]
-}
-```
-
-```json
-{
-  "@context": "https:\\/\\/schema.org",
-  "@type": "FAQPage",
-  "@id": "https:\\/\\/silicagel.id\\/silica-gel-natural\\/#faq",
-  "url": "https:\\/\\/silicagel.id\\/silica-gel-natural\\/",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Apa Itu Silica Gel Natural?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Secara sederhana, silica gel natural yang dibahas di sini merupakan material pengendali kelembapan berbasis mineral alam yang memiliki struktur berpori dan dapat mengadsorpsi molekul air. Natural zeolite merupakan kelompok mineral berpori yang memiliki kemampuan adsorpsi. Penelitian mengenai zeolite alam Indonesia menunjukkan bahwa material tersebut dapat mengadsorpsi air dan karakteristiknya dipengaruhi oleh beberapa faktor seperti luas permukaan, ukuran pori, rasio Si\\/Al, jenis zeolite, serta sifat hidrofiliknya. Karena itu, tidak semua natural zeolite memiliki kemampuan adsorpsi yang persis sama. Asal material dan proses pengolahannya juga dapat memengaruhi karakteristik akhirnya. Dalam konteks produk yang kita bahas, material tersebut dibuat dalam bentuk flake agar dapat digunakan sebagai material pengendali kelembapan sesuai desain dan spesifikasi produknya. Hal yang penting untuk dipahami adalah: Silica gel natural bukan berarti semua natural zeolite memiliki karakteristik yang sama. Spesifikasi aktual tetap harus mengacu pada material dan produk yang digunakan."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Mengapa Disebut Silica Gel Natural?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Silika gel komersial pada umumnya merupakan material berbasis silika berpori (SiO2), sedangkan natural zeolite merupakan mineral aluminosilikat berstruktur kristalin. Bahan Aktif : Zeolite dari alam (Al2O3•mSiO2•nH2O) flake Sifat Material dan Keamanan Pangan: Diformulasikan dari mineral alami murni berbasis Zeolite flake atau silika tereduksi alami yang melalui proses pemurnian termal dan sterilisasi. Varian ini memiliki kandungan logam berat total <= 500 ppm dan tersertifikasi food grade. Material ini bersifat inert, tidak berbau, dan tidak bereaksi dengan zat organik makanan. Kinetika Penyerapan: Memiliki karakteristik penyerap yang stabil pada RH rendah hingga sedang, efektif mencegah migrasi uap air yang dapat memicu pelunakan biskuit atau kristalisasi gula\\/garam pada produk makanan padat. Keduanya dapat memiliki fungsi sebagai adsorben, tetapi bukan berarti keduanya merupakan material yang sama. Perbedaan tersebut penting karena kemampuan adsorpsi, struktur pori, komposisi mineral, metode aktivasi, dan karakteristik lainnya dapat berbeda. Penelitian pada natural zeolite Indonesia menunjukkan bahwa karakteristik seperti rasio Si\\/Al dan luas permukaan dapat berhubungan dengan perilaku adsorpsi air. Bahkan sumber zeolite yang berbeda dapat menunjukkan karakteristik yang berbeda pula. https:\\/\\/silicagel.id\\/silica-gel\\/"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Bagaimana Silica Gel Natural Bekerja?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Prinsip dasarnya adalah adsorpsi. Berbeda dengan absorpsi, adsorpsi terjadi ketika molekul air menempel pada permukaan atau struktur berpori suatu material. Secara sederhana: Uap air di lingkungan → masuk ke struktur berpori → teradsorpsi pada material → kelembapan dikendalikan Natural zeolite mempunyai struktur berpori yang memungkinkan terjadinya interaksi dengan molekul air. Namun kemampuan adsorpsinya tidak hanya ditentukan oleh nama material. Beberapa faktor yang dapat memengaruhi perilakunya antara lain: jenis zeolite, komposisi mineral, rasio Si\\/Al, struktur dan ukuran pori, luas permukaan, tingkat aktivasi, suhu, kelembapan relatif, dan kondisi penggunaan. Penelitian mengenai natural zeolite Indonesia menunjukkan bahwa material dari lokasi yang berbeda dapat mempunyai luas permukaan, volume pori, dan karakteristik hidrofilik yang berbeda. Artinya, data dari satu jenis natural zeolite tidak boleh langsung dianggap berlaku untuk semua produk natural zeolite."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Apa Itu Bentuk Flake?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Salah satu karakteristik fisik produk yang dibahas adalah bentuk flake. Flake secara sederhana dapat dipahami sebagai bentuk material berupa serpihan atau kepingan kecil, bukan butiran bulat seperti granul. Bentuk fisik merupakan bagian penting dari desain produk karena dapat memengaruhi: cara penanganan, cara pengemasan, distribusi material, luas permukaan yang terekspos, serta karakteristik penggunaan tertentu. Namun, kita tidak boleh langsung menyimpulkan bahwa flake selalu lebih baik daripada granul. Kinerja adsorben tetap harus dinilai berdasarkan spesifikasi material dan kondisi penggunaan. Dalam penelitian natural zeolite untuk aplikasi adsorpsi, bentuk fisik dan proses pembentukan material dapat memengaruhi kemampuan adsorpsinya. Karena itu, data suatu bentuk material tidak sebaiknya dipindahkan begitu saja ke bentuk produk lain. https:\\/\\/silicagel.id\\/silica-gel-food-grade\\/"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Apa Fungsi Silica Gel Natural?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Fungsi utama silika gel natural adalah membantu mengendalikan kelembapan terutama pada makanan kering. Dalam aplikasi tertentu, material adsorben dapat ditempatkan di dalam sistem kemasan untuk membantu mengurangi uap air yang tersedia di ruang tersebut. Beberapa fungsi yang dapat dipertimbangkan antara lain:"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Di Mana Silica Gel Natural Dapat Digunakan?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Penggunaan silika gel natural harus disesuaikan dengan spesifikasi produk dan kondisi aplikasinya. Beberapa konteks penggunaan yang dapat dipertimbangkan antara lain:"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Bagaimana dengan makanan?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Untuk aplikasi makanan, jangan hanya menggunakan istilah \"natural\" sebagai dasar keputusan. Jika desiccant ditempatkan di dalam kemasan makanan, pengguna perlu memperhatikan: spesifikasi desiccant, material sachet, tujuan penggunaan, kemungkinan kontak dengan makanan, persyaratan keamanan yang berlaku, serta dokumentasi dari produsen atau supplier. Dengan demikian, silica gel natural sangat aman untuk semua aplikasi makanan kering karena berasal dari material alam. https:\\/\\/silicagel.id\\/apa-itu-desiccant\\/"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "2. Seberapa sensitif produk terhadap kelembapan?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Tidak semua barang membutuhkan tingkat pengendalian kelembapan yang sama. Semakin sensitif suatu produk, semakin penting pemilihan desiccant dilakukan berdasarkan data dan kondisi nyata."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "3. Bagaimana jenis kemasannya?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Material kemasan mempunyai karakteristik berbeda dalam menghambat masuknya uap air. Selain material, kualitas sealing juga penting. Kemasan dengan kebocoran tinggi dapat membuat beban kelembapan jauh lebih besar."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "4. Berapa lama produk disimpan atau dikirim?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Kebutuhan selama penyimpanan beberapa hari tentu berbeda dengan produk yang harus disimpan selama berbulan-bulan atau dikirim melalui berbagai kondisi lingkungan."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "5. Apa spesifikasi material yang tersedia?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Jika supplier menyediakan data teknis, periksa informasi seperti: jenis material, ukuran, bentuk, kadar air, kapasitas adsorpsi, kondisi pengujian, dan rekomendasi penggunaan. Jangan menggunakan satu angka kapasitas dari penelitian atau produk lain untuk memperkirakan semua natural zeolite."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Kapan Silica Gel Natural Perlu Dipertimbangkan?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Silica gel natural dapat dipertimbangkan ketika kebutuhan utamanya adalah membantu mengendalikan kelembapan dan karakteristik material tersebut sesuai dengan aplikasi yang dituju. Pertimbangan lebih lanjut diperlukan jika: produk sangat sensitif terhadap kelembapan, penyimpanan berlangsung lama, produk akan diekspor, lingkungan pengiriman sulit diprediksi, kemasan memiliki spesifikasi tertentu, dibutuhkan performa adsorpsi yang terukur, atau aplikasi memiliki persyaratan keamanan khusus. Untuk kebutuhan industri dengan konsekuensi kegagalan yang tinggi, sebaiknya pemilihan tidak hanya berdasarkan nama produk tetapi menggunakan data teknis yang relevan. https:\\/\\/silicagel.id\\/hubungi-kami\\/"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Kapan Perlu Berkonsultasi?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Konsultasi dapat dipertimbangkan jika: kebutuhan desiccant dalam jumlah besar, produk akan disimpan atau dikirim dalam waktu lama, produk sangat sensitif terhadap kelembapan, digunakan untuk ekspor, membutuhkan kemasan barrier tertentu, membutuhkan perhitungan kebutuhan desiccant, atau terdapat persyaratan teknis dan keamanan khusus. Semakin kompleks aplikasinya, semakin penting melakukan evaluasi berdasarkan data aktual."
       }
     }
   ]
@@ -5321,397 +3019,79 @@ URL: https://silicagel.id/silica-gel-white/
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "CV. DESICCANTO",
-  "image": "https://silicagel.id/wp-content/uploads/2026/10/cropped-logo-silicagel-id-1.png",
-  "url": "https://silicagel.id/",
-  "telephone": "+6281331949115",
-  "priceRange": "Rp. 30.000 - Rp. 150.000",
-  "@id": "https://silicagel.id/silica-gel-white/#localbusiness",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Jl. Gunungsari Indah blok U No. 5, Kedurus, Karangpilang,",
-    "addressLocality": "Surabaya",
-    "addressRegion": "East Java",
-    "postalCode": "60223",
-    "addressCountry": "id-ID, Indonesia"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": "-7.3157728812290959",
-    "longitude": "112.70304810292646"
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Monday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Monday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Tuesday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Tuesday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Wednesday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Wednesday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Thursday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Thursday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Friday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Friday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Saturday",
-      "opens": [
-        "09:00"
-      ],
-      "closes": [
-        "12:00"
-      ]
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Saturday",
-      "opens": [
-        "14:00"
-      ],
-      "closes": [
-        "18:00"
-      ]
-    }
-  ]
-}
-```
-
-```json
-{
-  "@context": "https://schema.org",
-  "name": "Breadcrumb",
-  "@type": "BreadcrumbList",
-  "@id": "https://silicagel.id/silica-gel-white/#breadcrumb",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "item": {
-        "@type": "WebPage",
-        "@id": "https://silicagel.id/category/silica-gel-products/",
-        "url": "https://silicagel.id/category/silica-gel-products/",
-        "name": "Silica Gel Products"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "item": {
-        "@type": "WebPage",
-        "@id": "https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/",
-        "url": "https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/",
-        "name": "Silica Gel Foodgrade"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "item": {
-        "@type": "WebPage",
-        "@id": "https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/silica-gel-white/",
-        "url": "https://silicagel.id/category/silica-gel-products/silica-gel-foodgrade/silica-gel-white/",
-        "name": "Silica Gel White"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 4,
-      "item": {
-        "@type": "WebPage",
-        "@id": "https://silicagel.id/silica-gel-white/",
-        "url": "https://silicagel.id/silica-gel-white/",
-        "name": "Silica Gel White"
-      }
-    }
-  ]
-}
-```
-
-```json
-{
-  "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "TechArticle",
-      "@id": "https://silicagel.id/silica-gel-white/#techarticle",
+      "@type": [
+        "Organization",
+        "LocalBusiness"
+      ],
+      "@id": "https://silicagel.id/#organization",
+      "name": "CV. Desiccanto",
+      "alternateName": "SILICAGEL.ID",
+      "url": "https://silicagel.id/",
+      "telephone": "+6281331949115",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Gunungsari Indah blok U No. 5, Kedurus, Karangpilang",
+        "addressLocality": "Surabaya",
+        "addressRegion": "Jawa Timur",
+        "postalCode": "60223",
+        "addressCountry": "ID"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://silicagel.id/#website",
+      "url": "https://silicagel.id/",
+      "name": "SILICAGEL.ID",
+      "publisher": {
+        "@id": "https://silicagel.id/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://silicagel.id/silica-gel-white/#webpage",
       "url": "https://silicagel.id/silica-gel-white/",
       "name": "Silica Gel White: Penyerap Lembab untuk Makanan dan Non-Makanan.",
-      "headline": "Silica Gel White: Penyerap Lembab untuk Makanan dan Non-Makanan.",
-      "datePublished": "2026-08-27T00:00:00+07:00",
-      "dateModified": "2026-11-02T17:22:24+07:00",
-      "inLanguage": "id",
-      "mainEntityOfPage": {
-        "@id": "https://silicagel.id/silica-gel-white/#techarticle"
-      },
+      "description": "Silica gel white dapat digunakan untuk berbagai kebutuhan untuk makanan dan non-makanan berdasarkan spesifikasi dan kemasan. SILICAGEL.ID",
       "isPartOf": {
         "@id": "https://silicagel.id/#website"
       },
-      "description": "Ketika mencari desiccant untuk melindungi produk dari kelembapan, silica gel white atau silica gel putih sering menjadi salah satu pilihan yang ditemukan di pasaran. Bentuknya dapat berupa butiran putih yang dikemas dalam sachet dan ditempatkan di dalam kemasan produk. Namun, ada satu hal penting yang sering terlewat: warna putih bukanlah satu-satunya dasar untuk menentukan kesesuaian ... Baca Selengkapnya",
-      "image": "https://silicagel.id/wp-content/uploads/2026/08/silica-gel-white-producted-by-DESICCANTO.webp",
-      "author": {
-        "@type": "Person",
-        "name": "DESICCANTO",
-        "url": "https://silicagel.id/author/donnycp09gmail-com/"
+      "about": {
+        "@id": "https://silicagel.id/#organization"
       },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://silicagel.id/#organization",
-        "name": "CV. DESICCANTO",
-        "url": "https://silicagel.id"
-      }
-    }
-  ]
-}
-```
-
-```json
-{
-  "@context": "https://schema.org",
-  "@graph": [
+      "inLanguage": "id-ID"
+    },
     {
-      "@type": "Organization",
-      "@id": "https://silicagel.id/#organization",
-      "name": "CV. DESICCANTO",
-      "url": "https://silicagel.id/",
-      "identifier": {
-        "@type": "PropertyValue",
-        "propertyID": "NIB",
-        "value": "0220001562103"
-      },
-      "taxID": "94.916.001.4-609-000",
-      "image": "https://silicagel.id/wp-content/uploads/2026/08/gambar-kantor.webp",
-      "telephone": "+6281331949115",
-      "priceRange": "Rp. 30.000 - Rp. 150.000",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": -7.315772881229096,
-        "longitude": 112.70304810292646
-      },
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Gunungsari Indah Blok U No. 5, Kedurus, Karangpilang",
-        "addressLocality": "Surabaya",
-        "postalCode": "60223",
-        "addressCountry": "ID"
-      },
-      "openingHoursSpecification": [
+      "@type": "BreadcrumbList",
+      "@id": "https://silicagel.id/silica-gel-white/#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Monday",
-          "opens": "09:00",
-          "closes": "12:00"
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Beranda",
+          "item": "https://silicagel.id/"
         },
         {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Tuesday",
-          "opens": "09:00",
-          "closes": "12:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Wednesday",
-          "opens": "09:00",
-          "closes": "12:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Thursday",
-          "opens": "09:00",
-          "closes": "12:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Friday",
-          "opens": "09:00",
-          "closes": "12:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Saturday",
-          "opens": "09:00",
-          "closes": "12:00"
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Silica Gel White: Penyerap Lembab untuk Makanan dan Non-Makanan.",
+          "item": "https://silicagel.id/silica-gel-white/"
         }
       ]
     },
     {
-      "@type": "Person",
-      "@id": "https://silicagel.id/#author-desiccanto-team",
-      "name": "Desiccanto Team",
-      "worksFor": {
+      "@type": "Product",
+      "@id": "https://silicagel.id/silica-gel-white/#product",
+      "name": "Silica Gel White: Penyerap Lembab untuk Makanan dan Non-Makanan.",
+      "description": "Silica gel white dapat digunakan untuk berbagai kebutuhan untuk makanan dan non-makanan berdasarkan spesifikasi dan kemasan. SILICAGEL.ID",
+      "url": "https://silicagel.id/silica-gel-white/",
+      "brand": {
+        "@type": "Brand",
+        "name": "DESICCANTO"
+      },
+      "manufacturer": {
         "@id": "https://silicagel.id/#organization"
-      }
-    }
-  ]
-}
-```
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "@id": "https://silicagel.id/silica-gel-white/#faq",
-  "url": "https://silicagel.id/silica-gel-white/",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Apa Itu Silica Gel White?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Silica gel adalah material berpori yang digunakan sebagai adsorben kelembapan. Permukaan internalnya memiliki area yang sangat besar sehingga molekul air dari udara dapat teradsorpsi pada permukaannya. Dalam penggunaan praktis, silica gel sering ditempatkan dalam sachet kemudian dimasukkan ke dalam kemasan tertutup bersama produk yang ingin dilindungi. Tujuan utamanya adalah membantu mengendalikan kelembapan di dalam ruang kemasan sehingga risiko yang berkaitan dengan kelembapan dapat dikurangi. Silica gel white merupakan salah satu bentuk silica gel yang secara visual memiliki warna putih atau bening-putih. Namun, warna tersebut tidak dengan sendirinya menjelaskan seluruh spesifikasi atau tujuan penggunaan produk. Dua produk yang sama-sama terlihat putih dapat memiliki perbedaan pada: spesifikasi material, ukuran butiran, kapasitas adsorpsi, material sachet, konstruksi kemasan, dokumentasi produk, dan tujuan penggunaannya. Karena itu, warna sebaiknya dianggap sebagai karakteristik visual, bukan sebagai sertifikat kesesuaian aplikasi. https://silicagel.id/artikel/"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Mengapa Silica Gel White Bisa Digunakan untuk Berbagai Kebutuhan?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Fungsi dasar silica gel adalah membantu mengendalikan uap air di lingkungan yang dikemas. Karena kebutuhan pengendalian kelembapan muncul pada banyak jenis produk, silica gel dapat ditemukan pada berbagai aplikasi. Namun, cara menentukan produk yang tepat dapat berbeda dari satu aplikasi ke aplikasi lainnya."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Untuk Makanan dan Non-Makanan, Apa yang Berbeda?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "FaktorAplikasi MakananAplikasi Non-MakananTujuan utamaMengendalikan kelembapanMengendalikan kelembapanRisiko kontakPerlu perhatian lebihBisa langsung diaplikasikanKemasanHarus sesuai dengan tujuan penggunaanBisa langsung diaplikasikan, asalkan tidak berkadar air tinggiSpesifikasiPerlu diverifikasi terhadap penggunaanDisesuaikan dengan kebutuhanDokumentasiSangat penting untuk aplikasi yang memiliki persyaratan food-contactBergantung pada kebutuhan aplikasi dan negara tujuanPemilihan keamananAmanSangat aman Hal yang perlu digarisbawahi adalah desiccant merupakan bagian dari sistem kemasan. Kemampuan silica gel saja tidak menentukan hasil akhir. Kondisi produk, ruang kosong, material kemasan, kualitas sealing, lingkungan penyimpanan, serta lama penyimpanan semuanya dapat memengaruhi kebutuhan pengendalian kelembapan."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "1. Produk apa yang ingin dilindungi?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Langkah pertama adalah memahami produknya. Apakah: makanan kering, elektronik, dokumen, logam, tekstil, kulit, sparepart, atau produk industri? Setiap produk dapat mempunyai tingkat sensitivitas kelembapan yang berbeda. https://silicagel.id/silica-gel-white-sachet-dan-curah/"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "2. Apakah ada kemungkinan kontak dengan produk?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Ini sangat penting terutama untuk aplikasi makanan. Sachet yang ditempatkan di dalam kemasan tidak selalu berarti material desiccant tersebut dirancang untuk kontak langsung dengan produk. Karena itu, ikuti desain penggunaan dan dokumentasi produk. Jika ada kemungkinan kontak langsung atau persyaratan khusus, jangan hanya mengandalkan klaim umum dari penjual."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "3. Seberapa sensitif produk terhadap kelembapan?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Tidak semua produk memerlukan tingkat pengendalian kelembapan yang sama. Produk tertentu mungkin hanya membutuhkan pengurangan kelembapan sederhana, sementara produk lain membutuhkan lingkungan dengan kondisi kelembapan yang lebih ketat. Semakin sensitif produk, semakin penting melakukan evaluasi secara lebih teknis."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "4. Berapa lama produk disimpan atau dikirim?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Durasi penyimpanan memengaruhi beban kelembapan yang harus dikendalikan. Kemasan yang hanya disimpan beberapa hari tentu memiliki kondisi yang berbeda dengan produk yang: disimpan berbulan-bulan, dikirim lintas negara, melewati beberapa zona iklim, atau disimpan di gudang dengan kelembapan tinggi."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "5. Spesifikasi apa yang dibutuhkan?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Jangan berhenti pada pertanyaan: \"Berapa gram silica gel?\" Pertanyaan yang lebih baik adalah: \"Berapa kapasitas pengendalian kelembapan yang diperlukan untuk kondisi penggunaan saya?\" Dari sinilah perhitungan kebutuhan desiccant menjadi penting."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Kapan Perlu Berkonsultasi?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Konsultasi teknis layak dipertimbangkan apabila: produk sangat sensitif terhadap kelembapan, kebutuhan digunakan dalam jumlah besar, produk akan didistribusikan atau diekspor, penyimpanan berlangsung lama, kemasan memiliki spesifikasi khusus, dibutuhkan nilai WVTR tertentu, diperlukan dokumen kesesuaian tertentu, atau aplikasi memiliki persyaratan keamanan khusus. Semakin tinggi konsekuensi kegagalan akibat kelembapan, semakin penting pemilihan desiccant dilakukan berdasarkan data dan kondisi nyata. https://silicagel.id/silica-gel-surabaya/"
       }
     }
   ]
@@ -8149,6 +5529,52 @@ Baca juga artikel terbaru kami :
 
 ---
 
+### Silica Gel: Jenis, Struktur dan Fungsi | SILICAGEL.ID
+URL: https://silicagel.id/silica-gel/
+
+Silica Gel adalah
+Silica gel merupakan material berbasis silikon dioksida (SiO₂) dengan struktur berpori sebagai pengendali kelembapan untuk menjaga produk tetap kering selama penyimpanan pengemasan dan pengiriman. Meskipun disebut "gel", bentuk silica gel yang umum digunakan sebagai desiccant biasanya berupa butiran atau beads padat.
+Ketika ditempatkan di dalam kemasan tertutup, menangkap uap air dari udara sehingga membantu menurunkan kelembapan di sekitar produk. Karena itu, banyak digunakan untuk melindungi berbagai produk yang sensitif terhadap kelembapan.
+Contohnya adalah makanan kering, obat-obatan, elektronik, sepatu, tas, pakaian, dokumen, komponen industri, serta berbagai produk yang membutuhkan perlindungan selama penyimpanan dan distribusi.
+Material dan Struktur Kimianya
+Secara kimia, silica gel adalah bentuk amorf dan berpori dari silikon dioksida terhidrasi dengan rumus empiris umum \(\text{SiO}_2 \cdot n\text{H}_2\text{O}\) (atau \(\text{SiO}_2\) murni pada basis kering dengan massa molar \(60{,}08\text{ g/mol}\)).
+Unit struktural pembangun utamanya adalah tetrahedron silika (\(\text{SiO}_4\)), di mana satu atom \(\text{Si}^{4+}\) berikatan kovalen secara tetrahedral dengan empat atom oksigen (\(\text{O}^{2-}\)). Tetrahedron-tetrahedron ini saling terhubung melalui atom oksigen jembatan membentuk jaringan tiga dimensi amorf:
+\(\equiv\text{Si}-\text{O}-\text{Si}\equiv\)
+Gugus Fungsi Permukaan
+Pada permukaan pori internalnya yang luas (umumnya \(600\text{–}800\text{ m}^2/\text{g}\)), ikatan siloksan (\(\equiv\text{Si}-\text{O}-\text{Si}\equiv\)) terputus dan berikatan dengan gugus hidroksil membentuk gugus silanol (\(\equiv\text{Si}-\text{OH}\)) serta gugus siloksan aktif. Gugus silanol ini berfungsi sebagai situs adsorpsi utama yang mengikat molekul uap air (\(\text{H}_2\text{O}_{(g)}\)) melalui ikatan hidrogen reversibel:
+\(\equiv\text{Si}-\text{OH} + \text{H}_2\text{O}_{(g)} \rightleftharpoons \equiv\text{Si}-\text{OH}\cdots\text{OH}_2\)
+Silica Gel Sintetis: Material & Reaksi Kimia Pembentukannya
+Silica gel sintetis diproduksi secara industri melalui proses basah (wet sol-gel process) dari larutan natrium silikat (water glass, \(\text{Na}_2\text{SiO}_3\)) yang diasamkan dengan asam mineral kuat (umumnya asam sulfat, \(\text{H}_2\text{SO}_4\)).
+Tahapan Reaksi Kimia Sintesis
+Pembentukan Asam Ortosilikat (\(\text{H}_4\text{SiO}_4\)): Penetralan natrium silikat dengan asam sulfat menghasilkan monomer asam ortosilikat dan garam natrium sulfat:
+\(\text{Na}_2\text{SiO}_3 + \text{H}_2\text{SO}_4 + \text{H}_2\text{O} \longrightarrow \text{Si(OH)}_4 + \text{Na}_2\text{SO}_4\)
+(Catatan: \(\text{Si(OH)}_4\) merupakan bentuk ekuivalen dari (\(\text{H}_4\text{SiO}_4\)).
+Polimerisasi & Kondensasi Silanol (Pembentukan Hidrosol & Hidrogel): Monomer \(\text{Si(OH)}_4\) mengalami kondensasi membentuk oligomer dan jaringan siloksan tiga dimensi sambil melepaskan molekul air:
+\(\equiv\text{Si}-\text{OH} + \text{HO}-\text{Si}\equiv \;\rightleftharpoons\; \equiv\text{Si}-\text{O}-\text{Si}\equiv + \text{H}_2\text{O}\)
+Aging, Pencucian, & Pengeringan (Xerogel): Setelah terbentuk jaringan hidrogel berpori yang dipenuhi air, garam \(\text{Na}_2\text{SO}_4\) dicuci keluar, lalu material dikeringkan secara terkendali menjadi xerogel (butiran atau manik-manik silika amorf keras dengan pori tetap terbuka).
+Karakteristik Struktural Silica Gel Sintetis
+- Bersifat amorf (tidak memiliki kisi kristal jarak jauh), sehingga pori-porinya bersifat mikro/mesopori tidak beraturan dengan luas permukaan sangat tinggi.
+- Tidak larut, tidak membengkak berlebihan, dan tidak meleleh saat menyerap uap air (non-deliquescent).
+Silica Gel Natural dari Alam: Material & Reaksi Pembentukannya
+Istilah "silica gel natural dari alam" dalam praktik industri dan geokimia umumnya merujuk pada dua hal:
+- Silika terhidrasi alami / opal / endapan sinter silika (\(\text{SiO}_2 \cdot n\text{H}_2\text{O}\) amorf/kriptokristalin) yang terbentuk di alam.
+- Material adsorben mineral alami (seperti zeolit alam atau bentonit/lempung) yang sering dibandingkan atau dipasarkan berdampingan dengan silica gel sebagai adsorben kelembapan.
+Reaksi Pembentukan Silica Gel / Silika Terhidrasi di Alam
+Di alam (misalnya di lingkungan hidrotermal, pelapukan batuan silikat, atau sistem alkali-silika), silika terlarut hadir sebagai asam silikat terlarut \(\text{Si(OH)}_4\):
+Pelarutan / Depolimerisasi Silikat oleh Air & Basa: Mineral silikat bereaksi dengan air atau larutan alkali membentuk spesies silikat terlarut:
+\(\text{SiO}_2 + 2\text{H}_2\text{O} \rightleftharpoons \text{Si(OH)}_4\)
+Dalam kondisi basa kuat (misalnya lingkungan ber-\(\text{OH}^-\) tinggi), ikatan siloksan terputus membentuk ion silikat terlarut:
+\(\equiv\text{Si}-\text{O}-\text{Si}\equiv + \text{OH}^- + \text{H}_2\text{O} \longrightarrow \equiv\text{Si}-\text{OH} + \text{HO}-\text{Si}\equiv + \text{OH}^- \quad\)
+\((\text{membentuk } [\text{SiO}_x(\text{OH})_{4-x}]^{x-})\)
+Presipitasi & Kondensasi Alami: Penurunan suhu, tekanan, atau pH memicu kondensasi \(\text{Si(OH)}_4\) menjadi endapan silika terhidrasi (\(\text{SiO}_2 \cdot n\text{H}_2\text{O}\)):
+\(n\,\text{Si(OH)}_4 \longrightarrow \text{SiO}_2 \cdot n\text{H}_2\text{O} + (2n – n)\,\text{H}_2\text{O}\)
+Bagaimana Cara Kerjanya?
+Pengering yang bekerja melalui proses adsorpsi, bukan absorpsi.
+Uap air dari udara masuk ke dalam jaringan pori-pori mikroskopis-nya dan kemudian tertahan pada permukaan internal material. Semakin besar luas permukaan dan sesuai kondisi kelembapannya, semakin banyak uap air yang dapat ditahan.
+Karena itu, silica gel sangat berguna untuk mengontrol kelembapan di dalam ruang tertutup seperti kemasan produk, kotak penyimpanan, dan wadah lainnya.
+
+---
+
 ### Articles Silica Gel & Desiccant
 URL: https://silicagel.id/articles/
 
@@ -8203,52 +5629,6 @@ SilicaGel.id — Informasi dan panduan seputar silica gel, desiccant, dan pengen
 
 ---
 
-### Silica Gel: Jenis, Struktur dan Fungsi | SILICAGEL.ID
-URL: https://silicagel.id/silica-gel/
-
-Silica Gel adalah
-Silica gel merupakan material berbasis silikon dioksida (SiO₂) dengan struktur berpori sebagai pengendali kelembapan untuk menjaga produk tetap kering selama penyimpanan pengemasan dan pengiriman. Meskipun disebut "gel", bentuk silica gel yang umum digunakan sebagai desiccant biasanya berupa butiran atau beads padat.
-Ketika ditempatkan di dalam kemasan tertutup, menangkap uap air dari udara sehingga membantu menurunkan kelembapan di sekitar produk. Karena itu, banyak digunakan untuk melindungi berbagai produk yang sensitif terhadap kelembapan.
-Contohnya adalah makanan kering, obat-obatan, elektronik, sepatu, tas, pakaian, dokumen, komponen industri, serta berbagai produk yang membutuhkan perlindungan selama penyimpanan dan distribusi.
-Material dan Struktur Kimianya
-Secara kimia, silica gel adalah bentuk amorf dan berpori dari silikon dioksida terhidrasi dengan rumus empiris umum \(\text{SiO}_2 \cdot n\text{H}_2\text{O}\) (atau \(\text{SiO}_2\) murni pada basis kering dengan massa molar \(60{,}08\text{ g/mol}\)).
-Unit struktural pembangun utamanya adalah tetrahedron silika (\(\text{SiO}_4\)), di mana satu atom \(\text{Si}^{4+}\) berikatan kovalen secara tetrahedral dengan empat atom oksigen (\(\text{O}^{2-}\)). Tetrahedron-tetrahedron ini saling terhubung melalui atom oksigen jembatan membentuk jaringan tiga dimensi amorf:
-\(\equiv\text{Si}-\text{O}-\text{Si}\equiv\)
-Gugus Fungsi Permukaan
-Pada permukaan pori internalnya yang luas (umumnya \(600\text{–}800\text{ m}^2/\text{g}\)), ikatan siloksan (\(\equiv\text{Si}-\text{O}-\text{Si}\equiv\)) terputus dan berikatan dengan gugus hidroksil membentuk gugus silanol (\(\equiv\text{Si}-\text{OH}\)) serta gugus siloksan aktif. Gugus silanol ini berfungsi sebagai situs adsorpsi utama yang mengikat molekul uap air (\(\text{H}_2\text{O}_{(g)}\)) melalui ikatan hidrogen reversibel:
-\(\equiv\text{Si}-\text{OH} + \text{H}_2\text{O}_{(g)} \rightleftharpoons \equiv\text{Si}-\text{OH}\cdots\text{OH}_2\)
-Silica Gel Sintetis: Material & Reaksi Kimia Pembentukannya
-Silica gel sintetis diproduksi secara industri melalui proses basah (wet sol-gel process) dari larutan natrium silikat (water glass, \(\text{Na}_2\text{SiO}_3\)) yang diasamkan dengan asam mineral kuat (umumnya asam sulfat, \(\text{H}_2\text{SO}_4\)).
-Tahapan Reaksi Kimia Sintesis
-Pembentukan Asam Ortosilikat (\(\text{H}_4\text{SiO}_4\)): Penetralan natrium silikat dengan asam sulfat menghasilkan monomer asam ortosilikat dan garam natrium sulfat:
-\(\text{Na}_2\text{SiO}_3 + \text{H}_2\text{SO}_4 + \text{H}_2\text{O} \longrightarrow \text{Si(OH)}_4 + \text{Na}_2\text{SO}_4\)
-(Catatan: \(\text{Si(OH)}_4\) merupakan bentuk ekuivalen dari (\(\text{H}_4\text{SiO}_4\)).
-Polimerisasi & Kondensasi Silanol (Pembentukan Hidrosol & Hidrogel): Monomer \(\text{Si(OH)}_4\) mengalami kondensasi membentuk oligomer dan jaringan siloksan tiga dimensi sambil melepaskan molekul air:
-\(\equiv\text{Si}-\text{OH} + \text{HO}-\text{Si}\equiv \;\rightleftharpoons\; \equiv\text{Si}-\text{O}-\text{Si}\equiv + \text{H}_2\text{O}\)
-Aging, Pencucian, & Pengeringan (Xerogel): Setelah terbentuk jaringan hidrogel berpori yang dipenuhi air, garam \(\text{Na}_2\text{SO}_4\) dicuci keluar, lalu material dikeringkan secara terkendali menjadi xerogel (butiran atau manik-manik silika amorf keras dengan pori tetap terbuka).
-Karakteristik Struktural Silica Gel Sintetis
-- Bersifat amorf (tidak memiliki kisi kristal jarak jauh), sehingga pori-porinya bersifat mikro/mesopori tidak beraturan dengan luas permukaan sangat tinggi.
-- Tidak larut, tidak membengkak berlebihan, dan tidak meleleh saat menyerap uap air (non-deliquescent).
-Silica Gel Natural dari Alam: Material & Reaksi Pembentukannya
-Istilah "silica gel natural dari alam" dalam praktik industri dan geokimia umumnya merujuk pada dua hal:
-- Silika terhidrasi alami / opal / endapan sinter silika (\(\text{SiO}_2 \cdot n\text{H}_2\text{O}\) amorf/kriptokristalin) yang terbentuk di alam.
-- Material adsorben mineral alami (seperti zeolit alam atau bentonit/lempung) yang sering dibandingkan atau dipasarkan berdampingan dengan silica gel sebagai adsorben kelembapan.
-Reaksi Pembentukan Silica Gel / Silika Terhidrasi di Alam
-Di alam (misalnya di lingkungan hidrotermal, pelapukan batuan silikat, atau sistem alkali-silika), silika terlarut hadir sebagai asam silikat terlarut \(\text{Si(OH)}_4\):
-Pelarutan / Depolimerisasi Silikat oleh Air & Basa: Mineral silikat bereaksi dengan air atau larutan alkali membentuk spesies silikat terlarut:
-\(\text{SiO}_2 + 2\text{H}_2\text{O} \rightleftharpoons \text{Si(OH)}_4\)
-Dalam kondisi basa kuat (misalnya lingkungan ber-\(\text{OH}^-\) tinggi), ikatan siloksan terputus membentuk ion silikat terlarut:
-\(\equiv\text{Si}-\text{O}-\text{Si}\equiv + \text{OH}^- + \text{H}_2\text{O} \longrightarrow \equiv\text{Si}-\text{OH} + \text{HO}-\text{Si}\equiv + \text{OH}^- \quad\)
-\((\text{membentuk } [\text{SiO}_x(\text{OH})_{4-x}]^{x-})\)
-Presipitasi & Kondensasi Alami: Penurunan suhu, tekanan, atau pH memicu kondensasi \(\text{Si(OH)}_4\) menjadi endapan silika terhidrasi (\(\text{SiO}_2 \cdot n\text{H}_2\text{O}\)):
-\(n\,\text{Si(OH)}_4 \longrightarrow \text{SiO}_2 \cdot n\text{H}_2\text{O} + (2n – n)\,\text{H}_2\text{O}\)
-Bagaimana Cara Kerjanya?
-Pengering yang bekerja melalui proses adsorpsi, bukan absorpsi.
-Uap air dari udara masuk ke dalam jaringan pori-pori mikroskopis-nya dan kemudian tertahan pada permukaan internal material. Semakin besar luas permukaan dan sesuai kondisi kelembapannya, semakin banyak uap air yang dapat ditahan.
-Karena itu, silica gel sangat berguna untuk mengontrol kelembapan di dalam ruang tertutup seperti kemasan produk, kotak penyimpanan, dan wadah lainnya.
-
----
-
 ### Kontak
 URL: https://silicagel.id/hubungi-kami/
 
@@ -8292,31 +5672,6 @@ FAQ – Kontak
 Klik disini
 Internal Link
 Baca juga artikel-artikel menarik kami yang lain :
-
----
-
-### Application
-URL: https://silicagel.id/category/application/
-
-1. Pendahuluan dan Arsitektur Material Scented Desiccant Sebagai solusi terintegrasi, para insinyur material mengembangkan scented desiccant yang mengombinasikan fungsi pengendalian kelembapan dan pelepasan wewangian. Sistem inovatif scented desiccant menyerap molekul air dari udara sekitar sambil melepaskan senyawa aromatik volatil secara bertahap. Penggunaan scented desiccant memberikan nilai tambah yang signifikan pada rantai pasok barang-barang mewah, produk … Baca Selengkapnya
-Abstrak Menghitung Kebutuhan Desiccant dan SilicaGel adalah metodologi pengendalian kelembapan udara merupakan faktor krusial. Dalam menjaga stabilitas kualitas produk industri, farmasi, pangan, serta sistem pengkondisian udara. Silika gel (SiO₂) adalah adsorben padat berpori yang banyak digunakan karena memiliki luas permukaan spesifik tinggi (300–800 m²/g) serta kemampuan fisisorpsi reversibel melalui ikatan hidrogen pada gugus silanol. Artikel … Baca Selengkapnya
-
----
-
-### Guide Tips
-URL: https://silicagel.id/category/guide-tips/
-
-ABSTRAK Metode menghitung container desiccant merupakan aspek krusial dalam logistik internasional guna mencegah kerusakan akibat kondensasi uap air atau container rain selama pengiriman laut. Artikel ini menyajikan pendekatan ilmiah berbasis termodinamika dan stoikiometri material penyerap untuk menentukan kebutuhan Masterdry desiccant secara presisi. Selain itu, metode menghitung Masterdry kontainer desikan membantu eksportir dalam mengoptimalkan jumlah penggunaan … Baca Selengkapnya
-1. Pendahuluan Regenerasi Silica Gel Mengingat volume penggunaan Regenerasi Silica Gel Jenuh yang sangat besar dalam skala operasional harian, pembuangan material jenuh secara langsung tidak hanya menimbulkan beban biaya pengadaan yang tinggi melainkan juga menyumbang timbulan limbah padat industri. Oleh karena itu, penerapan proses regenerasi atau aktivasi kembali menjadi solusi teknologis yang sangat esensial untuk … Baca Selengkapnya
-Pendahuluan dan Karakteristik Kimiawi Silica Gel Penggunaan silica gel bertujuan menjaga tingkat kelembapan udara di dalam kemasan agar kualitas serta masa simpan produk tetap optimal. Para ahli kimia dan toksikologi mengategorikan silica gel sebagai bahan yang inert secara kimiawi. Sifat inert ini menandakan bahwa senyawa silikon dioksida amorf memiliki tingkat reaktivitas yang sangat rendah terhadap … Baca Selengkapnya
-
----
-
-### Packaging Storage
-URL: https://silicagel.id/category/packaging-storage/
-
-1. Pendahuluan Tentang Desiccant Terhadap Volume Ruang Pengendalian kelembapan relatif (Relative Humidity/RH) di dalam ruang tertutup (enclosure) merupakan fondasi utama dalam sistem proteksi barang industri, komponen elektronik presisi, produk farmasi, hingga komoditas ekspor skala internasional. Kegagalan dalam mengontrol tingkat kelembapan udara dapat memicu berbagai bentuk korosi elektrokimia pada logam, pertumbuhan jamur dan kapang pada bahan … Baca Selengkapnya
-Pendahuluan Tentang Hubungan SilicaGel Terhadap Lembab Hubungan SilicaGel Terhadap Lembab sering dianggap sebagai permasalahan sederhana padahal ini sangat berdampak untuk produk anda. Masukkan beberapa sachet silica gel ke dalam kotak, kemasan, lemari, atau wadah tertutup, kemudian masalah kelembaban dianggap selesai. Pada kondisi tertentu, cara tersebut memang dapat membantu. Namun, pengendalian kelembaban sebenarnya tidak sesederhana menentukan … Baca Selengkapnya
 
 ---
 
