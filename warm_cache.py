@@ -6,7 +6,8 @@ import requests
 
 # ================= KONFIGURASI =================
 DOMAIN = "https://silicagel.id"
-SITEMAP_FILE = "sitemap_index.xml"
+# SEOPress melayani indeks sitemap di /sitemaps.xml (sitemap_index.xml -> 301).
+SITEMAP_FILE = "sitemaps.xml"
 SITEMAP_URL = f"{DOMAIN}/{SITEMAP_FILE}"
 
 MAX_WORKERS = 5
@@ -28,7 +29,9 @@ session = requests.Session()
 session.headers.update({
     "User-Agent": USER_AGENT,
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
-    "Accept-Encoding": "gzip, deflate, br"
+    # Jangan minta br: requests hanya bisa dekompresi brotli bila paket `brotli`
+    # terpasang; tanpa itu resp.text berisi byte biner dan sitemap gagal diparse.
+    "Accept-Encoding": "gzip, deflate"
 })
 
 def fetch_urls_from_sitemap(sitemap_url: str) -> list[str]:
