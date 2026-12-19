@@ -36,6 +36,9 @@ REPORT_FILE = "ttfb-report.json"
 def check(url):
     start = time.perf_counter()
     try:
+        # Jeda antar-request (MAX_WORKERS=1, DELAY_PER_REQ=2.5 dtk di warm_cache.py):
+        # cek TTFB tidak boleh membanjiri origin / memicu 429 sesudah warm.
+        time.sleep(2.5)
         resp = session.get(url, timeout=TIMEOUT, allow_redirects=True)
         # resp.elapsed = waktu sampai header respons diterima (TTFB), tanpa body.
         ttfb_ms = round(resp.elapsed.total_seconds() * 1000)
@@ -74,6 +77,9 @@ def main():
         print(f"Tidak ada URL di sitemap {SITEMAP_URL}", file=sys.stderr)
         return 1
 
+    # Pengaman: hentikan lebih awal bila sudah diblokir (403/429 beruntun),
+    # supaya tidak memperpanjang blokir dengan puluhan request sia-sia.
+
     print(f"Cek TTFB {len(urls)} URL dari {SITEMAP_URL} ...")
     results = []
     with ThreadPoolExecutor(max_workers=MAX_WORKERS) as pool:
@@ -84,6 +90,7 @@ def main():
 
     ok = [r for r in results if r["status"] == 200]
     bad = [r for r in results if r["status"] != 200]
+    blocked = sum(1 for r in results if r["status"] in (403, 429))
     slow = [r for r in ok if r["ttfb_ms"] > WARN_TTFB_MS]
     ttfb_all = [r["ttfb_ms"] for r in results]
     hcdn_hit = sum(1 for r in ok if r["hcdn"] == "HIT")
@@ -93,6 +100,7 @@ def main():
         "checked_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
         "total": len(results),
         "status_200": len(ok),
+        "blocked_403_429": blocked,
         "non_200": [{"url": r["url"], "status": r["status"], "error": r["error"]} for r in bad],
         "slow_over_warn": len(slow),
         "warn_ttfb_ms": WARN_TTFB_MS,
