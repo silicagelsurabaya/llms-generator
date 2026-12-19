@@ -1,20 +1,20 @@
 name: Cache Warm & TTFB Check
 
-# Tiap 15 menit: panaskan cache semua URL sitemap (LiteSpeed origin + edge HCDN)
-# lalu ukur TTFB seluruh URL itu juga. Ringan (hanya requests, tanpa browser),
-# jadi aman dijadwalkan sering. Purge tidak dilakukan di sini: LiteSpeed sudah
-# mem-purge otomatis saat konten berubah; purge terjadwal butuh WP-Cron di
-# WordPress (tidak bisa dari GitHub Actions tanpa kredensial).
+# Sekali sehari 01:35 UTC (08:35 WIB), 17 menit sebelum Lighthouse harian:
+# panaskan cache semua URL sitemap lalu ukur TTFB seluruh URL itu juga.
+# JANGAN dijadwalkan tiap 15 menit dari GitHub Actions: runner-nya di IP
+# datacenter AS. Uji 18 Des 22:45 WIB: dari IP datacenter, 66 URL dgn 2 worker
+# + jeda 1 dtk -> hanya 16 yang HTTP 200, sisanya 429 (rate limit HCDN /
+# proteksi Hostinger). Sapuan eksternal karena itu: 1 worker, jeda 2,5 dtk,
+# sekali sehari. Warm/purge tiap 15 menit (bila perlu) harus dari dalam
+# WordPress lewat WP-Cron, bukan dari luar.
 on:
   schedule:
-    - cron: '*/15 * * * *' # tiap 15 menit
+    - cron: '35 1 * * *' # sekali sehari 08:35 WIB, sebelum Lighthouse 08:52 WIB
   workflow_dispatch:
-  push:
-    branches: ["main"]
-    paths:
-      - 'warm_cache.py'
-      - 'ttfb_check.py'
-      - '.github/workflows/cache-warm.yml'
+  # Sengaja tanpa trigger push: push tidak boleh memicu sapuan segera
+  # (bisa terjadi saat situs sedang bermasalah). Jalankan manual lewat
+  # Actions > Cache Warm & TTFB Check > Run workflow bila perlu.
 
 permissions:
   contents: read
@@ -28,7 +28,7 @@ concurrency:
 jobs:
   warm:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
 
     steps:
       - name: Checkout repository
