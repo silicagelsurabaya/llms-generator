@@ -26,16 +26,102 @@ SITE_SUMMARY = (
 )
 GEMINI_MODEL = "gemini-3.5-flash-lite"
 
+# ================= TEMPLATE llms.txt (format lama yang lengkap & rapi) =================
+# Tautan memakai berkas .md; daftar & urutan kelompok mengikuti llms.txt lama (9 Des 2026).
+# URL yang dulu bermasalah sudah dikoreksi: silica-gel-surabaya -> silica-gel-di-surabaya,
+# artikel -> articles, dan silica-gel-white-sachet-dan-curah dibuang (tidak ada di sitemap).
+LLMS_TXT_TITLE = "SILICAGEL.ID | Silica Gel dan Desiccant Indonesia"
+
+LLMS_TXT_SUMMARY = (
+    "SILICAGEL.ID | Pusat informasi teknis silica gel & desiccant serta solusi pengendalian "
+    "kelembapan dari DESICCANTO untuk kebutuhan industri dan ekspor Indonesia. Meliputi kalkulator "
+    "dosis, panduan teknis, dan katalog resmi produsen dan distributor silica gel white, blue, "
+    "orange, food grade, natural, oxyfree, pharmaceutical grade, bentonite clay, serta MasterDry "
+    "Container Desiccant untuk kontainer ekspor di Surabaya, Jawa Timur."
+)
+
+LLMS_TXT_BUSINESS_INFO = """- Nama merek: DESICCANTO
+- Alamat: Gunungsari Indah Blok U No. 5, Kedurus, Karangpilang, Surabaya 60223
+- WhatsApp: +6281331949115
+- Pembelian online: https://desiccanto.shop
+- Bahasa: Indonesia
+- Catatan: Hasil kalkulator merupakan estimasi teknis awal, bukan jaminan. Harga dan ketersediaan stok dapat berubah sewaktu-waktu; konfirmasi ke tim teknis sebelum pemesanan."""
+
+# (judul, path relatif, deskripsi)
+LLMS_TXT_GROUPS = [
+    ("Harga dan Alat", [
+        ("Daftar Harga Produk", "price-list-products.md", "Varian produk, spesifikasi kemasan, kegunaan, minimum order, dan estimasi harga silica gel serta desiccant Desiccanto."),
+        ("Kalkulator Silica Gel & Desiccant", "kalkulator-silica-gel-dan-desiccant.md", "Alat hitung estimasi gramasi silica gel untuk kemasan dan jumlah unit MasterDry untuk kontainer ekspor, lengkap dengan langkah pengisian dan faktor keamanan."),
+    ]),
+    ("Produk Silica Gel", [
+        ("Silica Gel: Jenis, Struktur dan Fungsi", "silica-gel.md", "Silica gel adalah material berbasis silikon dioksida sebagai pengendali kelembapan untuk menjaga produk tetap kering selama penyimpanan pengemasan & pengiriman."),
+        ("Silica Gel Surabaya", "silica-gel-di-surabaya.md", "Ringkasan seluruh varian silica gel dan industrial desiccant yang tersedia di Surabaya beserta aplikasi industrinya."),
+        ("Silica Gel White", "silica-gel-white.md", "Penyerap lembap putih non-indikator untuk kemasan makanan, farmasi, dan produk non-makanan."),
+        ("Silica Gel White Surabaya", "silica-gel-white-surabaya.md", "Pasokan dan spesifikasi teknis silica gel white dari fasilitas Desiccanto di Surabaya."),
+        ("Silica Gel Blue: Panduan Pemakaian Aman", "silica-gel-blue.md", "Cara kerja perubahan warna indikator biru ke merah muda serta batas aman penggunaannya."),
+        ("Silica Gel Blue Kamera", "silica-gel-blue-kamera.md", "Pemakaian silica gel blue di dry box untuk mencegah jamur pada lensa dan peralatan optik."),
+        ("Silica Gel Orange", "silica-gel-orange.md", "Desiccant indikator bebas kobalt yang berubah dari oranye ke hijau saat jenuh, ramah lingkungan untuk industri dan laboratorium."),
+        ("Silica Gel Natural", "silica-gel-natural.md", "Fungsi, manfaat, dan cara pakai silica gel berbahan mineral alami yang ekonomis."),
+        ("Silica Gel Oxyfree", "silica-gel-oxyfree.md", "Penyerap oksigen (oxygen absorber) untuk mencegah ketengikan dan jamur pada makanan kering maupun berminyak."),
+        ("Silica Gel Food Grade & Keamanan Pangan", "silica-gel-food-grade.md", "Syarat kemurnian silikon dioksida sintetis amorf dan standar keamanan kontak pangan."),
+        ("Silica Gel Flowers", "silica-gel-flowers.md", "Silica gel bubuk halus khusus untuk mengeringkan dan mengawetkan bunga hidup."),
+        ("Silica Gel Chromatography Powder", "silica-gel-chromatography-powder.md", "Spesifikasi ukuran partikel, distribusi pori, dan penggunaan serbuk silika amorf sebagai fase diam kromatografi."),
+    ]),
+    ("Desiccant Lainnya dan Container Desiccant", [
+        ("Desiccant", "desiccant.md", "Solusi industrial desiccant berkapasitas tinggi untuk kemasan, ruang penyimpanan, gudang, dan pengiriman."),
+        ("Bentonite Desiccant Clay Active", "bentonite-desiccant-clay-active.md", "Tinjauan kimia mineral kalsium montmorillonit dan performa adsorpsi desiccant berbahan lempung aktif."),
+        ("Container Desiccant: MasterDry", "container-desiccant.md", "Pengertian container desiccant berbasis CaCl2, mekanisme pencegahan container rain, dan perbedaannya dengan silica gel biasa."),
+        ("MasterDry Container Desiccant", "masterdry-container-desiccant.md", "Panduan penerapan MasterDry Container Desiccant untuk rantai pasok ekspor lintas laut beserta perhitungan kebutuhannya."),
+        ("MasterDry Desiccant: Gudang & Container", "masterdry-desiccant.md", "Penggunaan strip dan paket MasterDry Desiccant untuk mencegah kondensasi di ruang gudang dan kontainer."),
+        ("Magic Dry Desiccanto", "magic-dry-desiccanto.md", "Dehumidifier box berdaya serap tinggi untuk pengendalian kelembapan berlebih di lemari dan ruangan tertutup."),
+        ("Serap Air Gantung 100ml", "serap-air-gantung-100ml.md", "Kantong penyerap kelembapan gantung untuk mencegah jamur dan bau apek pada pakaian di lemari."),
+    ]),
+    ("Panduan Memilih Jenis Desiccant", [
+        ("Apa Itu Silica Gel? Fungsi, Jenis, Manfaat, dan Cara Menggunakannya", "apa-itu-silica-gel.md", "Pengantar komposisi silikon dioksida amorf, jenis-jenis silica gel, fungsi, dan panduan pemakaiannya."),
+        ("Apa Itu Desiccant?", "apa-itu-desiccant.md", "Definisi desiccant, klasifikasi sorben, dan penerapannya di berbagai sektor industri."),
+        ("Silica Gel vs Desiccant, Apa Bedanya?", "silica-gel-vs-desiccant.md", "Perbedaan kedua istilah serta panduan memilih untuk makanan, elektronik, dan industri."),
+        ("Silica Gel White vs Silica Gel Blue", "silica-gel-white-vs-silica-gel-blue.md", "Perbandingan kapasitas adsorpsi, indikator warna, profil keamanan, dan aplikasi antara tipe white dan blue."),
+        ("Silica Gel untuk Makanan, Apakah Aman?", "silica-gel-untuk-makanan.md", "Panduan keamanan penempatan sachet silica gel dalam kemasan pangan."),
+        ("Panduan Memilih Container Desiccant Standar Ekspor", "container-desiccant-standar-ekspor.md", "Kriteria teknis memilih container desiccant standar ekspor agar komoditas tidak berjamur atau berkarat."),
+        ("Bio-Based Desiccant", "bio-based-desiccant.md", "Kajian pengering biodegradable berbasis pati dan biopolimer sebagai alternatif ramah lingkungan."),
+        ("Scented Desiccant Artinya", "scented-desiccant-artinya.md", "Pengertian dan cara kerja desiccant beraroma."),
+        ("Analisis Komprehensif Scented Desiccant", "scented-desiccant.md", "Termodinamika sorpsi dan kinetika pelepasan aroma pada material hibrida adsorben."),
+    ]),
+    ("Perhitungan, Keamanan, dan Kajian Teknis", [
+        ("Metode Menghitung Container Desiccant untuk Ekspor", "metode-menghitung-container-desiccant.md", "Cara menghitung kebutuhan unit container desiccant berdasarkan volume kontainer, kadar air kemasan/kayu, dan lama transit laut."),
+        ("Menghitung Kebutuhan Desiccant dan Silica Gel", "menghitung-kebutuhan-desiccant-dan-silicagel.md", "Metodologi umum menentukan gramasi desiccant berdasarkan volume ruang, MVTR kemasan, dan target RH."),
+        ("Volume Ruang Terhadap Desiccant", "volume-ruang-terhadap-desiccant.md", "Analisis hubungan volume ruang tertutup (enclosure) dengan kapasitas adsorpsi desiccant yang dibutuhkan."),
+        ("Hubungan Silica Gel Terhadap Lembab", "hubungan-silicagel-terhadap-lembab.md", "Mekanisme isoterm adsorpsi dan cara silica gel menurunkan kelembapan relatif di ruang tertutup."),
+        ("Adsorpsi vs Absorpsi", "adsorpsi-vs-absorpsi.md", "Perbedaan fisika-kimia antara adsorpsi permukaan (silica gel) dan absorpsi volume (kalsium klorida)."),
+        ("Cara Regenerasi Silica Gel Jenuh", "cara-regenerasi-silica-gel-jenuh.md", "Prosedur pemanasan ulang, batas suhu aman, dan kinetika desorpsi untuk mengaktifkan kembali silica gel jenuh."),
+        ("Jika Silica Gel Tertelan: Panduan P3K", "jika-silica-gel-tertelan.md", "Langkah pertolongan pertama jika butiran silica gel tertelan. Informasi edukasi, bukan pengganti saran dokter."),
+        ("Analisis Silica Gel Blue & Batas Aman Penggunaannya", "analisis-keamanan-silica-gel-blue.md", "Tinjauan batas aman indikator warna biru dan pemisahannya dari produk konsumsi."),
+        ("Silica Gel Blue Surabaya: Toksikologi", "silica-gel-blue-surabaya.md", "Analisis profil toksikologi indikator kobalt klorida pada silica gel blue dan protokol penanganan di industri."),
+        ("Silica Gel di Surabaya: Sintesis, Karakterisasi, dan Aplikasi", "silica-gel-di-surabaya.md", "Kajian teknis sintesis material silika berbasis limbah agroindustri hingga komersialisasi desikan di Jawa Timur."),
+    ]),
+    ("Perusahaan dan Kontak", [
+        ("Kontak", "hubungi-kami.md", "Saluran konsultasi teknis pengendalian kelembapan dan permintaan penawaran harga (RFQ) Desiccanto."),
+        ("Tentang Desiccanto", "tentang-desiccanto.md", "Profil produsen Desiccanto, kapabilitas manufaktur, dan fokusnya pada solusi pengendalian kelembapan."),
+        ("Produsen Silica Gel Desiccanto", "produsen-silica-gel-desiccanto.md", "Gambaran proses produksi, sintesis material berpori, dan kontrol kualitas produk Desiccanto."),
+        ("Silica Gel Desiccanto Surabaya", "silica-gel-desiccanto-surabaya.md", "Layanan pasokan dan distribusi lini produk silica gel Desiccanto dari Surabaya."),
+    ]),
+]
+
+LLMS_TXT_OPTIONAL_HEAD = [
+    ("llms-full.txt", "llms-full.txt", "Teks lengkap seluruh halaman dan artikel teknis dalam satu file Markdown (berukuran besar)."),
+    ("Artikel", "articles.md", "Indeks seluruh artikel tentang silica gel dan desiccant."),
+]
+
+LLMS_TXT_OPTIONAL_LEGAL = [
+    ("Disclaimer", "disclaimer.md", "Batasan tanggung jawab atas informasi teknis di situs."),
+    ("Syarat dan Ketentuan", "terms-conditions.md", "Ketentuan penggunaan situs SILICAGEL.ID."),
+    ("Kebijakan Privasi", "kebijakan-privasi.md", "Kebijakan pengelolaan data pengunjung."),
+    ("Kebijakan Cookie", "kebijakan-cookie.md", "Informasi penggunaan cookie pada situs."),
+]
+
 # Inisialisasi Gemini Client jika API key tersedia
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
 gemini_client = genai.Client(api_key=GEMINI_API_KEY) if GEMINI_API_KEY else None
-
-GLOBAL_ENTITY_HEADER = """## Identitas Bisnis & Entitas
-- **Nama Perusahaan:** CV. Desiccanto
-- **Brand / Platform:** SILICAGEL.ID (Toko Silica Gel Surabaya)
-- **Lokasi:** Karangpilang, Surabaya, Jawa Timur, Indonesia
-- **Produk Utama:** Silica Gel Food Grade, Silica Gel Industri, Zeolit Alam Terkalsinasi (CAS 12173-10-3), Container Desiccant MASTERDRY, Magic Dry
-"""
 
 JSON_LD_WHITELIST = {
     "https://silicagel.id/",
@@ -349,6 +435,83 @@ def classify_group(url: str) -> str:
     return "Panduan & Artikel"
 
 
+def _llms_md_url(path: str) -> str:
+    if path.endswith(".txt"):
+        return f"{BASE_URL}/{path}"
+    return f"{BASE_URL}/{path}"
+
+
+def build_llms_txt(grouped_pages: dict, legal_pages: list, sitemap_paths: set[str]) -> str:
+    """Susun llms.txt dengan format lama: judul, ringkasan, info bisnis, kelompok bertema, .md."""
+    lines = [
+        f"# {LLMS_TXT_TITLE}",
+        "",
+        f"> {LLMS_TXT_SUMMARY}",
+        "",
+        "Informasi bisnis:",
+        LLMS_TXT_BUSINESS_INFO,
+        "",
+    ]
+    covered: set[str] = set()
+
+    def entry_line(title: str, path: str, desc: str) -> str:
+        suffix = f": {desc}" if desc else ""
+        return f"- [{title}]({_llms_md_url(path)}){suffix}"
+
+    for group_name, entries in LLMS_TXT_GROUPS:
+        kept = []
+        for title, path, desc in entries:
+            base = path[:-3] if path.endswith(".md") else path
+            if sitemap_paths and base not in sitemap_paths:
+                continue  # halaman sudah tidak ada / dipindah -> jangan tautkan URL mati
+            covered.add(base)
+            kept.append((title, path, desc))
+        if not kept:
+            continue
+        lines.append(f"## {group_name}")
+        lines.append("")
+        for title, path, desc in kept:
+            lines.append(entry_line(title, path, desc))
+        lines.append("")
+
+    # Halaman baru yang belum masuk daftar kurasi tetap ditambahkan otomatis.
+    extras = []
+    for items in grouped_pages.values():
+        for item in items:
+            base = urlparse(item["url"]).path.strip("/")
+            if not base or base in covered or base == "articles":
+                continue
+            covered.add(base)
+            extras.append((item["title"], f"{base}.md", item["summary"]))
+    if extras:
+        lines.append("## Artikel Lainnya")
+        lines.append("")
+        for title, path, desc in extras:
+            lines.append(entry_line(title, path, desc))
+        lines.append("")
+
+    optional = list(LLMS_TXT_OPTIONAL_HEAD)
+    for title, path, desc in LLMS_TXT_OPTIONAL_LEGAL:
+        base = path[:-3] if path.endswith(".md") else path
+        if sitemap_paths and base not in sitemap_paths:
+            continue
+        covered.add(base)
+        optional.append((title, path, desc))
+    for item in legal_pages:
+        base = urlparse(item["url"]).path.strip("/")
+        if base and base not in covered:
+            covered.add(base)
+            optional.append((item["title"], f"{base}.md", item["summary"]))
+    if optional:
+        lines.append("## Optional")
+        lines.append("")
+        for title, path, desc in optional:
+            lines.append(entry_line(title, path, desc))
+        lines.append("")
+
+    return heal_mojibake("\n".join(lines).strip() + "\n")
+
+
 # ================= GENERATOR FILE =================
 def generate_files():
     print(f"Mengambil daftar URL dari {SITEMAP_INDEX_URL}...")
@@ -384,39 +547,20 @@ def generate_files():
         else:
             grouped_pages[classify_group(url)].append(page)
 
-    # 1. Tulis llms.txt
-    llms_lines = [
-        f"# {SITE_NAME}",
-        "",
-        f"> {SITE_SUMMARY}",
-        "",
-    ]
-
-    for group_name, items in grouped_pages.items():
-        if not items:
-            continue
-        llms_lines.append(f"## {group_name}")
-        for item in items:
-            desc = f": {item['summary']}" if item["summary"] else ""
-            llms_lines.append(f"- [{item['title']}]({item['url']}){desc}")
-        llms_lines.append("")
-
-    if legal_pages:
-        llms_lines.append("## #Legal")
-        for item in legal_pages:
-            llms_lines.append(f"- [{item['title']}]({item['url']})")
-        llms_lines.append("")
-
+    # 1. Tulis llms.txt (format lama: kelompok bertema, tautan .md, deskripsi kurasi)
+    sitemap_paths = {urlparse(url).path.strip("/") for url in urls}
     with open("llms.txt", "w", encoding="utf-8") as f:
-        f.write(heal_mojibake("\n".join(llms_lines).strip() + "\n"))
+        f.write(build_llms_txt(grouped_pages, legal_pages, sitemap_paths))
 
     # 2. Tulis llms-full.txt
+    # Pembuka llms-full.txt disamakan dengan llms.txt (judul, ringkasan, info bisnis).
     full_lines = [
-        f"# {SITE_NAME}",
+        f"# {LLMS_TXT_TITLE}",
         "",
-        f"> {SITE_SUMMARY}",
+        f"> {LLMS_TXT_SUMMARY}",
         "",
-        GLOBAL_ENTITY_HEADER.strip(),
+        "Informasi bisnis:",
+        LLMS_TXT_BUSINESS_INFO,
         "",
         "---",
         "",
