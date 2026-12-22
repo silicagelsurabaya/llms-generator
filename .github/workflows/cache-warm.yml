@@ -8,6 +8,12 @@ name: Cache Warm & TTFB Check
 # proteksi Hostinger). Sapuan eksternal karena itu: 1 worker, jeda 2,5 dtk,
 # sekali sehari. Warm/purge tiap 15 menit (bila perlu) harus dari dalam
 # WordPress lewat WP-Cron, bukan dari luar.
+#
+# Catatan 22 Des 2026: cron GitHub Actions sering tertunda 1,5–6 jam (20–21
+# Des jadwal 01:35 UTC baru jalan 06:58–07:46 UTC), jadi jangan andalkan
+# workflow ini untuk memanaskan cache sebelum Lighthouse — lighthouse.yml kini
+# menjalankan warm_cache.py + ttfb_check.py sendiri sebelum audit. Workflow ini
+# tetap berguna untuk pengukuran TTFB harian terpisah / run manual.
 on:
   schedule:
     - cron: '35 1 * * *' # sekali sehari 08:35 WIB, sebelum Lighthouse 08:52 WIB
