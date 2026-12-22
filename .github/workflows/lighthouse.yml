@@ -5,11 +5,13 @@ name: Lighthouse Audit (Core Web Vitals)
 # Hasil berupa laporan HTML/JSON di artifact "lighthouse-report" dan ringkasan
 # skor di tab Actions (GITHUB_STEP_SUMMARY).
 #
-# Dijadwalkan 01:52 UTC (08:52 WIB), beberapa menit sesudah slot warm cache
-# 01:45 UTC di cache-warm.yml (warm jalan tiap 15 menit), supaya audit mengukur
-# kondisi cache HIT — bukan cache miss yang membuat TTFB terlihat 9-11 detik.
-# 15 URL x ~45 dtk = ~12 menit; audit seluruh 67 URL sitemap dilakukan oleh
-# ttfb_check.py (tanpa browser) di cache-warm.yml tiap 15 menit.
+# Dijadwalkan 01:52 UTC (08:52 WIB). Workflow ini memanaskan sendiri cache
+# semua URL sitemap (warm_cache.py) lalu mengukur TTFB (ttfb_check.py) SEBELUM
+# Lighthouse, supaya audit selalu mengukur kondisi cache HIT. Cron GitHub
+# Actions sering tertunda 1,5–6 jam (terlihat 20–21 Des: jadwal 01:35/01:52
+# UTC baru jalan 06:58–07:57 UTC), jadi tidak bisa mengandalkan urutan
+# cache-warm.yml -> lighthouse.yml.
+# 15 URL x ~45 dtk = ~12 menit; warm ~6 menit + TTFB ~3 menit; total ~15 menit.
 on:
   schedule:
     - cron: '52 1 * * *' # setiap hari 08:52 WIB
@@ -31,6 +33,24 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v6
 
+      - name: Siapkan Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+          # cache: pip sengaja tidak dipakai — repo ini tidak punya requirements.txt.
+
+      - name: Pasang dependensi (requests)
+        run: pip install requests
+
+      - name: Panaskan cache (2 putaran, semua URL sitemap)
+        run: python warm_cache.py
+
+      - name: Cek TTFB semua URL sitemap
+        # Gagal di sini (mis. banyak URL lambat/non-200) tidak boleh membatalkan
+        # audit Lighthouse; ringkasannya tetap masuk ke tab Summary.
+        continue-on-error: true
+        run: python ttfb_check.py
+
       - name: Siapkan Node.js
         # @lhci/cli 0.18.0 (Lighthouse 13.9.0) butuh Node >= 22.19. Tanpa ini
         # runner memakai Node bawaannya dan versi lama LHCI (0.14.0/Lighthouse
@@ -38,12 +58,6 @@ jobs:
         uses: actions/setup-node@v6
         with:
           node-version: '24'
-
-      - name: Tunggu cache hangat (sapuan warm terakhir)
-        # Warm cache jalan tiap 15 menit; bila kebetulan sedang berjalan, beri
-        # waktu selesai. Tidak fatal bila lewat.
-        continue-on-error: true
-        run: sleep 60
 
       - name: Jalankan Lighthouse CI (mobile, 15 URL)
         run: npx --yes @lhci/cli@0.18.0 autorun --config=.lighthouserc.json
@@ -82,4 +96,13 @@ jobs:
           name: lighthouse-report
           path: .lighthouseci
           include-hidden-files: true   # .lighthouseci adalah folder titik; upload-artifact v4+ melewatinya tanpa ini
+          if-no-files-found: ignore
+
+      - name: Upload laporan TTFB
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: ttfb-report
+          path: ttfb-report.json
+          retention-days: 7
           if-no-files-found: ignore
