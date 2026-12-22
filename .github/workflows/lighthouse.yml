@@ -31,6 +31,14 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v6
 
+      - name: Siapkan Node.js
+        # @lhci/cli 0.18.0 (Lighthouse 13.9.0) butuh Node >= 22.19. Tanpa ini
+        # runner memakai Node bawaannya dan versi lama LHCI (0.14.0/Lighthouse
+        # 12.1.0) tidak andal dengan Chrome 159 -> NO_FCP.
+        uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+
       - name: Tunggu cache hangat (sapuan warm terakhir)
         # Warm cache jalan tiap 15 menit; bila kebetulan sedang berjalan, beri
         # waktu selesai. Tidak fatal bila lewat.
@@ -38,7 +46,7 @@ jobs:
         run: sleep 60
 
       - name: Jalankan Lighthouse CI (mobile, 15 URL)
-        run: npx --yes @lhci/cli@0.14.0 autorun --config=.lighthouserc.json
+        run: npx --yes @lhci/cli@0.18.0 autorun --config=.lighthouserc.json
 
       - name: Ringkasan skor Lighthouse
         if: always()
