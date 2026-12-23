@@ -1,6 +1,6 @@
 name: Cache Warm & TTFB Check
 
-# Sekali sehari 01:35 UTC (08:35 WIB), 17 menit sebelum Lighthouse harian:
+# Sekali sehari 17:12 UTC (00:12 WIB), 17 menit sebelum Lighthouse harian:
 # panaskan cache semua URL sitemap lalu ukur TTFB seluruh URL itu juga.
 # JANGAN dijadwalkan tiap 15 menit dari GitHub Actions: runner-nya di IP
 # datacenter AS. Uji 18 Des 22:45 WIB: dari IP datacenter, 66 URL dgn 2 worker
@@ -16,7 +16,7 @@ name: Cache Warm & TTFB Check
 # tetap berguna untuk pengukuran TTFB harian terpisah / run manual.
 on:
   schedule:
-    - cron: '35 1 * * *' # sekali sehari 08:35 WIB, sebelum Lighthouse 08:52 WIB
+    - cron: '12 17 * * *' # sekali sehari 00:12 WIB, sebelum Lighthouse 00:42 WIB
   workflow_dispatch:
   # Sengaja tanpa trigger push: push tidak boleh memicu sapuan segera
   # (bisa terjadi saat situs sedang bermasalah). Jalankan manual lewat
