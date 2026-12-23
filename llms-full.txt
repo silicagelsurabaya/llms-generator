@@ -35,6 +35,13 @@ URL: https://silicagel.id/
         "@type": "ImageObject",
         "url": "https://silicagel.id/wp-content/uploads/2026/12/140x140-silicagel-id.webp"
       },
+      "sameAs": [
+        "https://www.facebook.com/desiccantosurabaya",
+        "https://www.instagram.com/desiccantosurabaya/",
+        "https://www.pinterest.com/desiccantosurabaya",
+        "https://www.tiktok.com/@desiccanto",
+        "https://x.com/desiccanto_sby"
+      ],
       "telephone": "+6281331949115",
       "priceRange": "$$",
       "address": {
@@ -73,7 +80,49 @@ URL: https://silicagel.id/
         "@type": "ImageObject",
         "url": "https://silicagel.id/wp-content/uploads/2026/12/home-page-SILICAGEL-ID-1024x721-1.webp"
       },
-      "image": "https://silicagel.id/wp-content/uploads/2026/12/home-page-SILICAGEL-ID-1024x721-1.webp"
+      "image": "https://silicagel.id/wp-content/uploads/2026/12/home-page-SILICAGEL-ID-1024x721-1.webp",
+      "datePublished": "2026-10-22T14:04:00+07:00",
+      "dateModified": "2026-12-20T12:58:56+07:00"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://silicagel.id/#faq",
+      "url": "https://silicagel.id/",
+      "name": "FAQ — SILICAGEL.ID | Silica Gel dan Desiccant Indonesia",
+      "image": "https://silicagel.id/wp-content/uploads/2026/12/home-page-SILICAGEL-ID-1024x721-1.webp",
+      "isPartOf": {
+        "@id": "https://silicagel.id/#website"
+      },
+      "about": {
+        "@id": "https://silicagel.id/#organization"
+      },
+      "inLanguage": "id-ID",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Apa perbedaan utama silicagel biasa dengan MasterDry Container Desiccant untuk kebutuhan industri & ekspor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Silica gel konvensional (seperti white, blue, dan food grade) dirancang untuk perlindungan kelembapan di ruang tertutup berskala kecil hingga menengah, seperti kemasan makanan, obat-obatan, produk kulit, dan perangkat elektronik, dengan daya serap sekitar 30 hingga 40 persen dari beratnya. Sebaliknya, MasterDry Container Desiccant diformulasikan khusus menggunakan kalsium klorida tingkat tinggi untuk melindungi muatan selama pengiriman laut jarak jauh. Produk ini mampu menyerap uap air hingga lebih dari 300 persen dari beratnya dan langsung mengubah cairan menjadi gel kental sehingga tidak bocor, efektif mencegah fenomena hujan kontainer (container rain) serta jamur selama berminggu-minggu."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bagaimana cara memilih jenis silicagel yang paling aman juga tepat sesuai spesifikasi produk saya?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pemilihan jenis pengering harus disesuaikan langsung dengan karakteristik barang dan tingkat sensitivitasnya terhadap kelembapan. Untuk produk konsumsi seperti makanan kering, suplemen, dan farmasi, wajib menggunakan Silica Gel Food Grade atau Natural yang bebas bahan kimia beracun serta memenuhi standar keamanan pangan. Untuk perangkat elektronik, mesin presisi, dan peralatan optik, Silica Gel Blue atau Orange sangat ideal karena memiliki indikator perubahan warna yang memudahkan pemantauan saat media sudah jenuh. Sementara itu, untuk pengiriman barang ekspor dalam kontainer ukuran 20 hingga 40 feet, penggunaan MasterDry Container Desiccant menjadi solusi paling krusial dan ekonomis."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Mengapa pengendalian kelembapan menggunakan produk DESICCANTO sangat menentukan kualitas pengiriman barang?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fluktuasi suhu ekstrem antara siang dan malam selama proses penyimpanan di gudang maupun pelayaran laut memicu kondensasi uap air yang merusak kualitas barang. Kelembapan berlebih menyebabkan korosi pada logam, pertumbuhan jamur pada tekstil, kerusakan kemasan karton, hingga penurunan mutu bahan baku industri. Produk silicagel dan MasterDry dari DESICCANTO bekerja aktif menurunkan dan menjaga kestabilan Relative Humidity (RH) di bawah titik embun secara konsisten. Dengan kapasitas serap teruji, kemasan anti-sobek berlapis ganda, serta ketersediaan stok siap kirim dari Surabaya ke seluruh Indonesia, risiko klaim retur dan kerugian finansial perusahaan Anda dapat ditekan secara maksimal."
+          }
+        }
+      ]
     }
   ]
 }
@@ -364,6 +413,13 @@ URL: https://silicagel.id/silica-gel-white/
         "@type": "ImageObject",
         "url": "https://silicagel.id/wp-content/uploads/2026/12/140x140-silicagel-id.webp"
       },
+      "sameAs": [
+        "https://www.facebook.com/desiccantosurabaya",
+        "https://www.instagram.com/desiccantosurabaya/",
+        "https://www.pinterest.com/desiccantosurabaya",
+        "https://www.tiktok.com/@desiccanto",
+        "https://x.com/desiccanto_sby"
+      ],
       "telephone": "+6281331949115",
       "priceRange": "$$",
       "address": {
@@ -403,6 +459,8 @@ URL: https://silicagel.id/silica-gel-white/
         "url": "https://silicagel.id/wp-content/uploads/2026/08/silica-gel-white-SILICAGEL-ID.webp"
       },
       "image": "https://silicagel.id/wp-content/uploads/2026/08/silica-gel-white-SILICAGEL-ID.webp",
+      "datePublished": "2026-08-27T00:00:00+07:00",
+      "dateModified": "2026-12-23T10:17:48+07:00",
       "breadcrumb": {
         "@id": "https://silicagel.id/silica-gel-white/#breadcrumb"
       }
@@ -857,6 +915,13 @@ URL: https://silicagel.id/silica-gel-oxyfree/
         "@type": "ImageObject",
         "url": "https://silicagel.id/wp-content/uploads/2026/12/140x140-silicagel-id.webp"
       },
+      "sameAs": [
+        "https://www.facebook.com/desiccantosurabaya",
+        "https://www.instagram.com/desiccantosurabaya/",
+        "https://www.pinterest.com/desiccantosurabaya",
+        "https://www.tiktok.com/@desiccanto",
+        "https://x.com/desiccanto_sby"
+      ],
       "telephone": "+6281331949115",
       "priceRange": "$$",
       "address": {
@@ -896,6 +961,8 @@ URL: https://silicagel.id/silica-gel-oxyfree/
         "url": "https://silicagel.id/wp-content/uploads/2026/08/silica-gel-oxyfree-SILICAGEL-ID.webp"
       },
       "image": "https://silicagel.id/wp-content/uploads/2026/08/silica-gel-oxyfree-SILICAGEL-ID.webp",
+      "datePublished": "2026-08-31T00:00:00+07:00",
+      "dateModified": "2026-12-23T09:39:30+07:00",
       "breadcrumb": {
         "@id": "https://silicagel.id/silica-gel-oxyfree/#breadcrumb"
       }
@@ -1072,6 +1139,13 @@ URL: https://silicagel.id/silica-gel-natural/
         "@type": "ImageObject",
         "url": "https://silicagel.id/wp-content/uploads/2026/12/140x140-silicagel-id.webp"
       },
+      "sameAs": [
+        "https://www.facebook.com/desiccantosurabaya",
+        "https://www.instagram.com/desiccantosurabaya/",
+        "https://www.pinterest.com/desiccantosurabaya",
+        "https://www.tiktok.com/@desiccanto",
+        "https://x.com/desiccanto_sby"
+      ],
       "telephone": "+6281331949115",
       "priceRange": "$$",
       "address": {
@@ -1111,6 +1185,8 @@ URL: https://silicagel.id/silica-gel-natural/
         "url": "https://silicagel.id/wp-content/uploads/2026/08/silica-gel-natural-SILICAGEL-ID.webp"
       },
       "image": "https://silicagel.id/wp-content/uploads/2026/08/silica-gel-natural-SILICAGEL-ID.webp",
+      "datePublished": "2026-08-29T00:00:00+07:00",
+      "dateModified": "2026-12-23T09:28:06+07:00",
       "breadcrumb": {
         "@id": "https://silicagel.id/silica-gel-natural/#breadcrumb"
       }
@@ -2395,6 +2471,13 @@ URL: https://silicagel.id/masterdry-desiccant/
         "@type": "ImageObject",
         "url": "https://silicagel.id/wp-content/uploads/2026/12/140x140-silicagel-id.webp"
       },
+      "sameAs": [
+        "https://www.facebook.com/desiccantosurabaya",
+        "https://www.instagram.com/desiccantosurabaya/",
+        "https://www.pinterest.com/desiccantosurabaya",
+        "https://www.tiktok.com/@desiccanto",
+        "https://x.com/desiccanto_sby"
+      ],
       "telephone": "+6281331949115",
       "priceRange": "$$",
       "address": {
@@ -2434,6 +2517,8 @@ URL: https://silicagel.id/masterdry-desiccant/
         "url": "https://silicagel.id/wp-content/uploads/2026/09/MastrDry-desiccant-SILICAGEL-ID.webp"
       },
       "image": "https://silicagel.id/wp-content/uploads/2026/09/MastrDry-desiccant-SILICAGEL-ID.webp",
+      "datePublished": "2026-09-03T00:00:00+07:00",
+      "dateModified": "2026-12-21T05:00:44+07:00",
       "breadcrumb": {
         "@id": "https://silicagel.id/masterdry-desiccant/#breadcrumb"
       }
@@ -3617,6 +3702,13 @@ URL: https://silicagel.id/silica-gel-flowers/
         "@type": "ImageObject",
         "url": "https://silicagel.id/wp-content/uploads/2026/12/140x140-silicagel-id.webp"
       },
+      "sameAs": [
+        "https://www.facebook.com/desiccantosurabaya",
+        "https://www.instagram.com/desiccantosurabaya/",
+        "https://www.pinterest.com/desiccantosurabaya",
+        "https://www.tiktok.com/@desiccanto",
+        "https://x.com/desiccanto_sby"
+      ],
       "telephone": "+6281331949115",
       "priceRange": "$$",
       "address": {
@@ -3656,6 +3748,8 @@ URL: https://silicagel.id/silica-gel-flowers/
         "url": "https://silicagel.id/wp-content/uploads/2026/08/sgf-realistic-good.webp"
       },
       "image": "https://silicagel.id/wp-content/uploads/2026/08/sgf-realistic-good.webp",
+      "datePublished": "2026-08-24T00:00:00+07:00",
+      "dateModified": "2026-11-13T11:41:56+07:00",
       "breadcrumb": {
         "@id": "https://silicagel.id/silica-gel-flowers/#breadcrumb"
       }
@@ -3818,6 +3912,13 @@ URL: https://silicagel.id/silica-gel-blue/
         "@type": "ImageObject",
         "url": "https://silicagel.id/wp-content/uploads/2026/12/140x140-silicagel-id.webp"
       },
+      "sameAs": [
+        "https://www.facebook.com/desiccantosurabaya",
+        "https://www.instagram.com/desiccantosurabaya/",
+        "https://www.pinterest.com/desiccantosurabaya",
+        "https://www.tiktok.com/@desiccanto",
+        "https://x.com/desiccanto_sby"
+      ],
       "telephone": "+6281331949115",
       "priceRange": "$$",
       "address": {
@@ -3857,6 +3958,8 @@ URL: https://silicagel.id/silica-gel-blue/
         "url": "https://silicagel.id/wp-content/uploads/2026/08/sgb-ilustrasi-3.webp"
       },
       "image": "https://silicagel.id/wp-content/uploads/2026/08/sgb-ilustrasi-3.webp",
+      "datePublished": "2026-08-22T00:00:00+07:00",
+      "dateModified": "2026-11-03T11:02:05+07:00",
       "breadcrumb": {
         "@id": "https://silicagel.id/silica-gel-blue/#breadcrumb"
       }
