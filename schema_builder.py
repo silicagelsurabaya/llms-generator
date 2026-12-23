@@ -41,6 +41,50 @@ ORG = {
     "country": "ID",
 }
 
+# Profil resmi di footer situs — dipakai Organization.sameAs.
+SOCIAL_PROFILES = [
+    "https://www.facebook.com/desiccantosurabaya",
+    "https://www.instagram.com/desiccantosurabaya/",
+    "https://www.pinterest.com/desiccantosurabaya",
+    "https://www.tiktok.com/@desiccanto",
+    "https://x.com/desiccanto_sby",
+]
+
+# Tanya-jawab yang tampil di bagian FAQ beranda (accordion). Harus sama dengan
+# teks yang terlihat di halaman; perbarui daftar ini bila konten FAQ berubah.
+HOME_FAQ = [
+    (
+        "Apa perbedaan utama silicagel biasa dengan MasterDry Container Desiccant untuk kebutuhan industri & ekspor?",
+        "Silica gel konvensional (seperti white, blue, dan food grade) dirancang untuk perlindungan kelembapan "
+        "di ruang tertutup berskala kecil hingga menengah, seperti kemasan makanan, obat-obatan, produk kulit, "
+        "dan perangkat elektronik, dengan daya serap sekitar 30 hingga 40 persen dari beratnya. Sebaliknya, "
+        "MasterDry Container Desiccant diformulasikan khusus menggunakan kalsium klorida tingkat tinggi untuk "
+        "melindungi muatan selama pengiriman laut jarak jauh. Produk ini mampu menyerap uap air hingga lebih dari "
+        "300 persen dari beratnya dan langsung mengubah cairan menjadi gel kental sehingga tidak bocor, efektif "
+        "mencegah fenomena hujan kontainer (container rain) serta jamur selama berminggu-minggu.",
+    ),
+    (
+        "Bagaimana cara memilih jenis silicagel yang paling aman juga tepat sesuai spesifikasi produk saya?",
+        "Pemilihan jenis pengering harus disesuaikan langsung dengan karakteristik barang dan tingkat "
+        "sensitivitasnya terhadap kelembapan. Untuk produk konsumsi seperti makanan kering, suplemen, dan farmasi, "
+        "wajib menggunakan Silica Gel Food Grade atau Natural yang bebas bahan kimia beracun serta memenuhi standar "
+        "keamanan pangan. Untuk perangkat elektronik, mesin presisi, dan peralatan optik, Silica Gel Blue atau "
+        "Orange sangat ideal karena memiliki indikator perubahan warna yang memudahkan pemantauan saat media sudah "
+        "jenuh. Sementara itu, untuk pengiriman barang ekspor dalam kontainer ukuran 20 hingga 40 feet, penggunaan "
+        "MasterDry Container Desiccant menjadi solusi paling krusial dan ekonomis.",
+    ),
+    (
+        "Mengapa pengendalian kelembapan menggunakan produk DESICCANTO sangat menentukan kualitas pengiriman barang?",
+        "Fluktuasi suhu ekstrem antara siang dan malam selama proses penyimpanan di gudang maupun pelayaran laut "
+        "memicu kondensasi uap air yang merusak kualitas barang. Kelembapan berlebih menyebabkan korosi pada logam, "
+        "pertumbuhan jamur pada tekstil, kerusakan kemasan karton, hingga penurunan mutu bahan baku industri. "
+        "Produk silicagel dan MasterDry dari DESICCANTO bekerja aktif menurunkan dan menjaga kestabilan Relative "
+        "Humidity (RH) di bawah titik embun secara konsisten. Dengan kapasitas serap teruji, kemasan anti-sobek "
+        "berlapis ganda, serta ketersediaan stok siap kirim dari Surabaya ke seluruh Indonesia, risiko klaim retur "
+        "dan kerugian finansial perusahaan Anda dapat ditekan secara maksimal.",
+    ),
+]
+
 # Daftar produk untuk halaman Price List: (nama, SKU, estimasi harga IDR).
 CATALOG_PRODUCTS = [
     ("Silica Gel White Food Grade", "SG-WHITE", "15000"),
@@ -310,13 +354,65 @@ def _offer(clean_url, sku, price):
     }
 
 
+def attach_category_items(pages_data: list, per_category: int = 10) -> int:
+    """Siapkan daftar artikel untuk ItemList di halaman kategori (tanpa jaringan).
+
+    Untuk setiap halaman /category/... (punya term_id), kumpulkan artikel terbaru
+    dari kategori itu beserta sub-kategorinya (maks. per_category, urutan WP).
+    Hasilnya: page["_items"] = [{url, name, date_modified}], dan
+    page["_latest_modified"] = tanggal modified terbaru di antara artikel itu.
+    Return: jumlah halaman kategori yang mendapat minimal 1 item.
+    """
+    children = defaultdict(list)
+    cat_ids = set()
+    for p in pages_data:
+        if "/category/" not in (p.get("url") or "") or p.get("term_id") is None:
+            continue
+        cat_ids.add(p["term_id"])
+        children[p.get("parent") or 0].append(p["term_id"])
+
+    def descendants(cat_id, seen=None):
+        seen = seen if seen is not None else set()
+        if cat_id in seen:
+            return []
+        seen.add(cat_id)
+        out = [cat_id]
+        for kid in children.get(cat_id, []):
+            out.extend(descendants(kid, seen))
+        return out
+
+    posts = [p for p in pages_data if p.get("categories") and "/category/" not in (p.get("url") or "")]
+    filled = 0
+    for p in pages_data:
+        if "/category/" not in (p.get("url") or "") or p.get("term_id") is None:
+            continue
+        wanted = set(descendants(p["term_id"]))
+        items = []
+        for post in posts:
+            if wanted & set(post.get("categories") or []):
+                items.append({
+                    "url": norm_url(post["url"]),
+                    "name": _text(post.get("title")) or post["url"],
+                    "date_modified": _iso_date(post.get("date_modified"), _iso_date(post.get("date_published"))),
+                })
+                if len(items) >= per_category:
+                    break
+        p["_items"] = items
+        mods = [it["date_modified"] for it in items if it.get("date_modified")]
+        if mods:
+            p["_latest_modified"] = max(mods)
+        if items:
+            filled += 1
+    return filled
+
+
 def build_schema_for_page(page: dict, title_by_url: dict = None) -> dict:
     title_by_url = title_by_url or {}
     clean_url = norm_url(page["url"])
     title = _text(page.get("title")) or clean_url
     desc = _text(page.get("summary")) or "Produsen dan distributor silica gel & desiccant di Surabaya."
     date_pub = _iso_date(page.get("date_published"))
-    date_mod = _iso_date(page.get("date_modified"), date_pub)
+    date_mod = _iso_date(page.get("date_modified"), date_pub) or _iso_date(page.get("_latest_modified"))
 
     path = urlparse(clean_url).path.strip("/")
     slug = path.split("/")[-1] if path else ""
@@ -346,6 +442,10 @@ def build_schema_for_page(page: dict, title_by_url: dict = None) -> dict:
         "primaryImageOfPage": {"@type": "ImageObject", "url": image_url},
         "image": image_url,
     }
+    if date_pub:
+        webpage_node["datePublished"] = date_pub
+    if date_mod or date_pub:
+        webpage_node["dateModified"] = date_mod or date_pub
     if path:
         webpage_node["breadcrumb"] = {"@id": crumb_id}
 
@@ -358,6 +458,7 @@ def build_schema_for_page(page: dict, title_by_url: dict = None) -> dict:
             "url": f"{DOMAIN}/",
             "image": DEFAULT_IMAGE,
             "logo": {"@type": "ImageObject", "url": LOGO_URL},
+            "sameAs": SOCIAL_PROFILES,
             "telephone": ORG["telephone"],
             "priceRange": "$$",
             "address": {
@@ -383,6 +484,52 @@ def build_schema_for_page(page: dict, title_by_url: dict = None) -> dict:
     crumbs = build_crumbs(clean_url, title, title_by_url)
     if crumbs:
         graph.append({"@type": "BreadcrumbList", "@id": crumb_id, "itemListElement": crumbs})
+
+    # ItemList untuk halaman kategori: daftar artikel yang tampil di halaman itu
+    # (termasuk sub-kategori). Diisi oleh attach_category_items() / build_schemas.py.
+    cat_items = (page.get("_items") or []) if kind == "category" else []
+    if cat_items:
+        list_id = f"{clean_url}#itemlist"
+        webpage_node["mainEntity"] = {"@id": list_id}
+        graph.append({
+            "@type": "ItemList",
+            "@id": list_id,
+            "url": clean_url,
+            "name": title,
+            "numberOfItems": len(cat_items),
+            "itemListOrder": f"{SCHEMA_BASE}/ItemListOrderDescending",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": idx,
+                    "url": it["url"],
+                    "name": it.get("name") or it["url"],
+                }
+                for idx, it in enumerate(cat_items, 1)
+            ],
+            "isPartOf": {"@id": page_id},
+        })
+
+    # FAQPage hanya di beranda: 3 tanya-jawab accordion yang tampil di halaman.
+    if kind == "home" and HOME_FAQ:
+        graph.append({
+            "@type": "FAQPage",
+            "@id": f"{clean_url}#faq",
+            "url": clean_url,
+            "name": f"FAQ — {title}",
+            "image": image_url,
+            "isPartOf": {"@id": web_id},
+            "about": {"@id": org_id},
+            "inLanguage": "id-ID",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": question,
+                    "acceptedAnswer": {"@type": "Answer", "text": answer},
+                }
+                for question, answer in HOME_FAQ
+            ],
+        })
 
     if kind == "webapp":
         webapp = {
@@ -449,6 +596,8 @@ def save_schemas_json(pages_data: list, output_file: str = "schemas.json", enric
                 print(f"Gambar kategori diisi dari artikel: {n} URL.")
         except Exception as exc:  # jangan gagalkan generate hanya karena jaringan
             print(f"PERINGATAN: gagal mengisi gambar kategori: {exc}")
+
+    attach_category_items(pages_data)
 
     title_by_url = {}
     for p in pages_data:
