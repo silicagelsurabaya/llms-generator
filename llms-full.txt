@@ -2157,6 +2157,13 @@ URL: https://silicagel.id/container-desiccant/
         "@type": "ImageObject",
         "url": "https://silicagel.id/wp-content/uploads/2026/12/140x140-silicagel-id.webp"
       },
+      "sameAs": [
+        "https://www.facebook.com/desiccantosurabaya",
+        "https://www.instagram.com/desiccantosurabaya/",
+        "https://www.pinterest.com/desiccantosurabaya",
+        "https://www.tiktok.com/@desiccanto",
+        "https://x.com/desiccanto_sby"
+      ],
       "telephone": "+6281331949115",
       "priceRange": "$$",
       "address": {
@@ -2196,6 +2203,8 @@ URL: https://silicagel.id/container-desiccant/
         "url": "https://silicagel.id/wp-content/uploads/2026/10/Masterdry-container-desiccant-SILICAGEL-ID.webp"
       },
       "image": "https://silicagel.id/wp-content/uploads/2026/10/Masterdry-container-desiccant-SILICAGEL-ID.webp",
+      "datePublished": "2026-10-07T00:00:00+07:00",
+      "dateModified": "2026-12-22T09:59:30+07:00",
       "breadcrumb": {
         "@id": "https://silicagel.id/container-desiccant/#breadcrumb"
       }
