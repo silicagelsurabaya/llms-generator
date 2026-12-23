@@ -73,7 +73,44 @@ class BuildSchemaTest(unittest.TestCase):
     def test_beranda_tanpa_breadcrumb(self):
         s = build_schema_for_page(page(f"{D}/"))
         self.assertEqual(nodes(s, "BreadcrumbList"), [])
-        self.assertEqual(len(s["@graph"]), 3)
+        self.assertEqual(len(s["@graph"]), 4)  # + FAQPage beranda
+        self.assertEqual(len(nodes(s, "FAQPage")), 1)
+
+    def test_organization_punya_sameas(self):
+        for url in (f"{D}/", f"{D}/silica-gel-white/", f"{D}/articles/"):
+            org = build_schema_for_page(page(url))["@graph"][0]
+            self.assertGreaterEqual(len(org.get("sameAs") or []), 2, url)
+            self.assertTrue(all(x.startswith("https://") for x in org["sameAs"]))
+
+    def test_homepage_faqpage_sesuai_konten(self):
+        s = build_schema_for_page(page(f"{D}/"))
+        faq = nodes(s, "FAQPage")[0]
+        self.assertEqual(faq["@id"], f"{D}/#faq")
+        items = faq["mainEntity"]
+        self.assertEqual(len(items), 3)
+        for q in items:
+            self.assertEqual(q["@type"], "Question")
+            self.assertTrue(q["name"].endswith("?"))
+            self.assertEqual(q["acceptedAnswer"]["@type"], "Answer")
+            self.assertGreater(len(q["acceptedAnswer"]["text"]), 100)
+        # FAQ hanya di beranda, bukan di artikel lain.
+        other = build_schema_for_page(page(f"{D}/silica-gel-white/"))
+        self.assertEqual(nodes(other, "FAQPage"), [])
+
+    def test_webpage_punya_tanggal(self):
+        s = build_schema_for_page(page(
+            f"{D}/silica-gel-white/",
+            date_published="2026-08-13T14:00:34",
+            date_modified="2026-10-19T12:35:08",
+        ))
+        web = s["@graph"][2]
+        self.assertEqual(web["@type"], "WebPage")
+        self.assertEqual(web["datePublished"], "2026-08-13T14:00:34+07:00")
+        self.assertEqual(web["dateModified"], "2026-10-19T12:35:08+07:00")
+        # Tanpa tanggal di data sumber, kunci tanggal tidak dikarang.
+        plain = build_schema_for_page(page(f"{D}/silica-gel-white/"))["@graph"][2]
+        self.assertNotIn("dateModified", plain)
+        self.assertNotIn("datePublished", plain)
 
     def test_breadcrumb_kategori_mengikuti_url(self):
         puppeteer = {
@@ -229,6 +266,53 @@ class EnrichCategoryImageTest(unittest.TestCase):
         with mock.patch.object(sb, "_wp_get", lambda *a, **k: None):
             self.assertEqual(enrich_category_images(pages), 0)
         self.assertNotIn("image", pages[0])
+
+
+class CategoryItemListTest(unittest.TestCase):
+    def _pages(self):
+        return [
+            page(f"{D}/silica-gel-blue/", "Silica Gel Blue", categories=[11], date_modified="2026-12-10T08:00:00"),
+            page(f"{D}/silica-gel-white/", "Silica Gel White", categories=[12], date_modified="2026-12-18T09:30:00"),
+            page(f"{D}/category/silica-gel-products/", "Silica Gel Products", term_id=10, parent=0),
+            page(f"{D}/category/silica-gel-blue/", "Silica Gel Blue", term_id=11, parent=10),
+            page(f"{D}/category/silica-gel-white/", "Silica Gel White", term_id=12, parent=10),
+            page(f"{D}/category/kosong/", "Kosong", term_id=13, parent=0),
+        ]
+
+    def test_attach_category_items_termasuk_subkategori(self):
+        pages = self._pages()
+        n = sb.attach_category_items(pages)
+        self.assertEqual(n, 3)  # kategori induk + 2 sub-kategori
+        induk = pages[2]
+        self.assertEqual([it["name"] for it in induk["_items"]], ["Silica Gel Blue", "Silica Gel White"])
+        self.assertEqual(induk["_latest_modified"], "2026-12-18T09:30:00+07:00")
+        self.assertEqual(len(pages[3]["_items"]), 1)
+        self.assertEqual(pages[5]["_items"], [])
+        self.assertNotIn("_latest_modified", pages[5])
+
+    def test_itemlist_di_schema_kategori(self):
+        pages = self._pages()
+        sb.attach_category_items(pages)
+        s = build_schema_for_page(pages[2], {})
+        web = s["@graph"][2]
+        self.assertEqual(web["@type"], ["WebPage", "CollectionPage"])
+        self.assertEqual(web["mainEntity"], {"@id": f"{D}/category/silica-gel-products/#itemlist"})
+        self.assertEqual(web["dateModified"], "2026-12-18T09:30:00+07:00")
+        lists = nodes(s, "ItemList")
+        self.assertEqual(len(lists), 1)
+        lst = lists[0]
+        self.assertEqual(lst["numberOfItems"], 2)
+        self.assertEqual([x["position"] for x in lst["itemListElement"]], [1, 2])
+        self.assertEqual(lst["itemListElement"][0]["url"], f"{D}/silica-gel-blue/")
+        # tanpa item (kategori kosong) tidak ada ItemList & tidak ada tanggal karangan
+        kosong = build_schema_for_page(pages[5], {})
+        self.assertEqual(nodes(kosong, "ItemList"), [])
+        self.assertNotIn("dateModified", kosong["@graph"][2])
+
+    def test_kategori_tanpa_term_id_tidak_berubah(self):
+        s = build_schema_for_page(page(f"{D}/category/application/", "Application"))
+        self.assertEqual(nodes(s, "ItemList"), [])
+        self.assertNotIn("mainEntity", s["@graph"][2])
 
 
 if __name__ == "__main__":
