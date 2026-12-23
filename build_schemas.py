@@ -32,8 +32,8 @@ TIMEOUT = 30
 RETRIES = 3
 
 # `_links` wajib ikut diminta agar WordPress mengirim `_embedded.wp:featuredmedia`.
-POST_FIELDS = "link,title,excerpt,modified,date,_links,_embedded"
-CAT_FIELDS = "link,name,description"
+POST_FIELDS = "link,title,excerpt,modified,date,categories,_links,_embedded"
+CAT_FIELDS = "id,link,name,description,slug,parent,count"
 
 
 class WPFetchError(RuntimeError):
@@ -91,6 +91,14 @@ def wp_item_to_page(item: dict) -> dict:
     }
     if item.get("_embedded"):
         page["_embedded"] = item["_embedded"]
+    # Artikel: daftar ID kategori (untuk ItemList di halaman kategori).
+    if item.get("categories"):
+        page["categories"] = list(item["categories"])
+    # Kategori: ID term & induknya (untuk menurunkan sub-kategori).
+    # Hanya item kategori yang meminta field "id" (POST_FIELDS tidak meminta id).
+    if item.get("id") is not None and "/category/" in (item.get("link") or ""):
+        page["term_id"] = item["id"]
+        page["parent"] = item.get("parent") or 0
     return page
 
 
