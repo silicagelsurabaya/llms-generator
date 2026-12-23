@@ -400,9 +400,9 @@ URL: https://silicagel.id/silica-gel-white/
       "inLanguage": "id-ID",
       "primaryImageOfPage": {
         "@type": "ImageObject",
-        "url": "https://silicagel.id/wp-content/uploads/2026/08/silica-gel-white-producted-by-DESICCANTO.webp"
+        "url": "https://silicagel.id/wp-content/uploads/2026/08/silica-gel-white-SILICAGEL-ID.webp"
       },
-      "image": "https://silicagel.id/wp-content/uploads/2026/08/silica-gel-white-producted-by-DESICCANTO.webp",
+      "image": "https://silicagel.id/wp-content/uploads/2026/08/silica-gel-white-SILICAGEL-ID.webp",
       "breadcrumb": {
         "@id": "https://silicagel.id/silica-gel-white/#breadcrumb"
       }
@@ -431,7 +431,7 @@ URL: https://silicagel.id/silica-gel-white/
       "headline": "Silica Gel White: Penyerap Lembab untuk Makanan dan Non-Makanan.",
       "description": "Ketika mencari desiccant untuk melindungi produk dari kelembapan, silica gel white atau silica gel putih sering menjadi salah satu pilihan yang ditemukan di pasaran. Bentuknya dapat berupa butiran putih yang dikemas dalam sachet dan ditempatkan di dalam kemasan produk. Namun, ada satu hal penting yang sering terlewat: warna putih bukanlah satu-satunya dasar untuk menentukan kesesuaian … Baca Selengkapnya",
       "image": [
-        "https://silicagel.id/wp-content/uploads/2026/08/silica-gel-white-producted-by-DESICCANTO.webp"
+        "https://silicagel.id/wp-content/uploads/2026/08/silica-gel-white-SILICAGEL-ID.webp"
       ],
       "url": "https://silicagel.id/silica-gel-white/",
       "author": {
@@ -445,7 +445,7 @@ URL: https://silicagel.id/silica-gel-white/
       },
       "inLanguage": "id-ID",
       "datePublished": "2026-08-27T00:00:00+07:00",
-      "dateModified": "2026-11-02T17:22:24+07:00"
+      "dateModified": "2026-12-23T10:17:48+07:00"
     }
   ]
 }
@@ -893,9 +893,9 @@ URL: https://silicagel.id/silica-gel-oxyfree/
       "inLanguage": "id-ID",
       "primaryImageOfPage": {
         "@type": "ImageObject",
-        "url": "https://silicagel.id/wp-content/uploads/2026/08/silica-gel-oxyfree-DESICCANTO.webp"
+        "url": "https://silicagel.id/wp-content/uploads/2026/08/silica-gel-oxyfree-SILICAGEL-ID.webp"
       },
-      "image": "https://silicagel.id/wp-content/uploads/2026/08/silica-gel-oxyfree-DESICCANTO.webp",
+      "image": "https://silicagel.id/wp-content/uploads/2026/08/silica-gel-oxyfree-SILICAGEL-ID.webp",
       "breadcrumb": {
         "@id": "https://silicagel.id/silica-gel-oxyfree/#breadcrumb"
       }
@@ -924,7 +924,7 @@ URL: https://silicagel.id/silica-gel-oxyfree/
       "headline": "Silica Gel Oxyfree: Solusi Untuk Makanan Kering & Berminyak",
       "description": "Pendahuluan Silica Gel Oxyfree Silica Gel Oxyfree sachet hampir selalu ada di produk UMKM dalam bungkus keripik atau snack lainnya. Pernahkah Anda membuka kemasan keripik kesukaan, hanya untuk mendapati rasanya sudah tidak renyah lagi? Atau mencium bau tengik yang tidak sedap dari kacang goreng yang baru beberapa hari disimpan? Atau mungkin Anda menjalankan usaha makanan … Baca Selengkapnya",
       "image": [
-        "https://silicagel.id/wp-content/uploads/2026/08/silica-gel-oxyfree-DESICCANTO.webp"
+        "https://silicagel.id/wp-content/uploads/2026/08/silica-gel-oxyfree-SILICAGEL-ID.webp"
       ],
       "url": "https://silicagel.id/silica-gel-oxyfree/",
       "author": {
@@ -938,7 +938,7 @@ URL: https://silicagel.id/silica-gel-oxyfree/
       },
       "inLanguage": "id-ID",
       "datePublished": "2026-08-31T00:00:00+07:00",
-      "dateModified": "2026-12-07T11:58:40+07:00"
+      "dateModified": "2026-12-23T09:39:30+07:00"
     }
   ]
 }
@@ -1108,9 +1108,9 @@ URL: https://silicagel.id/silica-gel-natural/
       "inLanguage": "id-ID",
       "primaryImageOfPage": {
         "@type": "ImageObject",
-        "url": "https://silicagel.id/wp-content/uploads/2026/08/natural-1gr-DESICCANTO1.webp"
+        "url": "https://silicagel.id/wp-content/uploads/2026/08/silica-gel-natural-SILICAGEL-ID.webp"
       },
-      "image": "https://silicagel.id/wp-content/uploads/2026/08/natural-1gr-DESICCANTO1.webp",
+      "image": "https://silicagel.id/wp-content/uploads/2026/08/silica-gel-natural-SILICAGEL-ID.webp",
       "breadcrumb": {
         "@id": "https://silicagel.id/silica-gel-natural/#breadcrumb"
       }
@@ -1139,7 +1139,7 @@ URL: https://silicagel.id/silica-gel-natural/
       "headline": "Silica Gel Natural: Fungsi, Manfaat, dan Cara Penggunaannya",
       "description": "Ketika membahas bahan penyerap kelembapan, istilah silica gel natural cukup familiar di Indonesia. Material ini sering dikaitkan dengan kebutuhan untuk membantu melindungi barang dari kondisi lembap selama penyimpanan maupun pengiriman. Namun, istilah tersebut tidak cukup untuk menjelaskan seluruh karakteristik produk. Ada beberapa hal yang perlu dipahami sebelum memilihnya, mulai dari jenis material, bentuk fisik, kemampuan … Baca Selengkapnya",
       "image": [
-        "https://silicagel.id/wp-content/uploads/2026/08/natural-1gr-DESICCANTO1.webp"
+        "https://silicagel.id/wp-content/uploads/2026/08/silica-gel-natural-SILICAGEL-ID.webp"
       ],
       "url": "https://silicagel.id/silica-gel-natural/",
       "author": {
@@ -1153,7 +1153,7 @@ URL: https://silicagel.id/silica-gel-natural/
       },
       "inLanguage": "id-ID",
       "datePublished": "2026-08-29T00:00:00+07:00",
-      "dateModified": "2026-11-02T17:46:49+07:00"
+      "dateModified": "2026-12-23T09:28:06+07:00"
     }
   ]
 }
