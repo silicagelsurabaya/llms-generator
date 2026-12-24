@@ -2,7 +2,7 @@ name: LLMS Generator & Auto-Heal
 
 on:
   schedule:
-    - cron: '0 */8 * * *' # Jalan otomatis setiap 8 jam (3 kali dalam 24 jam)
+    - cron: '0 3/8 * * *' # Jalan otomatis setiap 8 jam, mulai 10:00 WIB \(03:00 UTC\)
   workflow_dispatch:
   push:
     branches: ["main"]
@@ -95,3 +95,4 @@ jobs:
       - name: Warm cache halaman
         continue-on-error: true
         run: python warm_cache.py
+

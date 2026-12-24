@@ -1,0 +1,29 @@
+name: Warmer Cache (3 Jam)
+
+on:
+  schedule:
+    - cron: '0 1/3 * * *'  # Setiap 3 jam, mulai 01:00 UTC (08:00 WIB)
+  workflow_dispatch:
+
+concurrency:
+  group: warmer-cache
+  cancel-in-progress: false
+
+jobs:
+  warm-cache:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Jalankan warm_cache.py
+        run: python warm_cache.py
