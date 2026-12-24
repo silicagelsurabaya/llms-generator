@@ -1,13 +1,10 @@
 name: Cache Warm & TTFB Check
 
-# Tiap 15 menit: panaskan cache semua URL sitemap (LiteSpeed origin + edge HCDN)
-# lalu ukur TTFB seluruh URL itu juga. Ringan (hanya requests, tanpa browser),
-# jadi aman dijadwalkan sering. Purge tidak dilakukan di sini: LiteSpeed sudah
-# mem-purge otomatis saat konten berubah; purge terjadwal butuh WP-Cron di
-# WordPress (tidak bisa dari GitHub Actions tanpa kredensial).
+# Dihapus jadwal otomatis tiap 15 menit dari GitHub Actions (runner di datacenter
+# AS tidak efektif me-warm cache edge Cloudflare SG/HK). Cache warming sekarang
+# diurus sepenuhnya oleh cron Hostinger (warm-cache.php, tiap 30 menit).
+# Workflow ini tetap bisa dijalankan manual lewat Actions tab bila diperlukan.
 on:
-  schedule:
-    - cron: '*/15 * * * *' # tiap 15 menit
   workflow_dispatch:
   push:
     branches: ["main"]
