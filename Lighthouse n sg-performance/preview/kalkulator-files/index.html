@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>File repo kalkulator — siap copy</title>
+<style>
+  :root{
+    --bg:#eef3f9; --card:#ffffff; --ink:#0f2748; --muted:#5a6f8c; --line:#cfddeb;
+    --accent:#0b75df; --accent-dk:#0758bd; --code-bg:#0e1f38; --code-ink:#dbe9fb; --ok:#12925a;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{background:linear-gradient(180deg,#e6effa 0%,#f5f8fc 340px,#f5f8fc 100%);color:var(--ink);
+    font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;font-size:15px;line-height:1.5}
+  .wrap{max-width:1100px;margin:0 auto;padding:18px 16px 44px}
+  header.top h1{margin:0 0 4px;font-size:clamp(20px,2.4vw,26px);letter-spacing:-.3px;overflow-wrap:anywhere}
+  header.top h1 code{background:#dbe7f5;border-radius:6px;padding:1px 6px;font-size:.72em;overflow-wrap:anywhere}
+  header.top p{margin:0 0 14px;color:var(--muted);font-size:13px}
+  .group{margin:0 0 12px}
+  .group-label{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;margin:0 2px 7px;color:var(--muted);
+    font-size:12px;font-weight:700;letter-spacing:.2px;text-transform:uppercase}
+  .group-label span{font-weight:500;text-transform:none;letter-spacing:0;font-size:11.5px}
+  .tabs{display:flex;gap:8px;flex-wrap:wrap}
+  .tab{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:7px 13px;border:1.5px solid var(--line);
+    border-radius:12px;background:#fff;color:var(--ink);font:inherit;font-weight:700;font-size:13px;cursor:pointer;
+    transition:background .15s,border-color .15s,color .15s;max-width:100%;text-align:left}
+  .tab code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-size:12.5px;
+    overflow-wrap:anywhere;font-weight:700}
+  .tab .sz{font-weight:600;opacity:.66;font-size:11.5px;flex:0 0 auto}
+  .tab:hover{border-color:#9fc1e6}
+  .tab[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+  .tab[aria-selected="true"] .sz{opacity:.9}
+  .tab:focus-visible,.copy:focus-visible,.ghost:focus-visible{outline:3px solid rgba(11,117,223,.4);outline-offset:2px}
+  .panel{background:var(--card);border:1.5px solid var(--line);border-radius:16px;overflow:hidden;
+    box-shadow:0 14px 34px -22px rgba(15,39,72,.45);margin-top:4px}
+  .panel-head{display:flex;align-items:center;gap:10px 12px;flex-wrap:wrap;padding:12px 14px;border-bottom:1px solid var(--line);
+    background:#f8fbff}
+  .fname{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-weight:700;font-size:13.5px;
+    overflow-wrap:anywhere;flex:1 1 200px;min-width:0}
+  .meta{color:var(--muted);font-size:12px;flex:0 0 auto}
+  .actions{display:flex;gap:8px;flex:0 0 auto}
+  .ghost{display:inline-flex;align-items:center;gap:7px;min-height:42px;padding:8px 13px;border:1.5px solid var(--line);
+    border-radius:11px;background:#fff;color:var(--ink);font:inherit;font-weight:700;font-size:13px;cursor:pointer}
+  .ghost:hover{border-color:#9fc1e6}
+  .ghost[aria-pressed="true"]{background:#e3effd;border-color:#9fc1e6;color:var(--accent-dk)}
+  .ghost[hidden]{display:none}
+  .copy{display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:8px 16px;border:0;border-radius:11px;
+    background:var(--accent);color:#fff;font:inherit;font-weight:800;font-size:13.5px;cursor:pointer;flex:0 0 auto;
+    transition:background .15s,transform .1s}
+  .copy:hover{background:var(--accent-dk)}
+  .copy:active{transform:translateY(1px)}
+  .copy.done{background:var(--ok)}
+  .copy svg{width:16px;height:16px;flex:0 0 16px}
+  pre{margin:0;padding:14px 14px 18px;background:var(--code-bg);color:var(--code-ink);overflow:auto;
+    max-height:min(72vh,840px);-webkit-overflow-scrolling:touch}
+  pre code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-size:12.5px;
+    line-height:1.55;white-space:pre;tab-size:2;display:block}
+  .hint{margin:12px 2px 0;color:var(--muted);font-size:12.5px;overflow-wrap:anywhere}
+  .hint code{background:#e1ebf7;border-radius:5px;padding:1px 5px;font-size:12px;overflow-wrap:anywhere}
+  .toast{position:fixed;left:50%;bottom:18px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+    background:#0f2748;color:#fff;padding:10px 16px;border-radius:999px;font-size:13px;font-weight:700;
+    box-shadow:0 10px 26px -10px rgba(0,0,0,.5);transition:opacity .18s,transform .18s;z-index:10;max-width:calc(100vw - 24px);text-align:center}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  @media(max-width:560px){
+    .wrap{padding:14px 10px 36px}
+    .tab{flex:1 1 100%;justify-content:flex-start;min-height:46px;padding:8px 12px}
+    .actions{flex:1 1 100%}
+    .copy,.ghost{flex:1 1 auto;justify-content:center;min-height:46px}
+    pre{padding:12px 10px 16px}
+    pre code{font-size:12px}
+  }
+  @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>File repo <code>silicagelsurabaya/kalkulator</code></h1>
+    <p>Pilih file, tekan <b>Copy</b>, lalu tempel (Ctrl/Cmd+V) di GitHub dengan nama yang sama persis.</p>
+  </header>
+
+  <div class="group">
+    <div class="group-label">File di root repo</div>
+    <div class="tabs" role="tablist" aria-label="File root repo">
+      <button type="button" class="tab" role="tab" aria-selected="true" data-path="sg-kalkulator.js"><code>sg-kalkulator.js</code></button>
+      <button type="button" class="tab" role="tab" aria-selected="false" data-path="README.md"><code>README.md</code></button>
+      <button type="button" class="tab" role="tab" aria-selected="false" data-path=".gitignore"><code>.gitignore</code></button>
+    </div>
+  </div>
+
+  <div class="group">
+    <div class="group-label">Folder tes &amp; workflow <span>di GitHub: Add file → Create new file, ketik nama lengkap dengan garis miring — folder dibuat otomatis</span></div>
+    <div class="tabs" role="tablist" aria-label="File tes dan workflow">
+      <button type="button" class="tab" role="tab" aria-selected="false" data-path="tests/test_kalkulator_parity.py"><code>tests/test_kalkulator_parity.py</code></button>
+      <button type="button" class="tab" role="tab" aria-selected="false" data-path="tests/kalkulator_parity_harness.mjs"><code>tests/kalkulator_parity_harness.mjs</code></button>
+      <button type="button" class="tab" role="tab" aria-selected="false" data-path="tests/fixtures/kalkulator_cases.json"><code>tests/fixtures/kalkulator_cases.json</code></button>
+      <button type="button" class="tab" role="tab" aria-selected="false" data-path=".github/workflows/test.yml"><code>.github/workflows/test.yml</code></button>
+    </div>
+  </div>
+
+  <div class="group">
+    <div class="group-label">Alternatif tanpa PHP — HTML statis <span>tempel ke blok "HTML Kustom" di halaman kalkulator (tanpa WPCode, tanpa mu-plugin), atau ke WPCode dengan Code Type HTML Snippet</span></div>
+    <div class="tabs" role="tablist" aria-label="HTML statis tanpa PHP">
+      <button type="button" class="tab" role="tab" aria-selected="false" data-path="kalkulator-static.html"><code>kalkulator-static.html</code></button>
+    </div>
+  </div>
+
+  <div class="group">
+    <div class="group-label">Cara termudah — mu-plugin WordPress <span>tanpa setting WPCode: unggah 1 file ini ke wp-content/mu-plugins/ (folder yang sama dengan github-schema-loader.php), lalu nonaktifkan snippet WPCode 2711</span></div>
+    <div class="tabs" role="tablist" aria-label="mu-plugin WordPress">
+      <button type="button" class="tab" role="tab" aria-selected="false" data-path="sg-kalkulator.php"><code>sg-kalkulator.php</code></button>
+    </div>
+  </div>
+
+  <div class="group">
+    <div class="group-label">Alternatif — snippet WordPress (WPCode) <span>HTML + CSS + PHP — GANTI isi snippet kalkulator lama, tempel TANPA baris &lt;?php di awal</span></div>
+    <div class="tabs" role="tablist" aria-label="Snippet WordPress">
+      <button type="button" class="tab" role="tab" aria-selected="false" data-path="kalkulator-desiccanto-v2.5.0-wpcode.txt"><code>kalkulator-desiccanto-v2.5.0-wpcode.txt</code></button>
+    </div>
+  </div>
+
+  <section class="panel" role="tabpanel" aria-labelledby="tab-sg">
+    <div class="panel-head">
+      <span class="fname" id="fname">sg-kalkulator.js</span>
+      <span class="meta" id="meta">memuat…</span>
+      <span class="actions">
+        <button type="button" class="ghost" id="reload" title="Ambil ulang isi file terbaru dari server">Muat ulang</button>
+        <button type="button" class="ghost" id="pretty" aria-pressed="false" hidden>Tampilan rapi</button>
+        <button type="button" class="copy" id="copy">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+          <span id="copy-label">Copy</span>
+        </button>
+      </span>
+    </div>
+    <pre tabindex="0" aria-label="Isi file"><code id="code">Memuat…</code></pre>
+  </section>
+
+  <p class="hint" id="hint">Semua file teks biasa — tidak ada data rahasia di dalamnya.</p>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var cache = {};      // path -> teks asli (yang disalin)
+  var prettyCache = {}; // path -> JSON rapi (hanya tampilan)
+  var current = null;
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  var codeEl = document.getElementById('code');
+  var preEl = codeEl.parentNode;
+  var fnameEl = document.getElementById('fname');
+  var metaEl = document.getElementById('meta');
+  var hintEl = document.getElementById('hint');
+  var panelEl = document.querySelector('.panel');
+  var copyBtn = document.getElementById('copy');
+  var copyLabel = document.getElementById('copy-label');
+  var prettyBtn = document.getElementById('pretty');
+  var reloadBtn = document.getElementById('reload');
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+
+  function isJson(name){ return /\.json$/.test(name); }
+
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1900);
+  }
+
+  function fmtSize(bytes){
+    if (bytes < 1024) return bytes + ' B';
+    if (bytes < 1024 * 1024) return (bytes / 1024).toFixed(1).replace('.', ',') + ' KB';
+    return (bytes / 1024 / 1024).toFixed(2).replace('.', ',') + ' MB';
+  }
+
+  function tabLabel(name){
+    if (name === 'kalkulator-static.html') return 'Cara tanpa PHP sama sekali: (1) di editor halaman kalkulator (WordPress), letakkan kursor di posisi kalkulator — tepat sebelum heading FAQ — lalu tambahkan blok <b>HTML Kustom</b> (ketik <code>/html</code> lalu Enter) dan tempel isi ini; ATAU di WPCode → Add Snippet → Code Type <b>HTML Snippet</b>, tempel isi ini, Insert Method <b>Auto Insert</b> dengan lokasi khusus halaman Kalkulator (jangan Site Wide), atau pilih <b>Shortcode</b> lalu pasang blok Shortcode <code>[wpcode id="ID"]</code> di halaman. (2) Jangan pakai versi PHP/mu-plugin sekaligus — pilih salah satu cara saja. (3) LiteSpeed → Toolbox → Purge All. Semua hitungan tetap jalan di browser lewat sg-kalkulator.js dari CDN jsDelivr; WordPress tidak menjalankan PHP apa pun untuk kalkulator ini. Lihat <a href="/demo-html" target="_blank" rel="noopener">demo hasil tempelan</a> (hanya di pratinjau ini).';
+    if (name === 'sg-kalkulator.php') return 'Di WordPress (cPanel → File Manager): buka <code>public_html/wp-content/mu-plugins/</code> → Upload → pilih file <code>sg-kalkulator.php</code> (atau buat file baru dengan nama itu di editor dan tempel isi ini). Tidak perlu setting apa pun — mu-plugin langsung aktif. Setelah itu buka WPCode → Code Snippets → nonaktifkan snippet kalkulator (ID 2711) supaya tidak ada dua salinan. Lalu LiteSpeed → Toolbox → Purge All. Kalkulator muncul otomatis tepat sebelum heading FAQ di halaman <code>/kalkulator-silica-gel-dan-desiccant/</code> tanpa blok/shortcode apa pun di halaman. File ini diawali <code>&lt;?php</code> — biarkan apa adanya.';
+    if (name === 'kalkulator-desiccanto-v2.5.0-wpcode.txt') return 'Di WordPress: WPCode → Code Snippets → buka snippet kalkulator (ID 2711) → klik di dalam editor → pilih semua (Ctrl/Cmd+A) → tempel → <b>Update</b>. Insert Method: <b>Auto Insert</b> (Frontend Only / Site Wide), bukan Shortcode; kosongkan Shortcode Attributes. Isinya sudah termasuk PHP + HTML + CSS; <b>jangan</b> tambahkan <code>&lt;?php</code> di baris pertama. Di halaman kalkulator tidak perlu blok apa pun — kalkulator disisipkan otomatis sebelum heading FAQ (shortcode <code>[kalkulator_desiccanto_v23]</code> tetap bisa dipakai; jangan pakai <code>[wpcode id="2711"]</code>). Tidak perlu mengunggah file apa pun ke Hostinger.';
+    if (name === 'README.md') return 'Edit <code>README.md</code> yang sudah ada: klik ikon pensil → pilih semua (Ctrl/Cmd+A) → tempel → Commit changes.';
+    if (name === '.gitignore') return 'Di GitHub: Add file → Create new file, isi nama <code>.gitignore</code> (dropdown template: None), tempel, lalu Commit changes.';
+    if (name.indexOf('/') !== -1) return 'Di GitHub: Add file → Create new file, ketik nama lengkap <code>' + name + '</code> (folder dibuat otomatis), tempel, lalu Commit changes.';
+    return 'Di GitHub: Add file → Create new file, isi nama <code>' + name + '</code>, tempel, lalu Commit changes.';
+  }
+
+  function render(name, text){
+    var pretty = prettyBtn.getAttribute('aria-pressed') === 'true' && isJson(name);
+    if (pretty) {
+      if (!prettyCache[name]) {
+        try { prettyCache[name] = JSON.stringify(JSON.parse(text), null, 2) + '\n'; }
+        catch (e) { prettyCache[name] = text; }
+      }
+      codeEl.textContent = prettyCache[name];
+      metaEl.textContent = 'tampilan rapi · ' + fmtSize(new Blob([text]).size) + ' JSON';
+    } else {
+      codeEl.textContent = text;
+      var lines = text.split('\n').length;
+      var bytes = new Blob([text]).size;
+      metaEl.textContent = isJson(name)
+        ? 'JSON ringkas · ' + fmtSize(bytes) + ' · ' + bytes + ' byte'
+        : lines + ' baris · ' + fmtSize(bytes) + ' · ' + bytes + ' byte';
+    }
+    preEl.scrollTop = 0;
+    preEl.scrollLeft = 0;
+    hintEl.innerHTML = tabLabel(name) + (isJson(name)
+      ? ' Tombol <b>Copy</b> selalu menyalin JSON aslinya (ringkas), bukan tampilan rapi.'
+      : '');
+  }
+
+  function resetCopy(){
+    copyBtn.classList.remove('done');
+    copyLabel.textContent = 'Copy';
+  }
+
+  function load(name){
+    current = name;
+    tabs.forEach(function(t){
+      var on = t.getAttribute('data-path') === name;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+      if (on) panelEl.setAttribute('aria-labelledby', t.id);
+    });
+    fnameEl.textContent = name;
+    prettyBtn.hidden = !isJson(name);
+    if (!isJson(name)) prettyBtn.setAttribute('aria-pressed', 'false');
+    resetCopy();
+    // Selalu ambil ulang dari server: jangan pakai salinan di memori, supaya tab yang
+    // sudah terbuka tidak pernah menyalin isi lama setelah file di disk berubah.
+    delete cache[name];
+    delete prettyCache[name];
+    metaEl.textContent = 'memuat…';
+    codeEl.textContent = 'Memuat…';
+    fetch('/api/file?path=' + encodeURIComponent(name) + '&_=' + Date.now(), { cache: 'no-store' })
+      .then(function(r){ if (!r.ok) throw new Error('HTTP ' + r.status); return r.text(); })
+      .then(function(text){ cache[name] = text; if (current === name) render(name, text); })
+      .catch(function(err){
+        metaEl.textContent = 'gagal memuat';
+        codeEl.textContent = 'Gagal memuat ' + name + ' (' + err.message + '). Muat ulang halaman.';
+      });
+  }
+
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed'; ta.style.top = '-1000px'; ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+
+  function isWp(name){ return /wpcode\.txt$/.test(name); }
+
+  function copied(name){
+    copyBtn.classList.add('done');
+    copyLabel.textContent = 'Tersalin';
+    if (name === 'sg-kalkulator.php') toast('sg-kalkulator.php tersalin — simpan di wp-content/mu-plugins/');
+    else if (name === 'kalkulator-static.html') toast('kalkulator-static.html tersalin — tempel ke blok HTML Kustom / WPCode HTML');
+    else toast(name + (isWp(name) ? ' tersalin — tempel ke WPCode' : ' tersalin — tempel ke GitHub'));
+    clearTimeout(copyBtn._t);
+    copyBtn._t = setTimeout(resetCopy, 2600);
+  }
+
+  copyBtn.addEventListener('click', function(){
+    var text = cache[current];
+    if (!text) { toast('File belum selesai dimuat'); return; }
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(function(){ copied(current); }, function(){
+        if (fallbackCopy(text)) copied(current); else toast('Gagal menyalin otomatis — pilih teks lalu Ctrl/Cmd+C');
+      });
+    } else if (fallbackCopy(text)) {
+      copied(current);
+    } else {
+      toast('Gagal menyalin otomatis — pilih teks lalu Ctrl/Cmd+C');
+    }
+  });
+
+  reloadBtn.addEventListener('click', function(){
+    if (current) load(current);
+  });
+
+  prettyBtn.addEventListener('click', function(){
+    var on = prettyBtn.getAttribute('aria-pressed') === 'true';
+    prettyBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+    prettyBtn.textContent = on ? 'Tampilan rapi' : 'Tampilan asli';
+    if (cache[current]) render(current, cache[current]);
+  });
+
+  // Navigasi keyboard panah kiri/kanan di dalam satu kelompok tab.
+  tabs.forEach(function(t){
+    t.id = 'tab-' + tabs.indexOf(t);
+    t.addEventListener('click', function(){ load(t.getAttribute('data-path')); });
+    t.addEventListener('keydown', function(e){
+      if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+      var bar = Array.prototype.slice.call(t.parentNode.querySelectorAll('.tab'));
+      var i = bar.indexOf(t);
+      var next = bar[(i + (e.key === 'ArrowRight' ? 1 : bar.length - 1)) % bar.length];
+      e.preventDefault();
+      next.focus(); next.click();
+    });
+  });
+
+  load('sg-kalkulator.js');
+})();
+</script>
+</body>
+</html>

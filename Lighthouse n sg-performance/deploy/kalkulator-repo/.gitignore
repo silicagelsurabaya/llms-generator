@@ -1,0 +1,23 @@
+# Dependensi & cache
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Rahasia — jangan pernah di-commit
+.env
+.env.*
+*.pem
+
+# Editor & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Log & hasil build
+*.log
+dist/
+coverage/

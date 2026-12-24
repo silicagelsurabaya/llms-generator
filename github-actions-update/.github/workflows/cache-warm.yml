@@ -1,0 +1,59 @@
+name: Cache Warm & TTFB Check
+
+# Tiap 15 menit: panaskan cache semua URL sitemap (LiteSpeed origin + edge HCDN)
+# lalu ukur TTFB seluruh URL itu juga. Ringan (hanya requests, tanpa browser),
+# jadi aman dijadwalkan sering. Purge tidak dilakukan di sini: LiteSpeed sudah
+# mem-purge otomatis saat konten berubah; purge terjadwal butuh WP-Cron di
+# WordPress (tidak bisa dari GitHub Actions tanpa kredensial).
+on:
+  schedule:
+    - cron: '*/15 * * * *' # tiap 15 menit
+  workflow_dispatch:
+  push:
+    branches: ["main"]
+    paths:
+      - 'warm_cache.py'
+      - 'ttfb_check.py'
+      - '.github/workflows/cache-warm.yml'
+
+permissions:
+  contents: read
+
+# Satu warm pada satu waktu; kalau run sebelumnya belum selesai, yang baru antre
+# (tidak dibatalkan) supaya tidak ada dua sapuan menimpa cache bersamaan.
+concurrency:
+  group: cache-warm
+  cancel-in-progress: false
+
+jobs:
+  warm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+          # cache: pip sengaja tidak dipakai — repo ini tidak punya requirements.txt.
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Warm cache (2 putaran, semua URL sitemap)
+        run: python warm_cache.py
+
+      - name: Cek TTFB semua URL sitemap
+        run: python ttfb_check.py
+
+      - name: Upload laporan TTFB
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: ttfb-report
+          path: ttfb-report.json
+          retention-days: 7
+          if-no-files-found: ignore

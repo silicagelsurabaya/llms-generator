@@ -1,0 +1,43 @@
+name: Update LLMS Files
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "**/*.md"
+      - "**/*.html"
+      - "**/*.css"
+      - "**/*.js"
+      - "**/*.py"
+
+jobs:
+  build-and-update:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: "24"
+
+      - name: Jalankan generator LLMS
+        run: |
+          python LLMs-Full-Generator/generate_llms.py
+          
+      - name: Commit LLMS output
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@github.com"
+          git add llms-full.txt llms.txt ai-sitemap.txt
+          git commit -m "Update LLMS files automatically"
+          git push
