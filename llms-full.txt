@@ -484,7 +484,7 @@ URL: https://silicagel.id/silica-gel-flowers/
       "@type": "WebPage",
       "@id": "https://silicagel.id/silica-gel-flowers/#webpage",
       "url": "https://silicagel.id/silica-gel-flowers/",
-      "name": "Silica Gel Flowers Desiccanto | SILICAGEL.ID",
+      "name": "Silica Gel Flowers: Solusi Pengawetan Bunga | SILICAGEL.ID",
       "description": "Sebagai solusinya pengawetan bunga hidup, penggunaan Silica Gel Flowers adalah silica gel khusus untuk mengawetkan bunga berbentuk bubuk halus adalah metode terbaik yang terbukti secara ilmiah mampu mengunci keindahan kelopak flora secara sempurna jika diaplikasikan dengan rumus perbandingan yang benar. Menyimpan bunga kenangan dari momen berharga—seperti buket pernikahan, mahkota bunga wisuda, atau hasil panen terbaik … Baca Selengkapnya",
       "isPartOf": {
         "@id": "https://silicagel.id/#website"
@@ -495,11 +495,11 @@ URL: https://silicagel.id/silica-gel-flowers/
       "inLanguage": "id-ID",
       "primaryImageOfPage": {
         "@type": "ImageObject",
-        "url": "https://silicagel.id/wp-content/uploads/2026/08/sgf-realistic-good.webp"
+        "url": "https://silicagel.id/wp-content/uploads/2026/08/silica-gel-flowers-SILICAGEL-ID.webp"
       },
-      "image": "https://silicagel.id/wp-content/uploads/2026/08/sgf-realistic-good.webp",
+      "image": "https://silicagel.id/wp-content/uploads/2026/08/silica-gel-flowers-SILICAGEL-ID.webp",
       "datePublished": "2026-08-24T00:00:00+07:00",
-      "dateModified": "2026-11-13T11:41:56+07:00",
+      "dateModified": "2026-12-24T14:35:23+07:00",
       "breadcrumb": {
         "@id": "https://silicagel.id/silica-gel-flowers/#breadcrumb"
       }
@@ -517,7 +517,7 @@ URL: https://silicagel.id/silica-gel-flowers/
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Silica Gel Flowers Desiccanto | SILICAGEL.ID",
+          "name": "Silica Gel Flowers: Solusi Pengawetan Bunga | SILICAGEL.ID",
           "item": "https://silicagel.id/silica-gel-flowers/"
         }
       ]
@@ -525,10 +525,10 @@ URL: https://silicagel.id/silica-gel-flowers/
     {
       "@type": "TechArticle",
       "@id": "https://silicagel.id/silica-gel-flowers/#article",
-      "headline": "Silica Gel Flowers Desiccanto | SILICAGEL.ID",
+      "headline": "Silica Gel Flowers: Solusi Pengawetan Bunga | SILICAGEL.ID",
       "description": "Sebagai solusinya pengawetan bunga hidup, penggunaan Silica Gel Flowers adalah silica gel khusus untuk mengawetkan bunga berbentuk bubuk halus adalah metode terbaik yang terbukti secara ilmiah mampu mengunci keindahan kelopak flora secara sempurna jika diaplikasikan dengan rumus perbandingan yang benar. Menyimpan bunga kenangan dari momen berharga—seperti buket pernikahan, mahkota bunga wisuda, atau hasil panen terbaik … Baca Selengkapnya",
       "image": [
-        "https://silicagel.id/wp-content/uploads/2026/08/sgf-realistic-good.webp"
+        "https://silicagel.id/wp-content/uploads/2026/08/silica-gel-flowers-SILICAGEL-ID.webp"
       ],
       "url": "https://silicagel.id/silica-gel-flowers/",
       "author": {
@@ -542,7 +542,7 @@ URL: https://silicagel.id/silica-gel-flowers/
       },
       "inLanguage": "id-ID",
       "datePublished": "2026-08-24T00:00:00+07:00",
-      "dateModified": "2026-11-13T11:41:56+07:00"
+      "dateModified": "2026-12-24T14:35:23+07:00"
     }
   ]
 }
