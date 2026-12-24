@@ -5,7 +5,7 @@ name: Lighthouse Audit (Core Web Vitals)
 # Hasil berupa laporan HTML/JSON di artifact "lighthouse-report" dan ringkasan
 # skor di tab Actions (GITHUB_STEP_SUMMARY).
 #
-# Dijadwalkan 01:52 UTC (08:52 WIB). Workflow ini memanaskan sendiri cache
+# Dijadwalkan 20:17 UTC (03:17 WIB). Workflow ini memanaskan sendiri cache
 # semua URL sitemap (warm_cache.py) lalu mengukur TTFB (ttfb_check.py) SEBELUM
 # Lighthouse, supaya audit selalu mengukur kondisi cache HIT. Cron GitHub
 # Actions sering tertunda 1,5–6 jam (terlihat 20–21 Des: jadwal 01:35/01:52
@@ -14,7 +14,7 @@ name: Lighthouse Audit (Core Web Vitals)
 # 15 URL x ~45 dtk = ~12 menit; warm ~6 menit + TTFB ~3 menit; total ~15 menit.
 on:
   schedule:
-    - cron: '42 17 * * *' # setiap hari 00:42 WIB
+    - cron: '17 20 * * *' # setiap hari 03:17 WIB
   workflow_dispatch:
 
 permissions:
