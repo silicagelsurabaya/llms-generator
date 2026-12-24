@@ -6,7 +6,7 @@ Dipakai oleh generate_llms.py:
 
 `pages_data` adalah list dict dengan kunci minimal: url, title, summary.
 Kunci opsional: content/html/body/text, image/featured_image/og_image/thumbnail,
-yoast_head_json, _embedded, date_published, date_modified, is_legal.
+_embedded, date_published, date_modified, is_legal.
 
 Uji manual:
     python schema_builder.py pages.json [schemas.json]
@@ -149,12 +149,7 @@ def extract_page_image(page: dict) -> str:
         if url.startswith(("http://", "https://", "//")):
             return _abs(url)
 
-    # 2. Yoast / featured media dari WordPress REST API
-    yoast = page.get("yoast_head_json")
-    if isinstance(yoast, dict):
-        for og in yoast.get("og_image") or []:
-            if isinstance(og, dict) and og.get("url"):
-                return _abs(og["url"])
+    # 2. Featured media dari WordPress REST API (SEO Press tidak menyimpan gambar di meta yang sama dengan Yoast)
     media = (page.get("_embedded") or {}).get("wp:featuredmedia") or []
     if media and isinstance(media[0], dict) and media[0].get("source_url"):
         return _abs(media[0]["source_url"])
