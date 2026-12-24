@@ -14,7 +14,7 @@ name: Lighthouse Audit (Core Web Vitals)
 # 15 URL x ~45 dtk = ~12 menit; warm ~6 menit + TTFB ~3 menit; total ~15 menit.
 on:
   schedule:
-    - cron: '17 20 * * *' # setiap hari 03:17 WIB
+    - cron: '30 0 * * *' # setiap hari 07:30 WIB
   workflow_dispatch:
 
 permissions:
@@ -106,3 +106,4 @@ jobs:
           path: ttfb-report.json
           retention-days: 7
           if-no-files-found: ignore
+
