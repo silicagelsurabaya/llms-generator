@@ -1,0 +1,11 @@
+<!-- Google tag (gtag.js) — GA4 G-ES6L0X94KE + Google Ads AW-18392062859
+     WPCode: HTML Snippet, Location: Site Wide Header.
+     Opsional: hapus baris gtag('config', 'G-ES6L0X94KE') bila GA4 sudah dicatat lewat GTM (G-ST44T1HQ30). -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ES6L0X94KE"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-ES6L0X94KE');
+gtag('config', 'AW-18392062859');
+</script>

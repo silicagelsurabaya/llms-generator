@@ -1,0 +1,3 @@
+<!-- Verifikasi Google Search Console — SUDAH ADA di head lewat SEOPress (3olgkej25yao);
+     jangan pasang lagi kecuali suatu saat hilang. WPCode: HTML Snippet, Location: Site Wide Header -->
+<meta name="google-site-verification" content="3olgkej25yao" />
