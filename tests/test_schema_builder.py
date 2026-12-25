@@ -164,7 +164,7 @@ class BuildSchemaTest(unittest.TestCase):
         self.assertEqual(wp["description"], "Isi & ringkasan.")
         self.assertNotIn("<", wp["description"])
 
-def test_artikel_tanpa_tanggal_tidak_mengarang_tanggal(self):
+    def test_artikel_tanpa_tanggal_tidak_mengarang_tanggal(self):
         s = build_schema_for_page(page(f"{D}/tanpa-tanggal/"))
         art = nodes(s, "TechArticle")[0]
         self.assertNotIn("datePublished", art)
