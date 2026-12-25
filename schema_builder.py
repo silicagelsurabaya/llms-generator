@@ -324,7 +324,6 @@ def attach_category_items(pages_data: list, per_category: int = 10) -> int:
         cat_ids.add(p["term_id"])
         children[p.get("parent") or 0].append(p["term_id"])
 
-<<<<<<< HEAD
 def descendants(cat_id, seen=None):
     seen = seen if seen is not None else set()
     if cat_id in seen:
@@ -334,7 +333,6 @@ def descendants(cat_id, seen=None):
     for kid in children.get(cat_id, []):
         out.extend(descendants(kid, seen))
     return out
-=======
     def descendants(cat_id, seen=None):
         seen = seen if seen is not None else set()
         if cat_id in seen:
@@ -591,4 +589,3 @@ if __name__ == "__main__":
     with open(sys.argv[1], encoding="utf-8") as fh:
         pages = json.load(fh)
     save_schemas_json(pages, sys.argv[2] if len(sys.argv) > 2 else "schemas.json")
->>>>>>> 55ed6e7 (fix(schema): omit empty datePublished and dateModified fields)
