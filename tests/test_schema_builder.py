@@ -12,7 +12,15 @@ from unittest import mock
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 import schema_builder as sb  # noqa: E402
-from schema_builder import DEFAULT_IMAGE, LOGO_URL, build_schema_for_page, classify_page, enrich_category_images, norm_url  # noqa: E402
+from schema_builder import (  # noqa: E402
+    DEFAULT_IMAGE,
+    FALLBACK_DATE,
+    LOGO_URL,
+    build_schema_for_page,
+    classify_page,
+    enrich_category_images,
+    norm_url,
+)
 
 D = "https://silicagel.id"
 
@@ -63,7 +71,13 @@ class BuildSchemaTest(unittest.TestCase):
             self.assertNotEqual(org["logo"]["url"], org["image"])
 
     def test_setiap_node_konten_punya_image(self):
-        for url in (f"{D}/", f"{D}/price-list-products/", f"{D}/category/application/", f"{D}/silica-gel-white/", f"{D}/kalkulator-silica-gel-dan-desiccant/"):
+        for url in (
+            f"{D}/",
+            f"{D}/price-list-products/",
+            f"{D}/category/application/",
+            f"{D}/silica-gel-white/",
+            f"{D}/kalkulator-silica-gel-dan-desiccant/",
+        ):
             for n in build_schema_for_page(page(url))["@graph"]:
                 t = n["@type"] if isinstance(n["@type"], str) else "+".join(n["@type"])
                 if t in ("WebSite", "BreadcrumbList"):
@@ -107,10 +121,10 @@ class BuildSchemaTest(unittest.TestCase):
         self.assertEqual(web["@type"], "WebPage")
         self.assertEqual(web["datePublished"], "2026-08-13T14:00:34+07:00")
         self.assertEqual(web["dateModified"], "2026-10-19T12:35:08+07:00")
-        # Tanpa tanggal di data sumber, kunci tanggal tidak dikarang.
+        # Tanpa tanggal di data sumber, memakai FALLBACK_DATE.
         plain = build_schema_for_page(page(f"{D}/silica-gel-white/"))["@graph"][2]
-        self.assertNotIn("dateModified", plain)
-        self.assertNotIn("datePublished", plain)
+        self.assertEqual(plain["datePublished"], FALLBACK_DATE)
+        self.assertEqual(plain["dateModified"], FALLBACK_DATE)
 
     def test_breadcrumb_kategori_mengikuti_url(self):
         puppeteer = {
@@ -121,8 +135,11 @@ class BuildSchemaTest(unittest.TestCase):
         s = build_schema_for_page(page(url, "Silica Gel White"), tbu)
         crumb = nodes(s, "BreadcrumbList")[0]["itemListElement"]
         self.assertEqual([c["position"] for c in crumb], [1, 2, 3, 4])
-        self.assertEqual([c["name"] for c in crumb], ["Beranda", "Silica Gel Products", "Silica Gel Foodgrade", "Silica Gel White"])
-        self.assertNotIn("/category/\"", s["@graph"][3]["@id"])
+        self.assertEqual(
+            [c["name"] for c in crumb],
+            ["Beranda", "Silica Gel Products", "Silica Gel Foodgrade", "Silica Gel White"],
+        )
+        self.assertNotIn('/category/"', s["@graph"][3]["@id"])
         self.assertEqual(crumb[-1]["item"], url)
 
     def test_artikel_teknis(self):
@@ -148,11 +165,11 @@ class BuildSchemaTest(unittest.TestCase):
         self.assertEqual(wp["description"], "Isi & ringkasan.")
         self.assertNotIn("<", wp["description"])
 
-    def test_artikel_tanpa_tanggal_tidak_mengarang_tanggal(self):
+    def test_artikel_tanpa_tanggal_memakai_fallback(self):
         s = build_schema_for_page(page(f"{D}/tanpa-tanggal/"))
         art = nodes(s, "TechArticle")[0]
-        self.assertNotIn("datePublished", art)
-        self.assertNotIn("dateModified", art)
+        self.assertEqual(art["datePublished"], FALLBACK_DATE)
+        self.assertEqual(art["dateModified"], FALLBACK_DATE)
 
     def test_halaman_produk_selain_price_list_adalah_artikel(self):
         for slug in ("silica-gel-white", "container-desiccant", "bio-based-desiccant", "scented-desiccant"):
@@ -205,7 +222,13 @@ class BuildSchemaTest(unittest.TestCase):
         self.assertEqual(nodes(s, "TechArticle")[0]["image"], ["https://silicagel.id/wp-content/uploads/b.webp"])
 
     def test_id_tidak_ganda_dalam_satu_graph(self):
-        for url in (f"{D}/", f"{D}/price-list-products/", f"{D}/category/application/", f"{D}/silica-gel-white/", f"{D}/kalkulator-silica-gel-dan-desiccant/"):
+        for url in (
+            f"{D}/",
+            f"{D}/price-list-products/",
+            f"{D}/category/application/",
+            f"{D}/silica-gel-white/",
+            f"{D}/kalkulator-silica-gel-dan-desiccant/",
+        ):
             s = build_schema_for_page(page(url))
             ids = [n["@id"] for n in s["@graph"]]
             self.assertEqual(len(ids), len(set(ids)), url)
@@ -304,10 +327,11 @@ class CategoryItemListTest(unittest.TestCase):
         self.assertEqual(lst["numberOfItems"], 2)
         self.assertEqual([x["position"] for x in lst["itemListElement"]], [1, 2])
         self.assertEqual(lst["itemListElement"][0]["url"], f"{D}/silica-gel-blue/")
-        # tanpa item (kategori kosong) tidak ada ItemList & tidak ada tanggal karangan
+        # tanpa item (kategori kosong) tidak ada ItemList & tanggal memakai FALLBACK_DATE
         kosong = build_schema_for_page(pages[5], {})
         self.assertEqual(nodes(kosong, "ItemList"), [])
-        self.assertNotIn("dateModified", kosong["@graph"][2])
+        self.assertEqual(kosong["@graph"][2]["datePublished"], FALLBACK_DATE)
+        self.assertEqual(kosong["@graph"][2]["dateModified"], FALLBACK_DATE)
 
     def test_kategori_tanpa_term_id_tidak_berubah(self):
         s = build_schema_for_page(page(f"{D}/category/application/", "Application"))
