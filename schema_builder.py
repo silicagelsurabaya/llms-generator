@@ -27,7 +27,7 @@ DEFAULT_IMAGE = f"{DOMAIN}/wp-content/uploads/2026/10/silica-gel-desiccant-surab
 # Logo resmi ringan (140x140 WebP, ~1,7 KB) untuk Organization.logo
 LOGO_URL = f"{DOMAIN}/wp-content/uploads/2026/12/140x140-silicagel-id.webp"
 
-# Fallback tanggal untuk halaman tanpa tanggal publish/modify
+# Konstanta fallback dipertahankan untuk kompatibilitas, namun tidak dipakai mengarang tanggal.
 FALLBACK_DATE = "2026-01-01T00:00:00+07:00"
 
 # NAP (nama, alamat, telepon) — satu sumber untuk semua node.
@@ -101,7 +101,9 @@ def norm_url(url: str) -> str:
     path = parsed.path or "/"
     if not path.endswith("/"):
         path += "/"
-    return f"{parsed.scheme or 'https'}://{parsed.netloc.lower()}{path}"
+    scheme = parsed.scheme or "https"
+    netloc = (parsed.netloc or urlparse(DOMAIN).netloc).lower()
+    return f"{scheme}://{netloc}{path}"
 
 
 def _text(value) -> str:
@@ -118,19 +120,16 @@ def _abs(url: str) -> str:
 
 def extract_page_image(page: dict) -> str:
     """Ambil gambar utama halaman; fallback ke DEFAULT_IMAGE (tidak pernah kosong)."""
-    # 1. Key gambar umum dari scraper / WordPress API
     for key in ("image", "featured_image", "og_image", "thumbnail"):
         val = page.get(key)
         url = val if isinstance(val, str) else (val or {}).get("url", "") if isinstance(val, dict) else ""
-        if url.startswith(("http://", "https://", "//")):
+        if isinstance(url, str) and url.strip().startswith(("http://", "https://", "//")):
             return _abs(url)
 
-    # 2. Featured media dari WordPress REST API (SEO Press tidak menyimpan gambar di meta yang sama dengan Yoast)
     media = (page.get("_embedded") or {}).get("wp:featuredmedia") or []
     if media and isinstance(media[0], dict) and media[0].get("source_url"):
         return _abs(media[0]["source_url"])
 
-    # 3. Gambar pertama di konten HTML
     for content_key in ("content", "html", "body", "text"):
         raw = page.get(content_key)
         if isinstance(raw, dict):
@@ -144,7 +143,10 @@ def extract_page_image(page: dict) -> str:
 
 
 def _wp_get(path: str, timeout: float = 15):
-    req = urllib.request.Request(f"{DOMAIN}{path}", headers={"User-Agent": "Mozilla/5.0 (silicagel.id schema_builder)"})
+    req = urllib.request.Request(
+        f"{DOMAIN}{path}",
+        headers={"User-Agent": "Mozilla/5.0 (silicagel.id schema_builder)"},
+    )
     try:
         with urllib.request.urlopen(req, timeout=timeout) as resp:
             return json.loads(resp.read().decode("utf-8", errors="replace"))
@@ -193,7 +195,7 @@ def enrich_category_images(pages_data: list, timeout: float = 15) -> int:
     if not targets:
         return 0
 
-    cats = _wp_get("/wp-json/wp/v2/categories?per_page=100&_fields=id,slug,count,parent")
+    cats = _wp_get("/wp-json/wp/v2/categories?per_page=100&_fields=id,slug,count,parent", timeout=timeout)
     if not isinstance(cats, list) or not cats:
         print("PERINGATAN: WP REST API kategori tidak bisa diakses; gambar kategori memakai default.")
         return 0
@@ -202,15 +204,18 @@ def enrich_category_images(pages_data: list, timeout: float = 15) -> int:
     for c in cats:
         children[c.get("parent") or 0].append(c.get("id"))
 
-    def descendants(cat_id):
+    def descendants(cat_id, seen=None):
+        seen = seen if seen is not None else set()
+        if cat_id in seen:
+            return []
+        seen.add(cat_id)
         out = [cat_id]
         for kid in children.get(cat_id, []):
-            out.extend(descendants(kid))
+            out.extend(descendants(kid, seen))
         return out
 
     filled = 0
     pending = []
-    # Tahap 1: kategori yang berisi artikel dan gambarnya belum dipakai.
     for p in targets:
         slug = urlparse(norm_url(p["url"])).path.strip("/").split("/")[-1]
         cat = by_slug.get(slug)
@@ -227,7 +232,6 @@ def enrich_category_images(pages_data: list, timeout: float = 15) -> int:
         else:
             pending.append(p)
 
-    # Tahap 2: kategori kosong -> ambil dari sub-kategori gambar yang belum terpakai.
     for p in pending:
         slug = urlparse(norm_url(p["url"])).path.strip("/").split("/")[-1]
         cat = by_slug.get(slug)
@@ -245,7 +249,7 @@ def enrich_category_images(pages_data: list, timeout: float = 15) -> int:
 
 
 def _iso_date(value, fallback=None):
-    """Normalkan tanggal WordPress (tanpa zona waktu) ke ISO 8601 +07:00."""
+    """Normalkan tanggal WordPress ke ISO 8601 +07:00 tanpa mengarang nilai."""
     v = str(value or "").strip()
     if not v:
         return fallback
@@ -284,7 +288,6 @@ def build_crumbs(clean_url: str, title: str, title_by_url: dict):
 
     crumbs = [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": f"{DOMAIN}/"}]
     parts = path.split("/")
-    # "/category/" bukan halaman yang bisa dibuka, jadi tidak dijadikan breadcrumb.
     start = 1 if parts[0] == "category" else 0
     for i in range(start, len(parts)):
         url = f"{DOMAIN}/{'/'.join(parts[: i + 1])}/"
@@ -303,7 +306,7 @@ def _offer(clean_url, sku, price):
         "@type": "Offer",
         "url": sku_url,
         "priceCurrency": "IDR",
-        "price": price,
+        "price": str(price),
         "priceValidUntil": PRICE_VALID_UNTIL,
         "availability": f"{SCHEMA_BASE}/InStock",
         "itemCondition": f"{SCHEMA_BASE}/NewCondition",
@@ -362,22 +365,15 @@ def build_schema_for_page(page: dict, title_by_url: dict = None) -> dict:
     title = _text(page.get("title")) or clean_url
     desc = _text(page.get("summary")) or "Produsen dan distributor silica gel & desiccant di Surabaya."
 
-    # --- datePublished & dateModified selalu diisi, fallback jika kosong ---
+    # Tanggal hanya disertakan bila benar-benar tersedia di sumber atau agregasi kategori.
     date_pub = _iso_date(page.get("date_published"))
     date_mod = _iso_date(page.get("date_modified")) or _iso_date(page.get("_latest_modified"))
-
-    if date_pub:
-        webpage_node["datePublished"] = date_pub
-    if date_mod:
-        webpage_node["dateModified"] = date_mod
 
     path = urlparse(clean_url).path.strip("/")
     slug = path.split("/")[-1] if path else ""
     kind = classify_page(clean_url, page)
     image_url = extract_page_image(page)
-
-    # Pastikan image_url tidak kosong
-    if not image_url or not image_url.startswith("http"):
+    if not image_url or not image_url.startswith(("http://", "https://")):
         image_url = DEFAULT_IMAGE
 
     org_id = f"{DOMAIN}/#organization"
@@ -402,10 +398,12 @@ def build_schema_for_page(page: dict, title_by_url: dict = None) -> dict:
         "inLanguage": "id-ID",
         "primaryImageOfPage": {"@type": "ImageObject", "url": image_url},
         "image": image_url,
-        "datePublished": date_pub,
-        "dateModified": date_mod,
         "publisher": {"@id": org_id},
     }
+    if date_pub:
+        webpage_node["datePublished"] = date_pub
+    if date_mod:
+        webpage_node["dateModified"] = date_mod
     if path:
         webpage_node["breadcrumb"] = {"@id": crumb_id}
 
@@ -445,7 +443,6 @@ def build_schema_for_page(page: dict, title_by_url: dict = None) -> dict:
     if crumbs:
         graph.append({"@type": "BreadcrumbList", "@id": crumb_id, "itemListElement": crumbs})
 
-    # ItemList untuk kategori — hanya jika ada item
     cat_items = (page.get("_items") or []) if kind == "category" else []
     if cat_items:
         list_id = f"{clean_url}#itemlist"
@@ -469,14 +466,12 @@ def build_schema_for_page(page: dict, title_by_url: dict = None) -> dict:
             "isPartOf": {"@id": page_id},
         })
 
-    # FAQPage hanya di beranda
     if kind == "home" and HOME_FAQ:
         graph.append({
             "@type": "FAQPage",
             "@id": f"{clean_url}#faq",
             "url": clean_url,
             "name": f"FAQ — {title}",
-            "image": image_url,
             "isPartOf": {"@id": web_id},
             "about": {"@id": org_id},
             "inLanguage": "id-ID",
@@ -491,7 +486,7 @@ def build_schema_for_page(page: dict, title_by_url: dict = None) -> dict:
         })
 
     if kind == "webapp":
-        webapp = {
+        graph.append({
             "@type": "WebApplication",
             "@id": f"{clean_url}#webapp",
             "name": title,
@@ -508,8 +503,7 @@ def build_schema_for_page(page: dict, title_by_url: dict = None) -> dict:
                 "availability": f"{SCHEMA_BASE}/InStock",
             },
             "provider": {"@id": org_id},
-        }
-        graph.append(webapp)
+        })
 
     elif kind == "price_list":
         for idx, (prod_name, sku, price) in enumerate(CATALOG_PRODUCTS, start=1):
@@ -538,13 +532,11 @@ def build_schema_for_page(page: dict, title_by_url: dict = None) -> dict:
             "publisher": {"@id": org_id},
             "mainEntityOfPage": {"@id": page_id},
             "inLanguage": "id-ID",
-        art_pub = date_pub or FALLBACK_DATE
-        art_mod = date_mod or art_pub
-        article = {
-            ...
-            "datePublished": art_pub,
-            "dateModified": art_mod,
         }
+        if date_pub:
+            article["datePublished"] = date_pub
+        if date_mod:
+            article["dateModified"] = date_mod
         graph.append(article)
 
     return {"@context": SCHEMA_BASE, "@graph": graph}
