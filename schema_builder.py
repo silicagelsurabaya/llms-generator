@@ -24,12 +24,13 @@ from urllib.parse import urlparse
 DOMAIN = "https://silicagel.id"
 SCHEMA_BASE = "https://schema.org"
 DEFAULT_IMAGE = f"{DOMAIN}/wp-content/uploads/2026/10/silica-gel-desiccant-surabaya-silicagel-id.webp"
-# Logo resmi ringan (140x140 WebP, ~1,7 KB) untuk Organization.logo — menggantikan
-# logo PNG 500x500 yang terlalu berat dan menaikkan TTFB.
+# Logo resmi ringan (140x140 WebP, ~1,7 KB) untuk Organization.logo
 LOGO_URL = f"{DOMAIN}/wp-content/uploads/2026/12/140x140-silicagel-id.webp"
 
+# Fallback tanggal untuk halaman tanpa tanggal publish/modify
+FALLBACK_DATE = "2026-01-01T00:00:00+07:00"
+
 # NAP (nama, alamat, telepon) — satu sumber untuk semua node.
-# Samakan dengan Google Business Profile & halaman Kontak sebelum mengubah.
 ORG = {
     "name": "CV. Desiccanto",
     "alternate_name": "SILICAGEL.ID",
@@ -50,42 +51,22 @@ SOCIAL_PROFILES = [
     "https://x.com/desiccanto_sby",
 ]
 
-# Tanya-jawab yang tampil di bagian FAQ beranda (accordion). Harus sama dengan
-# teks yang terlihat di halaman; perbarui daftar ini bila konten FAQ berubah.
+# Tanya-jawab yang tampil di bagian FAQ beranda (accordion).
 HOME_FAQ = [
     (
         "Apa perbedaan utama silicagel biasa dengan MasterDry Container Desiccant untuk kebutuhan industri & ekspor?",
-        "Silica gel konvensional (seperti white, blue, dan food grade) dirancang untuk perlindungan kelembapan "
-        "di ruang tertutup berskala kecil hingga menengah, seperti kemasan makanan, obat-obatan, produk kulit, "
-        "dan perangkat elektronik, dengan daya serap sekitar 30 hingga 40 persen dari beratnya. Sebaliknya, "
-        "MasterDry Container Desiccant diformulasikan khusus menggunakan kalsium klorida tingkat tinggi untuk "
-        "melindungi muatan selama pengiriman laut jarak jauh. Produk ini mampu menyerap uap air hingga lebih dari "
-        "300 persen dari beratnya dan langsung mengubah cairan menjadi gel kental sehingga tidak bocor, efektif "
-        "mencegah fenomena hujan kontainer (container rain) serta jamur selama berminggu-minggu.",
+        "Silica gel konvensional (seperti white, blue, dan food grade) dirancang untuk perlindungan kelembapan di ruang tertutup berskala kecil hingga menengah, seperti kemasan makanan, obat-obatan, produk kulit, dan perangkat elektronik, dengan daya serap sekitar 30 hingga 40 persen dari beratnya. Sebaliknya, MasterDry Container Desiccant diformulasikan khusus menggunakan kalsium klorida tingkat tinggi untuk melindungi muatan selama pengiriman laut jarak jauh. Produk ini mampu menyerap uap air hingga lebih dari 300 persen dari beratnya dan langsung mengubah cairan menjadi gel kental sehingga tidak bocor, efektif mencegah fenomena hujan kontainer (container rain) serta jamur selama berminggu-minggu.",
     ),
     (
         "Bagaimana cara memilih jenis silicagel yang paling aman juga tepat sesuai spesifikasi produk saya?",
-        "Pemilihan jenis pengering harus disesuaikan langsung dengan karakteristik barang dan tingkat "
-        "sensitivitasnya terhadap kelembapan. Untuk produk konsumsi seperti makanan kering, suplemen, dan farmasi, "
-        "wajib menggunakan Silica Gel Food Grade atau Natural yang bebas bahan kimia beracun serta memenuhi standar "
-        "keamanan pangan. Untuk perangkat elektronik, mesin presisi, dan peralatan optik, Silica Gel Blue atau "
-        "Orange sangat ideal karena memiliki indikator perubahan warna yang memudahkan pemantauan saat media sudah "
-        "jenuh. Sementara itu, untuk pengiriman barang ekspor dalam kontainer ukuran 20 hingga 40 feet, penggunaan "
-        "MasterDry Container Desiccant menjadi solusi paling krusial dan ekonomis.",
+        "Pemilihan jenis pengering harus disesuaikan langsung dengan karakteristik barang dan tingkat sensitivitasnya terhadap kelembapan. Untuk produk konsumsi seperti makanan kering, suplemen, dan farmasi, wajib menggunakan Silica Gel Food Grade atau Natural yang bebas bahan kimia beracun serta memenuhi standar keamanan pangan. Untuk perangkat elektronik, mesin presisi, dan peralatan optik, Silica Gel Blue atau Orange sangat ideal karena memiliki indikator perubahan warna yang memudahkan pemantauan saat media sudah jenuh. Sementara itu, untuk pengiriman barang ekspor dalam kontainer ukuran 20 hingga 40 feet, penggunaan MasterDry Container Desiccant menjadi solusi paling krusial dan ekonomis.",
     ),
     (
         "Mengapa pengendalian kelembapan menggunakan produk DESICCANTO sangat menentukan kualitas pengiriman barang?",
-        "Fluktuasi suhu ekstrem antara siang dan malam selama proses penyimpanan di gudang maupun pelayaran laut "
-        "memicu kondensasi uap air yang merusak kualitas barang. Kelembapan berlebih menyebabkan korosi pada logam, "
-        "pertumbuhan jamur pada tekstil, kerusakan kemasan karton, hingga penurunan mutu bahan baku industri. "
-        "Produk silicagel dan MasterDry dari DESICCANTO bekerja aktif menurunkan dan menjaga kestabilan Relative "
-        "Humidity (RH) di bawah titik embun secara konsisten. Dengan kapasitas serap teruji, kemasan anti-sobek "
-        "berlapis ganda, serta ketersediaan stok siap kirim dari Surabaya ke seluruh Indonesia, risiko klaim retur "
-        "dan kerugian finansial perusahaan Anda dapat ditekan secara maksimal.",
+        "Fluktuasi suhu ekstrem antara siang dan malam selama proses penyimpanan di gudang maupun pelayaran laut memicu kondensasi uap air yang merusak kualitas barang. Kelembapan berlebih menyebabkan korosi pada logam, pertumbuhan jamur pada tekstil, kerusakan kemasan karton, hingga penurunan mutu bahan baku industri. Produk silicagel dan MasterDry dari DESICCANTO bekerja aktif menurunkan dan menjaga kestabilan Relative Humidity (RH) di bawah titik embun secara konsisten. Dengan kapasitas serap teruji, kemasan anti-sobek berlapis ganda, serta ketersediaan stok siap kirim dari Surabaya ke seluruh Indonesia, risiko klaim retur dan kerugian finansial perusahaan Anda dapat ditekan secara maksimal.",
     ),
 ]
 
-# Daftar produk untuk halaman Price List: (nama, SKU, estimasi harga IDR).
 CATALOG_PRODUCTS = [
     ("Silica Gel White Food Grade", "SG-WHITE", "15000"),
     ("Silica Gel Natural Zeolite", "SG-NATURAL", "12000"),
@@ -97,13 +78,8 @@ CATALOG_PRODUCTS = [
 ]
 PRICE_VALID_UNTIL = "2027-12-31"
 
-# Node Product hanya dibuat untuk halaman Price List (/price-list-products/).
-# Halaman produk lain (silica-gel-white, container-desiccant, dst.) tetap artikel.
 PRICE_LIST_SLUG = "price-list-products"
-
-# Halaman yang bukan artikel ilmiah: /articles/ adalah daftar artikel.
 ARCHIVE_SLUGS = {"articles"}
-# Halaman statis (tentang, kontak, legal). `page["is_legal"]` tetap dihormati.
 STATIC_SLUGS = {
     "hubungi-kami",
     "tentang-desiccanto",
@@ -141,7 +117,7 @@ def _abs(url: str) -> str:
 
 
 def extract_page_image(page: dict) -> str:
-    """Ambil gambar utama halaman; fallback ke DEFAULT_IMAGE."""
+    """Ambil gambar utama halaman; fallback ke DEFAULT_IMAGE (tidak pernah kosong)."""
     # 1. Key gambar umum dari scraper / WordPress API
     for key in ("image", "featured_image", "og_image", "thumbnail"):
         val = page.get(key)
@@ -164,12 +140,10 @@ def extract_page_image(page: dict) -> str:
             if match:
                 return _abs(match.group(1))
 
-    # 4. Fallback ke gambar default
     return DEFAULT_IMAGE
 
 
 def _wp_get(path: str, timeout: float = 15):
-    """GET ke WP REST API situs; None bila gagal (offline / API diblokir)."""
     req = urllib.request.Request(f"{DOMAIN}{path}", headers={"User-Agent": "Mozilla/5.0 (silicagel.id schema_builder)"})
     try:
         with urllib.request.urlopen(req, timeout=timeout) as resp:
@@ -189,7 +163,6 @@ def _featured_image(posts) -> str:
 
 
 def _unused_image(posts, used: set) -> str:
-    """Gambar unggulan pertama dari daftar artikel yang belum dipakai kategori lain."""
     for p in posts or []:
         img = _featured_image([p])
         if img and img not in used:
@@ -206,14 +179,7 @@ def _category_posts(cat_id: int, per_page: int = 10):
 
 
 def enrich_category_images(pages_data: list, timeout: float = 15) -> int:
-    """Beri gambar untuk halaman kategori yang belum punya gambar unggulan.
-
-    Halaman /category/... di WordPress tidak punya featured image sendiri, jadi
-    gambar diambil dari artikel pertama di kategori itu. Kategori yang kosong
-    memakai artikel pertama dari sub-kategorinya yang gambarnya belum dipakai
-    kategori lain. Halaman dengan gambar sendiri tidak diubah.
-    Return: jumlah halaman yang gambarnya berhasil diisi.
-    """
+    """Beri gambar untuk halaman kategori yang belum punya gambar unggulan."""
     targets = []
     used = set()
     for p in pages_data:
@@ -290,8 +256,8 @@ def _iso_date(value, fallback=None):
     return v
 
 
-def classify_page(clean_url: str, page: dict) -> tuple:
-    """Tentukan jenis halaman dari URL. Urutan penting: kategori dicek sebelum aturan lain."""
+def classify_page(clean_url: str, page: dict) -> str:
+    """Tentukan jenis halaman dari URL."""
     path = urlparse(clean_url).path.strip("/")
     slug = path.split("/")[-1] if path else ""
 
@@ -311,7 +277,7 @@ def classify_page(clean_url: str, page: dict) -> tuple:
 
 
 def build_crumbs(clean_url: str, title: str, title_by_url: dict):
-    """Breadcrumb mengikuti struktur URL. Beranda tidak diberi BreadcrumbList (minimal 2 item)."""
+    """Breadcrumb mengikuti struktur URL."""
     path = urlparse(clean_url).path.strip("/")
     if not path:
         return None
@@ -331,11 +297,7 @@ def build_crumbs(clean_url: str, title: str, title_by_url: dict):
 
 
 def _offer(clean_url, sku, price):
-    """Offer untuk satu produk di halaman Price List.
-
-    Sengaja tanpa hasMerchantReturnPolicy dan shippingDetails: retur & ongkir
-    bukan gratis / belum ada kebijakan tertulis, jadi tidak diklaim di schema.
-    """
+    """Offer untuk satu produk di halaman Price List."""
     sku_url = f"{clean_url}#{sku.lower()}"
     return {
         "@type": "Offer",
@@ -350,14 +312,7 @@ def _offer(clean_url, sku, price):
 
 
 def attach_category_items(pages_data: list, per_category: int = 10) -> int:
-    """Siapkan daftar artikel untuk ItemList di halaman kategori (tanpa jaringan).
-
-    Untuk setiap halaman /category/... (punya term_id), kumpulkan artikel terbaru
-    dari kategori itu beserta sub-kategorinya (maks. per_category, urutan WP).
-    Hasilnya: page["_items"] = [{url, name, date_modified}], dan
-    page["_latest_modified"] = tanggal modified terbaru di antara artikel itu.
-    Return: jumlah halaman kategori yang mendapat minimal 1 item.
-    """
+    """Siapkan daftar artikel untuk ItemList di halaman kategori (tanpa jaringan)."""
     children = defaultdict(list)
     cat_ids = set()
     for p in pages_data:
@@ -406,13 +361,23 @@ def build_schema_for_page(page: dict, title_by_url: dict = None) -> dict:
     clean_url = norm_url(page["url"])
     title = _text(page.get("title")) or clean_url
     desc = _text(page.get("summary")) or "Produsen dan distributor silica gel & desiccant di Surabaya."
+
+    # --- datePublished & dateModified selalu diisi, fallback jika kosong ---
     date_pub = _iso_date(page.get("date_published"))
     date_mod = _iso_date(page.get("date_modified"), date_pub) or _iso_date(page.get("_latest_modified"))
+    if not date_pub:
+        date_pub = date_mod or FALLBACK_DATE
+    if not date_mod:
+        date_mod = date_pub
 
     path = urlparse(clean_url).path.strip("/")
     slug = path.split("/")[-1] if path else ""
     kind = classify_page(clean_url, page)
     image_url = extract_page_image(page)
+
+    # Pastikan image_url tidak kosong
+    if not image_url or not image_url.startswith("http"):
+        image_url = DEFAULT_IMAGE
 
     org_id = f"{DOMAIN}/#organization"
     web_id = f"{DOMAIN}/#website"
@@ -436,11 +401,10 @@ def build_schema_for_page(page: dict, title_by_url: dict = None) -> dict:
         "inLanguage": "id-ID",
         "primaryImageOfPage": {"@type": "ImageObject", "url": image_url},
         "image": image_url,
+        "datePublished": date_pub,
+        "dateModified": date_mod,
+        "publisher": {"@id": org_id},
     }
-    if date_pub:
-        webpage_node["datePublished"] = date_pub
-    if date_mod or date_pub:
-        webpage_node["dateModified"] = date_mod or date_pub
     if path:
         webpage_node["breadcrumb"] = {"@id": crumb_id}
 
@@ -480,8 +444,7 @@ def build_schema_for_page(page: dict, title_by_url: dict = None) -> dict:
     if crumbs:
         graph.append({"@type": "BreadcrumbList", "@id": crumb_id, "itemListElement": crumbs})
 
-    # ItemList untuk halaman kategori: daftar artikel yang tampil di halaman itu
-    # (termasuk sub-kategori). Diisi oleh attach_category_items() / build_schemas.py.
+    # ItemList untuk kategori — hanya jika ada item
     cat_items = (page.get("_items") or []) if kind == "category" else []
     if cat_items:
         list_id = f"{clean_url}#itemlist"
@@ -505,7 +468,7 @@ def build_schema_for_page(page: dict, title_by_url: dict = None) -> dict:
             "isPartOf": {"@id": page_id},
         })
 
-    # FAQPage hanya di beranda: 3 tanya-jawab accordion yang tampil di halaman.
+    # FAQPage hanya di beranda
     if kind == "home" and HOME_FAQ:
         graph.append({
             "@type": "FAQPage",
@@ -574,10 +537,9 @@ def build_schema_for_page(page: dict, title_by_url: dict = None) -> dict:
             "publisher": {"@id": org_id},
             "mainEntityOfPage": {"@id": page_id},
             "inLanguage": "id-ID",
+            "datePublished": date_pub,
+            "dateModified": date_mod,
         }
-        if date_pub:
-            article["datePublished"] = date_pub
-            article["dateModified"] = date_mod or date_pub
         graph.append(article)
 
     return {"@context": SCHEMA_BASE, "@graph": graph}
@@ -589,7 +551,7 @@ def save_schemas_json(pages_data: list, output_file: str = "schemas.json", enric
             n = enrich_category_images(pages_data)
             if n:
                 print(f"Gambar kategori diisi dari artikel: {n} URL.")
-        except Exception as exc:  # jangan gagalkan generate hanya karena jaringan
+        except Exception as exc:
             print(f"PERINGATAN: gagal mengisi gambar kategori: {exc}")
 
     attach_category_items(pages_data)
