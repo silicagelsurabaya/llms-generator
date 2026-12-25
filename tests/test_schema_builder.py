@@ -14,7 +14,6 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import schema_builder as sb  # noqa: E402
 from schema_builder import (  # noqa: E402
     DEFAULT_IMAGE,
-    FALLBACK_DATE,
     LOGO_URL,
     build_schema_for_page,
     classify_page,
@@ -121,10 +120,10 @@ class BuildSchemaTest(unittest.TestCase):
         self.assertEqual(web["@type"], "WebPage")
         self.assertEqual(web["datePublished"], "2026-08-13T14:00:34+07:00")
         self.assertEqual(web["dateModified"], "2026-10-19T12:35:08+07:00")
-        # Tanpa tanggal di data sumber, memakai FALLBACK_DATE.
+        # Tanpa tanggal di data sumber, kunci tanggal tidak dikarang.
         plain = build_schema_for_page(page(f"{D}/silica-gel-white/"))["@graph"][2]
-        self.assertEqual(plain["datePublished"], FALLBACK_DATE)
-        self.assertEqual(plain["dateModified"], FALLBACK_DATE)
+        self.assertNotIn("dateModified", plain)
+        self.assertNotIn("datePublished", plain)
 
     def test_breadcrumb_kategori_mengikuti_url(self):
         puppeteer = {
@@ -165,11 +164,11 @@ class BuildSchemaTest(unittest.TestCase):
         self.assertEqual(wp["description"], "Isi & ringkasan.")
         self.assertNotIn("<", wp["description"])
 
-    def test_artikel_tanpa_tanggal_memakai_fallback(self):
+def test_artikel_tanpa_tanggal_tidak_mengarang_tanggal(self):
         s = build_schema_for_page(page(f"{D}/tanpa-tanggal/"))
         art = nodes(s, "TechArticle")[0]
-        self.assertEqual(art["datePublished"], FALLBACK_DATE)
-        self.assertEqual(art["dateModified"], FALLBACK_DATE)
+        self.assertNotIn("datePublished", art)
+        self.assertNotIn("dateModified", art)
 
     def test_halaman_produk_selain_price_list_adalah_artikel(self):
         for slug in ("silica-gel-white", "container-desiccant", "bio-based-desiccant", "scented-desiccant"):
@@ -330,8 +329,8 @@ class CategoryItemListTest(unittest.TestCase):
         # tanpa item (kategori kosong) tidak ada ItemList & tanggal memakai FALLBACK_DATE
         kosong = build_schema_for_page(pages[5], {})
         self.assertEqual(nodes(kosong, "ItemList"), [])
-        self.assertEqual(kosong["@graph"][2]["datePublished"], FALLBACK_DATE)
-        self.assertEqual(kosong["@graph"][2]["dateModified"], FALLBACK_DATE)
+        self.assertNotIn("datePublished", kosong["@graph"][2])
+        self.assertNotIn("dateModified", kosong["@graph"][2])
 
     def test_kategori_tanpa_term_id_tidak_berubah(self):
         s = build_schema_for_page(page(f"{D}/category/application/", "Application"))
