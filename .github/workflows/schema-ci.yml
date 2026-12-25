@@ -5,8 +5,10 @@ on:
     paths:
       - "schema_builder.py"
       - "generate_llms.py"
+      - "build_schemas.py"
       - "validate_schemas.py"
       - "tests/test_schema_builder.py"
+      - "tests/test_build_schemas.py"
       - ".github/workflows/schema-ci.yml"
   push:
     branches:
@@ -14,8 +16,10 @@ on:
     paths:
       - "schema_builder.py"
       - "generate_llms.py"
+      - "build_schemas.py"
       - "validate_schemas.py"
       - "tests/test_schema_builder.py"
+      - "tests/test_build_schemas.py"
       - ".github/workflows/schema-ci.yml"
   workflow_dispatch:
 
@@ -32,9 +36,26 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-          
+
+      - name: Syntax & import smoke check
+        run: |
+          python3 -m py_compile schema_builder.py build_schemas.py validate_schemas.py tests/test_schema_builder.py tests/test_build_schemas.py
+          python3 - <<'PY'
+          import inspect
+          import schema_builder as sb
+
+          print("schema_builder file:", sb.__file__)
+          required = ("build_schema_for_page", "save_schemas_json", "DEFAULT_IMAGE", "FALLBACK_DATE", "LOGO_URL")
+          missing = [name for name in required if not hasattr(sb, name)]
+          assert not missing, f"Missing attributes in schema_builder: {missing}"
+          for fn_name in ("build_schema_for_page", "save_schemas_json"):
+              fn = getattr(sb, fn_name)
+              assert callable(fn), f"{fn_name} is not callable"
+              print(f"{fn_name}{inspect.signature(fn)}")
+          PY
+
       - name: Run unit tests (offline)
-        run: python3 -m unittest discover -s tests -v
+        run: python3 -tt -m unittest discover -s tests -v
 
       - name: Build sample schemas.json (no network)
         run: |
