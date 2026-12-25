@@ -466,12 +466,13 @@ def build_schema_for_page(page: dict, title_by_url: dict = None) -> dict:
             "isPartOf": {"@id": page_id},
         })
 
-    if kind == "home" and HOME_FAQ:
+if kind == "home" and HOME_FAQ:
         graph.append({
             "@type": "FAQPage",
             "@id": f"{clean_url}#faq",
             "url": clean_url,
             "name": f"FAQ — {title}",
+            "image": image_url,
             "isPartOf": {"@id": web_id},
             "about": {"@id": org_id},
             "inLanguage": "id-ID",
