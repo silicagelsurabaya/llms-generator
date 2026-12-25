@@ -1,0 +1,95 @@
+name: Schema JSON-LD CI
+
+on:
+  pull_request:
+    paths:
+      - "schema_builder.py"
+      - "generate_llms.py"
+      - "validate_schemas.py"
+      - "tests/test_schema_builder.py"
+      - ".github/workflows/schema-ci.yml"
+  push:
+    branches:
+      - main
+    paths:
+      - "schema_builder.py"
+      - "generate_llms.py"
+      - "validate_schemas.py"
+      - "tests/test_schema_builder.py"
+      - ".github/workflows/schema-ci.yml"
+  workflow_dispatch:
+
+jobs:
+  verify-schema:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Run unit tests (offline)
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Build sample schemas.json (no network)
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          from unittest import mock
+          import schema_builder as sb
+
+          sample_pages = [
+              {
+                  "url": "https://silicagel.id/",
+                  "title": "SILICAGEL.ID — Silica Gel & Desiccant Surabaya",
+                  "summary": "Produsen dan distributor silica gel & desiccant di Surabaya.",
+                  "date_published": "2026-01-10T08:00:00",
+                  "date_modified": "2026-10-19T12:35:08",
+              },
+              {
+                  "url": "https://silicagel.id/price-list-products/",
+                  "title": "Price List Products",
+                  "summary": "Daftar harga silica gel dan container desiccant.",
+              },
+              {
+                  "url": "https://silicagel.id/kalkulator-silica-gel-dan-desiccant/",
+                  "title": "Kalkulator Silica Gel & Desiccant",
+                  "summary": "Hitung kebutuhan desiccant berdasarkan volume ruang.",
+              },
+              {
+                  "url": "https://silicagel.id/silica-gel-white/",
+                  "title": "Silica Gel White Food Grade",
+                  "summary": "Penyerap kelembapan aman untuk pangan.",
+                  "date_published": "2026-08-13T14:00:34",
+                  "date_modified": "2026-10-19T12:35:08",
+              },
+              {
+                  "url": "https://silicagel.id/tanpa-tanggal/",
+                  "title": "Artikel Tanpa Tanggal",
+                  "summary": "Uji artikel tanpa metadata tanggal.",
+              },
+              {
+                  "url": "https://silicagel.id/category/silica-gel-products/",
+                  "title": "Silica Gel Products",
+                  "summary": "Kategori produk silica gel.",
+                  "term_id": 10,
+                  "parent": 0,
+              },
+          ]
+
+          pages_path = Path("ci_pages.json")
+          pages_path.write_text(json.dumps(sample_pages, ensure_ascii=False, indent=2), encoding="utf-8")
+
+          with mock.patch.object(sb, "_wp_get", side_effect=AssertionError("Network access blocked in CI")):
+              sb.save_schemas_json(sample_pages, "schemas.json", enrich=False)
+          PY
+
+      - name: Validate schemas.json offline
+        run: python3 validate_schemas.py schemas.json
