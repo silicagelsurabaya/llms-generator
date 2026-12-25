@@ -324,15 +324,6 @@ def attach_category_items(pages_data: list, per_category: int = 10) -> int:
         cat_ids.add(p["term_id"])
         children[p.get("parent") or 0].append(p["term_id"])
 
-def descendants(cat_id, seen=None):
-    seen = seen if seen is not None else set()
-    if cat_id in seen:
-        return []
-    seen.add(cat_id)
-    out = [cat_id]
-    for kid in children.get(cat_id, []):
-        out.extend(descendants(kid, seen))
-    return out
     def descendants(cat_id, seen=None):
         seen = seen if seen is not None else set()
         if cat_id in seen:
