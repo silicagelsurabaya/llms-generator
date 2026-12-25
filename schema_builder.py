@@ -364,11 +364,12 @@ def build_schema_for_page(page: dict, title_by_url: dict = None) -> dict:
 
     # --- datePublished & dateModified selalu diisi, fallback jika kosong ---
     date_pub = _iso_date(page.get("date_published"))
-    date_mod = _iso_date(page.get("date_modified"), date_pub) or _iso_date(page.get("_latest_modified"))
-    if not date_pub:
-        date_pub = date_mod or FALLBACK_DATE
-    if not date_mod:
-        date_mod = date_pub
+    date_mod = _iso_date(page.get("date_modified")) or _iso_date(page.get("_latest_modified"))
+
+    if date_pub:
+        webpage_node["datePublished"] = date_pub
+    if date_mod:
+        webpage_node["dateModified"] = date_mod
 
     path = urlparse(clean_url).path.strip("/")
     slug = path.split("/")[-1] if path else ""
@@ -537,8 +538,12 @@ def build_schema_for_page(page: dict, title_by_url: dict = None) -> dict:
             "publisher": {"@id": org_id},
             "mainEntityOfPage": {"@id": page_id},
             "inLanguage": "id-ID",
-            "datePublished": date_pub,
-            "dateModified": date_mod,
+        art_pub = date_pub or FALLBACK_DATE
+        art_mod = date_mod or art_pub
+        article = {
+            ...
+            "datePublished": art_pub,
+            "dateModified": art_mod,
         }
         graph.append(article)
 
