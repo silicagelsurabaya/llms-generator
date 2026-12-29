@@ -6,8 +6,8 @@ import requests
 
 # ================= KONFIGURASI =================
 DOMAIN = "https://silicagel.id"
-SITEMAP_FILE = "sitemap_index.xml"
-SITEMAP_URL = f"{DOMAIN}/{SITEMAP_FILE}"
+SITEMAP_FILE = "sitemaps.xml"
+SITEMAP_URL = f"{DOMAIN}/{https://silicagel.id/sitemaps.xml}"
 
 # 1 worker & jeda 2.5 dtk agar aman dari rate-limit origin / Cloudflare
 MAX_WORKERS = 1
