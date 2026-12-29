@@ -9,13 +9,17 @@ DOMAIN = "https://silicagel.id"
 SITEMAP_FILE = "sitemap_index.xml"
 SITEMAP_URL = f"{DOMAIN}/{SITEMAP_FILE}"
 
-MAX_WORKERS = 5
+# Gunakan 1 worker & jeda 2 detik agar tidak memicu bypass/rate-limit HCDN Hostinger
+MAX_WORKERS = 1
 TIMEOUT = 15
-DELAY_PER_REQ = 0.2
-# Dua putaran: putaran 1 membentuk cache halaman di LiteSpeed (origin),
-# putaran 2 memastikan edge HCDN sudah HIT (MISS pertama per edge itu normal).
+DELAY_PER_REQ = 2.0
 PASSES = 2
-USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+
+# Samakan dengan User-Agent Mobile Lighthouse agar cache mobile ikut terisi
+USER_AGENT = (
+    "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) "
+    "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36"
+)
 # ===============================================
 
 logging.basicConfig(
@@ -24,17 +28,18 @@ logging.basicConfig(
     datefmt="%Y-%m-%d %H:%M:%S"
 )
 
-session = requests.Session()
-session.headers.update({
+HEADERS = {
     "User-Agent": USER_AGENT,
-    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
-    "Accept-Encoding": "gzip, deflate, br"
-})
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8",
+    "Accept-Language": "id-ID,id;q=0.9,en-US;q=0.8,en;q=0.7",
+    "Accept-Encoding": "gzip, deflate",
+    "Cache-Control": "no-transform"
+}
 
 def fetch_urls_from_sitemap(sitemap_url: str) -> list[str]:
     urls = []
     try:
-        resp = session.get(sitemap_url, timeout=TIMEOUT)
+        resp = requests.get(sitemap_url, headers=HEADERS, timeout=TIMEOUT)
         resp.raise_for_status()
 
         xml_text = resp.text.lstrip()
@@ -66,15 +71,14 @@ def warm_url(url: str) -> tuple[str, int, str, float]:
     start = time.time()
     try:
         time.sleep(DELAY_PER_REQ)
-        resp = session.get(url, timeout=TIMEOUT)
+        # Gunakan requests.get() langsung (tanpa Session) agar cookie tidak tersimpan & memicu bypass cache
+        resp = requests.get(url, headers=HEADERS, timeout=TIMEOUT, allow_redirects=True)
         elapsed = round(time.time() - start, 2)
-        cache_status = (
-            resp.headers.get("X-HCDN-Cache-Status") or
-            resp.headers.get("X-LiteSpeed-Cache") or
-            resp.headers.get("CF-Cache-Status") or
-            resp.headers.get("X-Cache") or
-            "N/A"
-        )
+
+        hcdn = resp.headers.get("X-HCDN-Cache-Status", "-")
+        lscache = resp.headers.get("X-LiteSpeed-Cache", "-")
+        cache_status = f"HCDN:{hcdn} | LS:{lscache}"
+
         return url, resp.status_code, cache_status, elapsed
     except Exception as e:
         elapsed = round(time.time() - start, 2)
@@ -93,12 +97,12 @@ def warm_pass(urls: list[str], label: str) -> dict[str, int]:
             status_count[cache_header] = status_count.get(cache_header, 0) + 1
             if status == 200:
                 sukses += 1
-                logging.info(f"[{label} {i}/{total_urls}] {status} | Cache: {cache_header} | {duration}s | {url}")
+                logging.info(f"[{label} {i}/{total_urls}] {status} | {cache_header} | {duration}s | {url}")
             else:
                 gagal += 1
                 logging.warning(f"[{label} {i}/{total_urls}] {status} | {cache_header} | {duration}s | {url}")
 
-    logging.info(f"[{label}] Total: {total_urls} | Sukses: {sukses} | Gagal: {gagal} | Status cache: {status_count}")
+    logging.info(f"[{label}] Total: {total_urls} | Sukses: {sukses} | Gagal: {gagal} | Status: {status_count}")
     return status_count
 
 def main():
@@ -113,6 +117,8 @@ def main():
     logging.info(f"Ditemukan {len(urls)} URL. Memulai penyapuan dengan {MAX_WORKERS} worker...")
     for p in range(1, PASSES + 1):
         warm_pass(urls, f"putaran {p}/{PASSES}")
+        if p < PASSES:
+            time.sleep(5)  # Jeda singkat antar putaran agar edge cache selesai menulis
 
     logging.info(f"Selesai! Waktu total: {round(time.time() - start_all, 2)} detik.")
 
