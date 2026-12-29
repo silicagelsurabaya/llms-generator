@@ -9,7 +9,7 @@ DOMAIN = "https://silicagel.id"
 SITEMAP_FILE = "sitemap_index.xml"
 SITEMAP_URL = f"{DOMAIN}/{SITEMAP_FILE}"
 
-# 1 worker & jeda 2.5 dtk agar aman dari proteksi rate-limit / bypass HCDN Hostinger
+# 1 worker & jeda 2.5 dtk agar aman dari rate-limit origin / Cloudflare
 MAX_WORKERS = 1
 TIMEOUT = 15
 DELAY_PER_REQ = 2.5
@@ -79,9 +79,9 @@ def warm_url(url: str) -> tuple[str, int, str, float]:
         resp = fetch_clean(url)
         elapsed = round(time.time() - start, 2)
 
-        hcdn = resp.headers.get("X-HCDN-Cache-Status", "-")
+        cf_status = resp.headers.get("CF-Cache-Status", "-")
         lscache = resp.headers.get("X-LiteSpeed-Cache", "-")
-        cache_status = f"HCDN:{hcdn} | LS:{lscache}"
+        cache_status = f"CF:{cf_status} | LS:{lscache}"
 
         return url, resp.status_code, cache_status, elapsed
     except Exception as e:
@@ -131,3 +131,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
