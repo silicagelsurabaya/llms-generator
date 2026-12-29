@@ -17,7 +17,7 @@ load_dotenv()
 
 # ================= KONFIGURASI =================
 BASE_URL = "https://silicagel.id"
-SITEMAP_INDEX_URL = f"{BASE_URL}/sitemap_index.xml"
+SITEMAP_INDEX_URL = f"{BASE_URL}/sitemaps.xml"
 WP_API_BASE = f"{BASE_URL}/wp-json/wp/v2"
 SITE_NAME = "SILICAGEL.ID — CV. Desiccanto"
 SITE_SUMMARY = (
@@ -29,7 +29,7 @@ GEMINI_MODEL = "gemini-3.5-flash-lite"
 # ================= TEMPLATE llms.txt (format lama yang lengkap & rapi) =================
 # Tautan memakai berkas .md; daftar & urutan kelompok mengikuti llms.txt lama (9 Des 2026).
 # URL yang dulu bermasalah sudah dikoreksi: silica-gel-surabaya -> silica-gel-di-surabaya,
-# artikel -> articles, dan silica-gel-white-sachet-dan-curah dibuang (tidak ada di sitemap).
+# artikel -> articles.
 LLMS_TXT_TITLE = "SILICAGEL.ID | Silica Gel dan Desiccant Indonesia"
 
 LLMS_TXT_SUMMARY = (
@@ -58,6 +58,7 @@ LLMS_TXT_GROUPS = [
         ("Silica Gel Surabaya", "silica-gel-di-surabaya.md", "Ringkasan seluruh varian silica gel dan industrial desiccant yang tersedia di Surabaya beserta aplikasi industrinya."),
         ("Silica Gel White", "silica-gel-white.md", "Penyerap lembap putih non-indikator untuk kemasan makanan, farmasi, dan produk non-makanan."),
         ("Silica Gel White Surabaya", "silica-gel-white-surabaya.md", "Pasokan dan spesifikasi teknis silica gel white dari fasilitas Desiccanto di Surabaya."),
+        ("Silica Gel White Sachet dan Curah", "silica-gel-white-sachet-dan-curah.md", "Spesifikasi produk silica gel white kemasan sachet hingga curah untuk kebutuhan industri dan pengemasan."),
         ("Silica Gel Blue: Panduan Pemakaian Aman", "silica-gel-blue.md", "Cara kerja perubahan warna indikator biru ke merah muda serta batas aman penggunaannya."),
         ("Silica Gel Blue Kamera", "silica-gel-blue-kamera.md", "Pemakaian silica gel blue di dry box untuk mencegah jamur pada lensa dan peralatan optik."),
         ("Silica Gel Orange", "silica-gel-orange.md", "Desiccant indikator bebas kobalt yang berubah dari oranye ke hijau saat jenuh, ramah lingkungan untuk industri dan laboratorium."),

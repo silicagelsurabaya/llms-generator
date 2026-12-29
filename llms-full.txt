@@ -3987,9 +3987,9 @@ URL: https://silicagel.id/silica-gel-blue/
       "inLanguage": "id-ID",
       "primaryImageOfPage": {
         "@type": "ImageObject",
-        "url": "https://silicagel.id/wp-content/uploads/2026/08/sgb-ilustrasi-3.webp"
+        "url": "https://silicagel.id/wp-content/uploads/2026/10/silica-gel-desiccant-surabaya-silicagel-id.webp"
       },
-      "image": "https://silicagel.id/wp-content/uploads/2026/08/sgb-ilustrasi-3.webp",
+      "image": "https://silicagel.id/wp-content/uploads/2026/10/silica-gel-desiccant-surabaya-silicagel-id.webp",
       "datePublished": "2026-08-22T00:00:00+07:00",
       "dateModified": "2026-11-03T11:02:05+07:00",
       "publisher": {
@@ -4023,7 +4023,7 @@ URL: https://silicagel.id/silica-gel-blue/
       "headline": "Silica Gel Blue: Panduan Pemakaian Aman",
       "description": "Silica gel blue sering dianggap sebagai versi \"lebih pintar\" dari silica gel biasa karena dapat berubah warna ketika menyerap kelembapan. Namun, ada satu kesalahan umum yang masih sering terjadi: perubahan warna dianggap sebagai ukuran pasti bahwa silica gel sudah tidak mampu menyerap air lagi. Padahal, warna pada silica gel blue lebih tepat dipahami sebagai sinyal … Baca Selengkapnya",
       "image": [
-        "https://silicagel.id/wp-content/uploads/2026/08/sgb-ilustrasi-3.webp"
+        "https://silicagel.id/wp-content/uploads/2026/10/silica-gel-desiccant-surabaya-silicagel-id.webp"
       ],
       "url": "https://silicagel.id/silica-gel-blue/",
       "author": {
