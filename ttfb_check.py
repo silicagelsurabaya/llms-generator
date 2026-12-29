@@ -1,17 +1,4 @@
-"""Cek TTFB + status cache untuk SEMUA URL di sitemap silicagel.id.
-
-Dijalankan sesudah warm_cache.py, jadi angka TTFB yang dicatat adalah kondisi
-cache hangat. Tanpa browser (hanya requests) -> ringan untuk seluruh URL sitemap.
-
-Output:
-- tabel ringkasan di log Actions,
-- ringkasan Markdown di GITHUB_STEP_SUMMARY (bila ada),
-- file ttfb-report.json (diunggah sebagai artifact).
-
-Exit code 1 hanya bila ada URL non-200 atau lebih dari MAX_SLOW_RATIO URL
-masih lambat (> WARN_TTFB_MS) sesudah warm — supaya job tidak gagal hanya
-karena satu halaman kebetulan MISS.
-"""
+"""Cek TTFB + status cache (Cloudflare & LiteSpeed) untuk SEMUA URL di sitemap silicagel.id."""
 import json
 import os
 import statistics
@@ -37,7 +24,6 @@ def check(url):
     try:
         time.sleep(DELAY_PER_REQ)
         resp = fetch_clean(url)
-        # resp.elapsed = waktu sampai header respons diterima (TTFB), tanpa body.
         ttfb_ms = round(resp.elapsed.total_seconds() * 1000)
         return {
             "url": url,
@@ -45,17 +31,17 @@ def check(url):
             "ttfb_ms": ttfb_ms,
             "final_url": resp.url,
             "ls_cache": (resp.headers.get("X-LiteSpeed-Cache") or "").lower(),
-            "hcdn": (resp.headers.get("X-HCDN-Cache-Status") or "").upper(),
+            "cf_cache": (resp.headers.get("CF-Cache-Status") or "").upper(),
             "error": None,
         }
-    except Exception as exc:  # noqa: BLE001 - laporkan apa pun yang gagal
+    except Exception as exc:
         return {
             "url": url,
             "status": 0,
             "ttfb_ms": round((time.perf_counter() - start) * 1000),
             "final_url": url,
             "ls_cache": "",
-            "hcdn": "",
+            "cf_cache": "",
             "error": str(exc)[:200],
         }
 
@@ -100,7 +86,7 @@ def main():
     blocked = sum(1 for r in results if r["status"] in (403, 429))
     slow = [r for r in ok if r["ttfb_ms"] > WARN_TTFB_MS]
     ttfb_all = [r["ttfb_ms"] for r in results]
-    hcdn_hit = sum(1 for r in ok if r["hcdn"] == "HIT")
+    cf_hit = sum(1 for r in ok if r["cf_cache"] == "HIT")
     ls_hit = sum(1 for r in ok if r["ls_cache"] == "hit")
 
     summary = {
@@ -117,12 +103,12 @@ def main():
             "max": max(ttfb_all) if ttfb_all else 0,
         },
         "cache": {
-            "hcdn_hit": hcdn_hit,
-            "hcdn_miss_or_other": len(ok) - hcdn_hit,
+            "cf_hit": cf_hit,
+            "cf_miss_or_other": len(ok) - cf_hit,
             "litespeed_hit": ls_hit,
         },
         "slowest": [
-            {"url": r["url"], "ttfb_ms": r["ttfb_ms"], "hcdn": r["hcdn"], "ls_cache": r["ls_cache"]}
+            {"url": r["url"], "ttfb_ms": r["ttfb_ms"], "cf_cache": r["cf_cache"], "ls_cache": r["ls_cache"]}
             for r in results[:10]
         ],
         "results": results,
@@ -135,15 +121,15 @@ def main():
         "",
         f"- Diperiksa: **{len(results)}** URL | HTTP 200: **{len(ok)}** | non-200: **{len(bad)}**",
         f"- TTFB median **{summary['ttfb_ms']['median']} ms** | p95 **{summary['ttfb_ms']['p95']} ms** | maks **{summary['ttfb_ms']['max']} ms**",
-        f"- HCDN HIT: **{hcdn_hit}/{len(ok)}** | LiteSpeed hit: **{ls_hit}/{len(ok)}** | lambat (> {WARN_TTFB_MS} ms): **{len(slow)}**",
+        f"- Cloudflare HIT: **{cf_hit}/{len(ok)}** | LiteSpeed hit: **{ls_hit}/{len(ok)}** | lambat (> {WARN_TTFB_MS} ms): **{len(slow)}**",
         "",
         "### 10 URL paling lambat",
         "",
-        "| TTFB (ms) | HCDN | LiteSpeed | URL |",
+        "| TTFB (ms) | Cloudflare | LiteSpeed | URL |",
         "| ---: | --- | --- | --- |",
     ]
     for r in summary["slowest"]:
-        lines.append(f"| {r['ttfb_ms']} | {r['hcdn'] or '-'} | {r['ls_cache'] or '-'} | {r['url']} |")
+        lines.append(f"| {r['ttfb_ms']} | {r['cf_cache'] or '-'} | {r['ls_cache'] or '-'} | {r['url']} |")
     if bad:
         lines += ["", "### Non-200", "", "| Status | URL | Error |", "| ---: | --- | --- |"]
         for r in bad[:20]:
@@ -165,3 +151,4 @@ def main():
 
 if __name__ == "__main__":
     sys.exit(main())
+
