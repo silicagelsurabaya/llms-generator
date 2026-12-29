@@ -1,8 +1,7 @@
 """Cek TTFB + status cache untuk SEMUA URL di sitemap silicagel.id.
 
-Dijalankan sesudah warm_cache.py (lihat .github/workflows/cache-warm.yml,
-tiap 15 menit), jadi angka TTFB yang dicatat adalah kondisi cache hangat.
-Tanpa browser (hanya requests) -> ringan untuk seluruh URL sitemap.
+Dijalankan sesudah warm_cache.py, jadi angka TTFB yang dicatat adalah kondisi
+cache hangat. Tanpa browser (hanya requests) -> ringan untuk seluruh URL sitemap.
 
 Output:
 - tabel ringkasan di log Actions,
@@ -21,11 +20,11 @@ import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 from warm_cache import (
+    DELAY_PER_REQ,
     MAX_WORKERS,
     SITEMAP_URL,
-    TIMEOUT,
+    fetch_clean,
     fetch_urls_from_sitemap,
-    session,
 )
 
 WARN_TTFB_MS = 1500      # setelah warm seharusnya < 1 dtk; di atas 1,5 dtk dicatat lambat
@@ -36,10 +35,8 @@ REPORT_FILE = "ttfb-report.json"
 def check(url):
     start = time.perf_counter()
     try:
-        # Jeda antar-request (MAX_WORKERS=1, DELAY_PER_REQ=2.5 dtk di warm_cache.py):
-        # cek TTFB tidak boleh membanjiri origin / memicu 429 sesudah warm.
-        time.sleep(2.5)
-        resp = session.get(url, timeout=TIMEOUT, allow_redirects=True)
+        time.sleep(DELAY_PER_REQ)
+        resp = fetch_clean(url)
         # resp.elapsed = waktu sampai header respons diterima (TTFB), tanpa body.
         ttfb_ms = round(resp.elapsed.total_seconds() * 1000)
         return {
@@ -77,15 +74,25 @@ def main():
         print(f"Tidak ada URL di sitemap {SITEMAP_URL}", file=sys.stderr)
         return 1
 
-    # Pengaman: hentikan lebih awal bila sudah diblokir (403/429 beruntun),
-    # supaya tidak memperpanjang blokir dengan puluhan request sia-sia.
-
     print(f"Cek TTFB {len(urls)} URL dari {SITEMAP_URL} ...")
     results = []
+    consecutive_blocked = 0
+
     with ThreadPoolExecutor(max_workers=MAX_WORKERS) as pool:
         futures = {pool.submit(check, u): u for u in urls}
         for fut in as_completed(futures):
-            results.append(fut.result())
+            res = fut.result()
+            results.append(res)
+            if res["status"] in (403, 429):
+                consecutive_blocked += 1
+                if consecutive_blocked >= 3:
+                    print("Terdeteksi blokir 403/429 beruntun, menghentikan sisa pengecekan.", file=sys.stderr)
+                    for pending in futures:
+                        pending.cancel()
+                    break
+            else:
+                consecutive_blocked = 0
+
     results.sort(key=lambda r: r["ttfb_ms"], reverse=True)
 
     ok = [r for r in results if r["status"] == 200]
