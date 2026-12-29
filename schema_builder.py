@@ -23,9 +23,9 @@ from urllib.parse import urlparse
 
 DOMAIN = "https://silicagel.id"
 SCHEMA_BASE = "https://schema.org"
-DEFAULT_IMAGE = f"{DOMAIN}/wp-content/uploads/2026/10/silica-gel-desiccant-surabaya-silicagel-id.webp"
+DEFAULT_IMAGE = f"{DOMAIN}/wp-content/uploads/2026/12/home-page-SILICAGEL-ID-1024x721-1.webp"
 # Logo resmi ringan (140x140 WebP, ~1,7 KB) untuk Organization.logo
-LOGO_URL = f"{DOMAIN}/wp-content/uploads/2026/12/140x140-silicagel-id.webp"
+LOGO_URL = f"{DOMAIN}/wp-content/uploads/2026/12/desiccant-by-Desiccanto.webp"
 
 # Konstanta fallback dipertahankan untuk kompatibilitas; tidak disuntikkan ke halaman kosong.
 FALLBACK_DATE = "2026-01-01T00:00:00+07:00"
