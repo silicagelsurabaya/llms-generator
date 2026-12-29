@@ -4,14 +4,6 @@ name: Lighthouse Audit (Core Web Vitals)
 # untuk 15 URL penting (lihat .lighthouserc.json) dengan Lighthouse versi mobile.
 # Hasil berupa laporan HTML/JSON di artifact "lighthouse-report" dan ringkasan
 # skor di tab Actions (GITHUB_STEP_SUMMARY).
-#
-# Dijadwalkan 20:17 UTC (03:17 WIB). Workflow ini memanaskan sendiri cache
-# semua URL sitemap (warm_cache.py) lalu mengukur TTFB (ttfb_check.py) SEBELUM
-# Lighthouse, supaya audit selalu mengukur kondisi cache HIT. Cron GitHub
-# Actions sering tertunda 1,5–6 jam (terlihat 20–21 Des: jadwal 01:35/01:52
-# UTC baru jalan 06:58–07:57 UTC), jadi tidak bisa mengandalkan urutan
-# cache-warm.yml -> lighthouse.yml.
-# 15 URL x ~45 dtk = ~12 menit; warm ~6 menit + TTFB ~3 menit; total ~15 menit.
 on:
   schedule:
     - cron: '30 0 * * *' # setiap hari 07:30 WIB
@@ -27,7 +19,7 @@ concurrency:
 jobs:
   lighthouse:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 55
 
     steps:
       - name: Checkout repository
@@ -37,7 +29,6 @@ jobs:
         uses: actions/setup-python@v6
         with:
           python-version: "3.11"
-          # cache: pip sengaja tidak dipakai — repo ini tidak punya requirements.txt.
 
       - name: Pasang dependensi (requests)
         run: pip install requests
@@ -46,21 +37,22 @@ jobs:
         run: python warm_cache.py
 
       - name: Cek TTFB semua URL sitemap
-        # Gagal di sini (mis. banyak URL lambat/non-200) tidak boleh membatalkan
-        # audit Lighthouse; ringkasannya tetap masuk ke tab Summary.
         continue-on-error: true
         run: python ttfb_check.py
 
       - name: Siapkan Node.js
-        # @lhci/cli 0.18.0 (Lighthouse 13.9.0) butuh Node >= 22.19. Tanpa ini
-        # runner memakai Node bawaannya dan versi lama LHCI (0.14.0/Lighthouse
-        # 12.1.0) tidak andal dengan Chrome 159 -> NO_FCP.
         uses: actions/setup-node@v6
         with:
           node-version: '24'
 
       - name: Jalankan Lighthouse CI (mobile, 15 URL)
-        run: npx --yes @lhci/cli@0.18.0 autorun --config=.lighthouserc.json
+        run: |
+          mkdir -p /tmp/lhci && cd /tmp/lhci
+          npm init -y
+          npm pkg set overrides.https-proxy-agent="9.1.1"
+          npm install @lhci/cli@0.18.0
+          cd "$GITHUB_WORKSPACE"
+          /tmp/lhci/node_modules/.bin/lhci autorun --config=.lighthouserc.json
 
       - name: Ringkasan skor Lighthouse
         if: always()
@@ -95,7 +87,7 @@ jobs:
         with:
           name: lighthouse-report
           path: .lighthouseci
-          include-hidden-files: true   # .lighthouseci adalah folder titik; upload-artifact v4+ melewatinya tanpa ini
+          include-hidden-files: true
           if-no-files-found: ignore
 
       - name: Upload laporan TTFB
@@ -106,4 +98,3 @@ jobs:
           path: ttfb-report.json
           retention-days: 7
           if-no-files-found: ignore
-
