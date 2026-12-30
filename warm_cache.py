@@ -7,7 +7,7 @@ import requests
 # ================= KONFIGURASI =================
 DOMAIN = "https://silicagel.id"
 SITEMAP_FILE = "sitemaps.xml"
-SITEMAP_URL = f"{DOMAIN}/{https://silicagel.id/sitemaps.xml}"
+SITEMAP_URL = f"{DOMAIN}/{SITEMAP_FILE}"
 
 # 1 worker & jeda 2.5 dtk agar aman dari rate-limit origin / Cloudflare
 MAX_WORKERS = 1
@@ -34,11 +34,9 @@ logging.basicConfig(
     datefmt="%Y-%m-%d %H:%M:%S"
 )
 
-
 def fetch_clean(url: str) -> requests.Response:
     """Request stateless tanpa Session agar cookie dari server tidak disimpan & memicu cache bypass."""
     return requests.get(url, headers=DEFAULT_HEADERS, timeout=TIMEOUT, allow_redirects=True)
-
 
 def fetch_urls_from_sitemap(sitemap_url: str) -> list[str]:
     urls = []
@@ -71,7 +69,6 @@ def fetch_urls_from_sitemap(sitemap_url: str) -> list[str]:
 
     return list(dict.fromkeys(urls))
 
-
 def warm_url(url: str) -> tuple[str, int, str, float]:
     start = time.time()
     try:
@@ -87,7 +84,6 @@ def warm_url(url: str) -> tuple[str, int, str, float]:
     except Exception as e:
         elapsed = round(time.time() - start, 2)
         return url, 0, f"ERROR: {e}", elapsed
-
 
 def warm_pass(urls: list[str], label: str) -> dict[str, int]:
     total_urls = len(urls)
@@ -110,7 +106,6 @@ def warm_pass(urls: list[str], label: str) -> dict[str, int]:
     logging.info(f"[{label}] Total: {total_urls} | Sukses: {sukses} | Gagal: {gagal} | Status: {status_count}")
     return status_count
 
-
 def main():
     logging.info(f"Memulai proses warm cache dari: {SITEMAP_URL}")
     start_all = time.time()
@@ -128,7 +123,5 @@ def main():
 
     logging.info(f"Selesai! Waktu total: {round(time.time() - start_all, 2)} detik.")
 
-
 if __name__ == "__main__":
     main()
-
