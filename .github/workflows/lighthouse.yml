@@ -1,9 +1,9 @@
 name: Lighthouse Audit (Core Web Vitals)
 
-# Mengukur LCP, FCP, TBT, CLS, Speed Index, TTI, dan TTFB (server-response-time)
+# Mengukur Perf, A11y, Best Practices, SEO, LCP, FCP, TBT, CLS, Speed Index, dan TTFB
 # untuk 15 URL penting (lihat .lighthouserc.json) dengan Lighthouse versi mobile.
-# Hasil berupa laporan HTML/JSON di artifact "lighthouse-report" dan ringkasan
-# skor di tab Actions (GITHUB_STEP_SUMMARY).
+# Hasil berupa 1 tabel ringkas (CSV & Markdown) di artifact "lighthouse-summary"
+# serta tampil langsung di tab Actions (GITHUB_STEP_SUMMARY).
 on:
   schedule:
     - cron: '30 0 * * *' # setiap hari 07:30 WIB
@@ -54,11 +54,12 @@ jobs:
           cd "$GITHUB_WORKSPACE"
           /tmp/lhci/node_modules/.bin/lhci autorun --config=.lighthouserc.json
 
-      - name: Ringkasan skor Lighthouse
+      - name: Buat 1 tabel ringkasan Lighthouse (CSV & Summary)
         if: always()
         run: |
-          python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
-          import glob, json, os
+          python3 - <<'PY'
+          import csv, glob, json, os
+
           rows = []
           for path in sorted(glob.glob(".lighthouseci/lhr-*.json")):
               try:
@@ -68,26 +69,62 @@ jobs:
               a, c = d["audits"], d["categories"]
               sc = lambda k: round(c[k]["score"] * 100) if c.get(k, {}).get("score") is not None else "-"
               ms = lambda k: round(a[k]["numericValue"]) if a.get(k, {}).get("numericValue") is not None else "-"
-              rows.append((d.get("finalUrl", d.get("requestedUrl", "?")), sc("performance"), ms("first-contentful-paint"),
-                           ms("largest-contentful-paint"), ms("total-blocking-time"),
-                           round(a["cumulative-layout-shift"]["numericValue"], 3) if a.get("cumulative-layout-shift", {}).get("numericValue") is not None else "-",
-                           ms("server-response-time")))
-          print("## Lighthouse (mobile, throttling simulate)\n")
-          print("| URL | Perf | FCP ms | LCP ms | TBT ms | CLS | TTFB ms |")
-          print("| --- | ---: | ---: | ---: | ---: | ---: | ---: |")
+              cls_val = round(a["cumulative-layout-shift"]["numericValue"], 3) if a.get("cumulative-layout-shift", {}).get("numericValue") is not None else "-"
+
+              rows.append({
+                  "URL": d.get("finalUrl", d.get("requestedUrl", "?")),
+                  "Perf": sc("performance"),
+                  "A11y": sc("accessibility"),
+                  "BestPractices": sc("best-practices"),
+                  "SEO": sc("seo"),
+                  "FCP_ms": ms("first-contentful-paint"),
+                  "LCP_ms": ms("largest-contentful-paint"),
+                  "TBT_ms": ms("total-blocking-time"),
+                  "CLS": cls_val,
+                  "SpeedIndex_ms": ms("speed-index"),
+                  "TTFB_ms": ms("server-response-time"),
+              })
+
+          # 1. Simpan ke 1 file CSV (bisa langsung dibuka di Excel / Google Sheets)
+          headers = ["URL", "Perf", "A11y", "BestPractices", "SEO", "FCP_ms", "LCP_ms", "TBT_ms", "CLS", "SpeedIndex_ms", "TTFB_ms"]
+          with open("lighthouse-summary.csv", "w", newline="", encoding="utf-8") as f:
+              writer = csv.DictWriter(f, fieldnames=headers)
+              writer.writeheader()
+              writer.writerows(rows)
+
+          # 2. Susun tabel Markdown untuk GITHUB_STEP_SUMMARY & file lighthouse-summary.md
+          md_lines = [
+              "## Lighthouse Audit Summary (Mobile — 15 URL)\n",
+              "| URL | Perf | A11y | Best | SEO | FCP (ms) | LCP (ms) | TBT (ms) | CLS | SI (ms) | TTFB (ms) |",
+              "| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |",
+          ]
           for r in rows:
-              print("| " + " | ".join(str(x) for x in r) + " |")
+              md_lines.append(
+                  f"| {r['URL']} | {r['Perf']} | {r['A11y']} | {r['BestPractices']} | {r['SEO']} | "
+                  f"{r['FCP_ms']} | {r['LCP_ms']} | {r['TBT_ms']} | {r['CLS']} | {r['SpeedIndex_ms']} | {r['TTFB_ms']} |"
+              )
           if not rows:
-              print("_Tidak ada laporan LHR yang dihasilkan._")
+              md_lines.append("_Tidak ada laporan LHR yang dihasilkan._")
+
+          md_text = "\n".join(md_lines) + "\n"
+          with open("lighthouse-summary.md", "w", encoding="utf-8") as f:
+              f.write(md_text)
+
+          step_summary = os.environ.get("GITHUB_STEP_SUMMARY")
+          if step_summary:
+              with open(step_summary, "a", encoding="utf-8") as f:
+                  f.write(md_text)
           PY
 
-      - name: Upload laporan Lighthouse
+      - name: Upload 1 tabel ringkasan Lighthouse
         if: always()
         uses: actions/upload-artifact@v6
         with:
-          name: lighthouse-report
-          path: .lighthouseci
-          include-hidden-files: true
+          name: lighthouse-summary
+          path: |
+            lighthouse-summary.csv
+            lighthouse-summary.md
+          retention-days: 14
           if-no-files-found: ignore
 
       - name: Upload laporan TTFB
