@@ -351,7 +351,7 @@
         "@id": "https://silicagel.id/#webpage",
         "url": "https://silicagel.id/",
         "name": "SILICAGEL.ID | Silica Gel dan Desiccant Indonesia",
-        "description": "Pusat Informasi Teknis dan Produsen Solusi Moisture Control Terpercaya SILICAGEL.ID hadir sebagai pusat informasi teknis mengenai silica gel dan desiccant sekaligus platform informasi produk dan solusi pengendalian kelembapan (moisture control) dari DESICCANTO, produsen dan penyedia produk pengendali kelembapan untuk kebutuhan industri, manufaktur, penyimpanan, dan pengiriman ekspor di Indonesia. Kelembapan berlebih pada kemasan, gudang, maupun kontainer … Baca Selengkapnya",
+        "description": "1. Pusat Edukasi Teknis dan Produsen Solusi Pengendali Kelembapan Terpercaya SILICAGEL.ID adalah platform referensi teknis sekaligus kanal resmi informasi produk pengendalian kelembapan (moisture control) dari DESICCANTO. Berbasis di Surabaya, kami memproduksi dan mendistribusikan berbagai varian silica gel dan desiccant berkualitas tinggi untuk kebutuhan rumah tangga, UMKM, manufaktur, hingga pengiriman ekspor skala kontainer di seluruh Indonesia. … Baca Selengkapnya",
         "isPartOf": {
           "@id": "https://silicagel.id/#website"
         },
@@ -2487,11 +2487,11 @@
         "inLanguage": "id-ID",
         "primaryImageOfPage": {
           "@type": "ImageObject",
-          "url": "https://silicagel.id/wp-content/uploads/2026/10/Masterdry-container-desiccant-SILICAGEL-ID.webp"
+          "url": "https://silicagel.id/wp-content/uploads/2026/10/Masterdry-container-desiccant-SILICAGEL-ID-1.webp"
         },
-        "image": "https://silicagel.id/wp-content/uploads/2026/10/Masterdry-container-desiccant-SILICAGEL-ID.webp",
+        "image": "https://silicagel.id/wp-content/uploads/2026/10/Masterdry-container-desiccant-SILICAGEL-ID-1.webp",
         "datePublished": "2026-10-07T00:00:00+07:00",
-        "dateModified": "2026-12-30T09:59:30+07:00",
+        "dateModified": "2027-01-02T09:59:30+07:00",
         "publisher": {
           "@id": "https://silicagel.id/#organization"
         },
@@ -2523,7 +2523,7 @@
         "headline": "Container Desiccant: Masterdry Moisture Protect Solution",
         "description": "Apa Itu Container Desiccant? Container Desiccant adalah bahan penyerap kelembapan berkapasitas tinggi (umumnya diformulasikan berbahan dasar Kalsium Klorida (CaCl2), Bentonite Aktif dan Starch) yang dirancang khusus untuk mengontrol tingkat kelembapan relatif di dalam ruang kontainer selama pengiriman ekspor. Penggunaan desikan kontainer bertujuan mencegah terjadinya kondensasi udara—yang dikenal sebagai container rain—akibat fluktuasi suhu ekstrem selama transportasi … Baca Selengkapnya",
         "image": [
-          "https://silicagel.id/wp-content/uploads/2026/10/Masterdry-container-desiccant-SILICAGEL-ID.webp"
+          "https://silicagel.id/wp-content/uploads/2026/10/Masterdry-container-desiccant-SILICAGEL-ID-1.webp"
         ],
         "url": "https://silicagel.id/container-desiccant/",
         "author": {
@@ -2537,7 +2537,7 @@
         },
         "inLanguage": "id-ID",
         "datePublished": "2026-10-07T00:00:00+07:00",
-        "dateModified": "2026-12-30T09:59:30+07:00"
+        "dateModified": "2027-01-02T09:59:30+07:00"
       }
     ]
   },
@@ -5918,10 +5918,10 @@
         "inLanguage": "id-ID",
         "primaryImageOfPage": {
           "@type": "ImageObject",
-          "url": "https://silicagel.id/wp-content/uploads/2026/10/Masterdry-container-desiccant-SILICAGEL-ID.webp"
+          "url": "https://silicagel.id/wp-content/uploads/2026/10/Masterdry-container-desiccant-SILICAGEL-ID-1.webp"
         },
-        "image": "https://silicagel.id/wp-content/uploads/2026/10/Masterdry-container-desiccant-SILICAGEL-ID.webp",
-        "dateModified": "2026-12-31T05:00:44+07:00",
+        "image": "https://silicagel.id/wp-content/uploads/2026/10/Masterdry-container-desiccant-SILICAGEL-ID-1.webp",
+        "dateModified": "2027-01-02T09:59:30+07:00",
         "publisher": {
           "@id": "https://silicagel.id/#organization"
         },
@@ -6061,7 +6061,7 @@
           "url": "https://silicagel.id/wp-content/uploads/2026/10/Bentonite-Desiccant-Clay-Actived.webp"
         },
         "image": "https://silicagel.id/wp-content/uploads/2026/10/Bentonite-Desiccant-Clay-Actived.webp",
-        "dateModified": "2026-12-31T05:00:44+07:00",
+        "dateModified": "2027-01-02T09:59:30+07:00",
         "publisher": {
           "@id": "https://silicagel.id/#organization"
         },
