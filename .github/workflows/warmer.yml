@@ -1,8 +1,8 @@
-name: Warmer Cache (3 Jam)
+name: Warmer Cache (2 Jam)
 
 on:
   schedule:
-    - cron: '0 1/3 * * *'  # Setiap 3 jam, mulai 01:00 UTC (08:00 WIB)
+    - cron: '0 1/2 * * *'  # Setiap 2 jam, mulai 01:00 UTC (08:00 WIB)
   workflow_dispatch:
 
 concurrency:
