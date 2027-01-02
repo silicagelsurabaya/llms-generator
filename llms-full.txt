@@ -1007,6 +1007,7 @@ URL: https://silicagel.id/silica-gel-blue-surabaya/
 
 Abstrak
 Penggunaan Silica Gel Blue di Surabaya menjadi solusi krusial bagi sektor industri lokal dalam mengendalikan kelembapan udara yang ekstrem. Kota Surabaya menghadapi tingkat kelembapan relatif tinggi yang memicu korosi dan kerusakan produk logistik. Penelitian ini mengkaji karakteristik fisiokimia desikan berbasis silikon dioksida yang didoping garam kobalt klorida. Material ini memiliki luas permukaan spesifik besar untuk mendukung proses kondensasi kapiler secara efektif. Selain itu, mekanisme adsorpsi fisis terjadi melalui pori nanometer yang mengikat molekul uap air secara reversibel. Namun, kandungan senyawa kobalt mengharuskan penanganan keselamatan kerja yang ketat sesuai standar regulasi lingkungan. Hasil kajian ini memberikan panduan komprehensif bagi praktisi industri dalam mengoptimalkan penggunaan desikan secara aman.
+1. Pendahuluan Silica Gel Blue Surabaya
 1.1 Latar Belakang Kebutuhan Silica Gel di Surabaya
 Kawasan industri di Surabaya mengalami tantangan iklim tropis dengan kelembapan udara tinggi. Kondisi ini mempercepat kerusakan material logam dan produk sensitif di dalam gudang penyimpanan. Oleh karena itu, pabrik memerlukan agen pengendali kelembapan yang handal dan ekonomis. Desikan sintetis menjadi pilihan utama para pelaku industri manufaktur lokal saat ini.
 1.2 Urgensi Pemantauan Kelembapan Industri
@@ -3832,7 +3833,6 @@ Material biopolimer murni sering kali memiliki keterbatasan dalam hal stabilitas
 - Cross-Linking (Pautan Silang): Penambahan agen pengikat silang seperti epiklorohidrin atau glutaraldehid untuk membentuk jaringan tiga dimensi yang stabil secara termal dan struktural. Reaksi kimia pautan silang pada gugus hidroksil kitosan dapat dituliskan sebagai:
 | \(\text{R-OH} + \text{Cl-CH}_2\text{-CH(OH)-CH}_2\text{-Cl} \rightarrow \text{R-O-CH}_2\text{-CH(OH)-CH}_2\text{-O-R} + 2HCl\) | 
 - Grafting: Pencangkokan monomer hidrofilik ke tulang punggung polimer untuk memperkaya densitas situs aktif penyerapan kelembapan.
-3.4 Perbandingan Kapasitas Adsorpsi dengan Silica Gel Konvensional
 Tabel berikut menyajikan perbandingan parameter fisikokimia antara bio-based desiccant berbasis kitosan termodifikasi dan silica gel konvensional.
 | Parameter Kinerja | Silica Gel Konvensional (SiO2) | Bio-Based Desiccant (Kitosan Modifikasi) | 
 |---|---|---|
@@ -5272,6 +5272,7 @@ URL: https://silicagel.id/silica-gel-white-surabaya/
 
 Abstrak
 Kajian komprehensif mengenai Silica Gel White Surabaya ini menganalisis karakteristik material desikan amorf, mekanisme adsorpsi fisis, serta relevansi aplikasinya bagi sektor industri di Jawa Timur. Iklim tropis basah di kawasan industri Surabaya dan sekitarnya menghadirkan tantangan kelembapan relatif (RH) ekstrem antara 70–95%, yang memicu risiko degradasi produk seperti korosi pada komponen presisi dan pertumbuhan jamur pada produk agrikultur. Melalui tinjauan literatur, studi ini menguraikan spesifikasi mutu silika gel putih yang terdiri dari silikon dioksida amorf sintetik dengan tingkat kemurnian tinggi. Material inert ini memiliki luas permukaan internal hingga 800 m²/g yang memungkinkannya menyerap uap air secara masif melalui mekanisme kondensasi kapiler. Berbeda dengan varian biru yang mengandung senyawa toksik kobalt klorida, silika gel varian putih terbukti aman dan berstatus GRAS (Generally Recognized as Safe) untuk aplikasi kontak tidak langsung pada kemasan makanan dan farmasi. Artikel ini membedah parameter aplikasi industri, panduan pemilihan dosis kemasan, efisiensi regenerasi termal pada suhu oven 110–120 °C, hingga prosedur penanganan limbah Non-B3. Temuan ini diharapkan menjadi panduan teknis yang aplikatif bagi pelaku manufaktur dan UMKM di Jawa Timur untuk mengoptimalkan sistem pengemasan komoditas.
+1. Pendahuluan Silica Gel White Surabaya
 1.1 Konteks Kebutuhan Pengendalian Kelembapan di Kawasan Industri Surabaya dan Jawa Timur
 Aktivitas manufaktur dan rantai pasok logistik di Surabaya menuntut standar pengemasan yang ketat untuk mempertahankan integritas produk selama masa penyimpanan dan transit. Pengendalian kelembapan lingkungan mikro (mikroklimat) di dalam kemasan menjadi krusial untuk mencegah penurunan kualitas fisik dan kimia komoditas sebelum tiba di tangan konsumen akhir.
 1.2 Permasalahan Jamur, Korosi, dan Degradasi Produk pada Iklim Tropis Basah (RH 70–95%)
