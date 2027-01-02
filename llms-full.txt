@@ -68,7 +68,7 @@ URL: https://silicagel.id/
       "@id": "https://silicagel.id/#webpage",
       "url": "https://silicagel.id/",
       "name": "SILICAGEL.ID | Silica Gel dan Desiccant Indonesia",
-      "description": "Pusat Informasi Teknis dan Produsen Solusi Moisture Control Terpercaya SILICAGEL.ID hadir sebagai pusat informasi teknis mengenai silica gel dan desiccant sekaligus platform informasi produk dan solusi pengendalian kelembapan (moisture control) dari DESICCANTO, produsen dan penyedia produk pengendali kelembapan untuk kebutuhan industri, manufaktur, penyimpanan, dan pengiriman ekspor di Indonesia. Kelembapan berlebih pada kemasan, gudang, maupun kontainer … Baca Selengkapnya",
+      "description": "1. Pusat Edukasi Teknis dan Produsen Solusi Pengendali Kelembapan Terpercaya SILICAGEL.ID adalah platform referensi teknis sekaligus kanal resmi informasi produk pengendalian kelembapan (moisture control) dari DESICCANTO. Berbasis di Surabaya, kami memproduksi dan mendistribusikan berbagai varian silica gel dan desiccant berkualitas tinggi untuk kebutuhan rumah tangga, UMKM, manufaktur, hingga pengiriman ekspor skala kontainer di seluruh Indonesia. … Baca Selengkapnya",
       "isPartOf": {
         "@id": "https://silicagel.id/#website"
       },
@@ -131,44 +131,50 @@ URL: https://silicagel.id/
 }
 ```
 
-Pusat Informasi Teknis dan Produsen Solusi Moisture Control Terpercaya
-SILICAGEL.ID hadir sebagai pusat informasi teknis mengenai silica gel dan desiccant sekaligus platform informasi produk dan solusi pengendalian kelembapan (moisture control) dari DESICCANTO, produsen dan penyedia produk pengendali kelembapan untuk kebutuhan industri, manufaktur, penyimpanan, dan pengiriman ekspor di Indonesia.
-Kelembapan berlebih pada kemasan, gudang, maupun kontainer dapat memicu pertumbuhan jamur, korosi pada logam, munculnya bau apek, serta penurunan kualitas produk. Oleh karena itu, pemilihan silica gel dan desiccant perlu disesuaikan dengan karakteristik barang, material kemasan, kondisi penyimpanan, serta durasi pengiriman.
-Berbasis di Surabaya, DESICCANTO menyediakan solusi pengendalian kelembapan untuk berbagai kebutuhan, mulai dari penggunaan rumah tangga hingga industri dan eksportir di seluruh Indonesia.
-Mengapa Pengendalian Kelembapan Sangat Penting?
-Setiap produk memiliki tingkat sensitivitas yang berbeda terhadap kelembapan relatif (Relative Humidity). Tanpa perlindungan yang tepat, perubahan suhu selama pengiriman—terutama pengiriman kargo laut—dapat menyebabkan fenomena container rain (kondensasi air di dalam kontainer). Penggunaan pengering desiccant berkualitas berfungsi untuk menyerap kelebihan uap air di udara sehingga menciptakan lingkungan yang kering stabil. Ini adalah solusi penggunan serap lembab & desiccant di Surabaya
-Beberapa lini industri yang sangat bergantung pada perlindungan penyerap kelembapan antara lain:
-- Industri Makanan & Farmasi: Silica sachet mencegah gumpalan pada bubuk, menjaga kerenyahan makanan kering, serta mempertahankan stabilitas bahan aktif obat.
-- Elektronik: Melindungi komponen sirkuit dari bahaya korosi, short circuit & embun pada lensa optik.
-- Tekstil, Kulit, & Baju Export: Mencegah timbulnya bintik jamur (mould) & aroma tidak sedap pada tas, sepatu, serta pakaian selama pengiriman.
-- Logistik Kontainer & Komoditas: Melindungi kargo ekspor skala besar dari kerusakan akibat kelembapan ekstrem di jalur pelayaran.
-Solusi Lengkap Penggunaan Penyerap Lembab untuk Berbagai Kebutuhan di Surabaya
-Di Surabaya SILICAGEL.ID kami menyediakan berbagai varian produk yang disesuaikan dengan standar keamanan industri:
-1. White
-Varian standar berdaya serap tinggi, aman, sekaligus bebas dari bahan kimia berbahaya.
-2. Blue
-Varian silicagel berindikator biru, khusus untuk produk non-makanan
-3. Orange
-Dilengkapi indikator warna oranye untuk memudahkan pemantauan tingkat kejenuhan penyerapan air. Lebih baik tidak digunakan untuk makanan meskipun tidak berbahaya.
-4. Food Grade
-Varian ini sangat aman untuk makanan meskipun bersentuhan langsung dengan makanan
-5. Natural
-Varian silicagel ini turunan dari food grade, dengan bahan aktif Zeolite dari alam maka aman untuk makanan kering.
-6. Oxyfree
-Varian ini dikemas khusus berbahan plastik OPP food grade dengan pori-pori disekitar sachet. Silicagel food grade ini bisa untuk makanan kering & berminyak. Berfungsi ganda menyerap lembab serta penghilang bau tak sedap pada makanan.
-Kemasan khusus bersertifikat yang aman bila bersentuhan langsung dengan produk farmasi & produk herbal.
-8. Masterdry Container Desiccant (Pole & Bag)
-Formula berbasis calcium chloride dengan kapasitas penyerapan tinggi khusus untuk perlindungan kontainer ekspor.
-Manfaatkan fitur Kalkulator Kebutuhan SilicaGel & Desiccant kami atau konsultasikan kebutuhan spesifik bisnis Anda bersama tim teknis kami untuk mendapatkan perlindungan kelembapan yang paling efisien sekaligus tepat sasaran.
-Pusat Solusi & Produsen Desiccant Yang Terpercaya di Surabaya
-DESICCANTO (silicagel.id) merupakan produsen & distributor silicagel di Surabaya. Yang melayani kebutuhan penyerap kelembaban untuk sektor industri, UMKM, hingga penggunaan rumah tangga. Kami menghadirkan beragam varian penyerap kelembaban berkualitas tinggi. Dengan variasi mulai dari White, Blue, hingga Food Grade yang aman kontak langsung dengan kemasan makanan.
-Sebagai pusat produsen silicagel & desiccant di Surabaya Jawa Timur. Kami memahami pentingnya perlindungan produk dari ancaman jamur, bau apek, korosi, serta kerusakan akibat kelembaban udara tinggi (humidity). Kami juga menyediakan desiccant container (MasterDry) berkapasitas besar untuk kebutuhan ekspor & pengiriman logistik skala besar.
-Lindungi produk makanan, elektronik, tekstil, juga dokumen berharga Anda dari kelembaban bersama penyedia penyerap lembab terpercaya di Surabaya.
-Keunggulan MasterDry Container Desiccant
-Silica gel konvensional (seperti white, blue, dan food grade) dirancang untuk perlindungan kelembapan di ruang tertutup berskala kecil hingga menengah, seperti kemasan makanan, obat-obatan, produk kulit, dan perangkat elektronik, dengan daya serap sekitar 30 hingga 40 persen dari beratnya. Sebaliknya, MasterDry Container Desiccant diformulasikan khusus menggunakan kalsium klorida tingkat tinggi untuk melindungi muatan selama pengiriman laut jarak jauh. Produk ini mampu menyerap uap air hingga lebih dari 300 persen dari beratnya dan langsung mengubah cairan menjadi gel kental sehingga tidak bocor, efektif mencegah fenomena hujan kontainer (container rain) serta jamur selama berminggu-minggu.
-Pemilihan jenis pengering harus disesuaikan langsung dengan karakteristik barang dan tingkat sensitivitasnya terhadap kelembapan. Untuk produk konsumsi seperti makanan kering, suplemen, dan farmasi, wajib menggunakan Silica Gel Food Grade atau Natural yang bebas bahan kimia beracun serta memenuhi standar keamanan pangan. Untuk perangkat elektronik, mesin presisi, dan peralatan optik, Silica Gel Blue atau Orange sangat ideal karena memiliki indikator perubahan warna yang memudahkan pemantauan saat media sudah jenuh. Sementara itu, untuk pengiriman barang ekspor dalam kontainer ukuran 20 hingga 40 feet, penggunaan MasterDry Container Desiccant menjadi solusi paling krusial dan ekonomis.
-Fluktuasi suhu ekstrem antara siang dan malam selama proses penyimpanan di gudang maupun pelayaran laut memicu kondensasi uap air yang merusak kualitas barang. Kelembapan berlebih menyebabkan korosi pada logam, pertumbuhan jamur pada tekstil, kerusakan kemasan karton, hingga penurunan mutu bahan baku industri. Produk silicagel dan MasterDry dari DESICCANTO bekerja aktif menurunkan dan menjaga kestabilan Relative Humidity (RH) di bawah titik embun secara konsisten. Dengan kapasitas serap teruji, kemasan anti-sobek berlapis ganda, serta ketersediaan stok siap kirim dari Surabaya ke seluruh Indonesia, risiko klaim retur dan kerugian finansial perusahaan Anda dapat ditekan secara maksimal.
-Artikel Terbaru:
+1. Pusat Edukasi Teknis dan Produsen Solusi Pengendali Kelembapan Terpercaya
+SILICAGEL.ID adalah platform referensi teknis sekaligus kanal resmi informasi produk pengendalian kelembapan (moisture control) dari DESICCANTO. Berbasis di Surabaya, kami memproduksi dan mendistribusikan berbagai varian silica gel dan desiccant berkualitas tinggi untuk kebutuhan rumah tangga, UMKM, manufaktur, hingga pengiriman ekspor skala kontainer di seluruh Indonesia.
+Kelembapan berlebih di ruang penyimpanan tertutup maupun kargo laut memicu pertumbuhan jamur, karat pada komponen logam, penggumpalan bahan bubuk, serta kerusakan kemasan. Memahami perbedaan silica gel dan desiccant serta memilih penyerap kelembapan yang tepat membantu memastikan kualitas produk Anda tetap terjaga sejak keluar dari pabrik hingga tiba di tangan pelanggan.
+2. Mengapa Pengendalian Kelembapan Krusial bagi Bisnis Anda?
+Setiap komoditas memiliki batas toleransi berbeda terhadap kelembapan relatif (Relative Humidity) . Fluktuasi suhu siang dan malam—khususnya selama pelayaran laut—sering menimbulkan fenomena container rain atau pengembunan ekstrem di dalam kemasan maupun peti kemas.
+Penggunaan media pengering yang sesuai membantu menstabilkan iklim mikro di berbagai sektor utama:
+Makanan, Minuman & Farmasi
+Mencegah makanan kering melempem, menjaga tekstur bubuk agar tidak menggumpal, serta melindungi stabilitas bahan aktif obat dan herbal dengan silica gel untuk makanan .
+Elektronik & Optik
+Mencegah korosi pada papan sirkuit (PCB), risiko arus pendek, serta tumbuhnya jamur pada lensa kamera dan alat ukur presisi.
+Tekstil, Kulit & Furnitur Ekspor
+Menghindari bercak jamur dan bau apek pada tas, sepatu, garmen, serta produk kayu selama masa transit berminggu-minggu.
+Logistik Kargo & Pergudangan
+Melindungi palet komoditas curah dan muatan kontainer dari kerusakan akibat kondensasi uap air selama distribusi menggunakan container desiccant .
+3. Katalog Lengkap Produk Silica Gel & Desiccant DESICCANTO
+Kami menyediakan 9 lini produk pengendali kelembapan yang dirancang sesuai standar keamanan dan daya serap masing-masing aplikasi:
+Varian standar berdaya serap tinggi untuk perlindungan umum pada kemasan garmen, sepatu, elektronik, dan barang non-pangan.
+Dilengkapi indikator warna biru yang berubah menjadi merah muda saat jenuh, sehingga memudahkan pemantauan pada panel listrik, mesin industri, dan kotak penyimpanan kamera.
+Butiran halus khusus yang dirancang untuk mengeringkan dan mengawetkan bunga segar secara cepat tanpa merusak bentuk kelopak maupun warna alami bunga.
+Diproduksi dengan standar kemurnian tinggi dan kemasan bersertifikat sehingga aman ditempatkan bersama produk pangan.
+Menggunakan mineral zeolit alami yang efektif mengikat uap air untuk pengemasan bahan herbal, rempah kering, dan suplemen.
+Menggunakan kemasan plastik berpori mikro yang aman untuk makanan kering maupun berminyak, bekerja ganda menyerap lembap sekaligus mengurangi bau tengik.
+Dikhususkan untuk botol obat-obatan dan produk medis yang menuntut kontrol kelembapan ketat serta kepatuhan standar farmasi.
+Penyerap kelembapan berbahan dasar kalsium klorida berdaya serap ekstrem (hingga lebih dari 300% dari beratnya) yang mengubah uap air menjadi gel kental anti-bocor untuk perlindungan kontainer ekspor.
+Penyerap kelembapan praktis berbentuk kotak khusus untuk lemari pakaian (wardrobe), rak sepatu, dan ruang penyimpanan tertutup guna mencegah jamur serta bau apek.
+4. Mengapa Memilih Produsen & Supplier di Surabaya Ini?
+Sebagai produsen silica gel sekaligus supplier desiccant di Surabaya , DESICCANTO menghadirkan jaminan mutu dan kemudahan pasokan bagi pelaku industri di seluruh Indonesia:
+Kualitas Teruji & Variasi Lengkap
+Tersedia mulai dari kemasan sachet 1 gram hingga unit gantung kontainer berkapasitas besar. Lihat daftar harga produk untuk informasi pilihan produk.
+Kesiapan Stok & Pengiriman Cepat
+Lokasi strategis di Surabaya mempermudah distribusi ke kawasan industri Jawa Timur maupun pengiriman antarpulau.
+Pendampingan Teknis
+Kami membantu menganalisis jenis kemasan, durasi pengiriman, dan tingkat kelembapan agar biaya pengemasan tetap efisien tanpa risiko klaim retur akibat barang rusak. Silakan hubungi tim kami untuk konsultasi spesifikasi.
+Pertanyaan yang Sering Diajukan (FAQ)
+1. Apa perbedaan utama antara silica gel dan MasterDry Container Desiccant?
+Silica gel konvensional (seperti varian White, Blue, dan Food Grade) bekerja melalui proses adsorpsi dengan daya serap sekitar 30–40% dari beratnya, sehingga ideal untuk ruang tertutup kecil seperti stoples makanan, kotak sepatu, dan tas kamera. Sebaliknya, MasterDry Container Desiccant menggunakan formula kalsium klorida berdaya serap hingga lebih dari 300% yang mengubah uap air menjadi gel padat agar tidak menetes, dirancang khusus melindungi kargo kontainer selama pelayaran jarak jauh.
+2. Jenis silica gel apa yang aman digunakan untuk produk makanan dan obat-obatan?
+Untuk produk konsumsi, gunakan Silica Gel Food Grade , Natural, atau Oxyfree yang bebas bahan kimia beracun dan menggunakan material kemasan berstandar keamanan pangan. Hindari penggunaan Silica Gel Blue untuk makanan karena mengandung senyawa indikator kimia yang hanya diperuntukkan bagi barang non-pangan.
+3. Bagaimana cara mengetahui bahwa silica gel sudah jenuh dan perlu diganti?
+Pada varian berindikator seperti Silica Gel Blue dan Orange, kejenuhan ditandai oleh perubahan warna butiran secara visual (biru berubah menjadi merah muda, atau oranye berubah menjadi hijau gelap). Untuk varian tanpa indikator seperti Silica Gel White, tingkat kejenuhan dapat diketahui dari pertambahan berat sachet atau tekstur butiran yang terasa lebih lembap. Untuk penggunaan ulang, ikuti panduan regenerasi silica gel jenuh .
+4. Berapa banyak silica gel atau desiccant yang dibutuhkan untuk satu kemasan atau kontainer?
+Kebutuhan takaran bergantung pada volume ruang tertutup, jenis material kemasan (tingkat permeabilitas uap air), kadar air awal produk, serta lama waktu penyimpanan atau pengiriman. Pelajari metode menghitung kebutuhan desiccant atau hitung estimasinya menggunakan Kalkulator Silica Gel & Desiccant di situs ini.
+5. Apakah DESICCANTO melayani pemesanan grosir untuk industri dan pengiriman ke luar Surabaya?
+Ya, kami melayani pembelian skala kecil maupun pasokan rutin dalam jumlah besar untuk pabrik, eksportir, dan distributor di seluruh wilayah Indonesia. Anda dapat melihat daftar harga produk atau menghubungi tim kami melalui halaman Kontak untuk penawaran khusus B2B.
 
 ---
 
@@ -471,11 +477,11 @@ URL: https://silicagel.id/container-desiccant/
       "inLanguage": "id-ID",
       "primaryImageOfPage": {
         "@type": "ImageObject",
-        "url": "https://silicagel.id/wp-content/uploads/2026/10/Masterdry-container-desiccant-SILICAGEL-ID.webp"
+        "url": "https://silicagel.id/wp-content/uploads/2026/10/Masterdry-container-desiccant-SILICAGEL-ID-1.webp"
       },
-      "image": "https://silicagel.id/wp-content/uploads/2026/10/Masterdry-container-desiccant-SILICAGEL-ID.webp",
+      "image": "https://silicagel.id/wp-content/uploads/2026/10/Masterdry-container-desiccant-SILICAGEL-ID-1.webp",
       "datePublished": "2026-10-07T00:00:00+07:00",
-      "dateModified": "2026-12-30T09:59:30+07:00",
+      "dateModified": "2027-01-02T09:59:30+07:00",
       "publisher": {
         "@id": "https://silicagel.id/#organization"
       },
@@ -507,7 +513,7 @@ URL: https://silicagel.id/container-desiccant/
       "headline": "Container Desiccant: Masterdry Moisture Protect Solution",
       "description": "Apa Itu Container Desiccant? Container Desiccant adalah bahan penyerap kelembapan berkapasitas tinggi (umumnya diformulasikan berbahan dasar Kalsium Klorida (CaCl2), Bentonite Aktif dan Starch) yang dirancang khusus untuk mengontrol tingkat kelembapan relatif di dalam ruang kontainer selama pengiriman ekspor. Penggunaan desikan kontainer bertujuan mencegah terjadinya kondensasi udara—yang dikenal sebagai container rain—akibat fluktuasi suhu ekstrem selama transportasi … Baca Selengkapnya",
       "image": [
-        "https://silicagel.id/wp-content/uploads/2026/10/Masterdry-container-desiccant-SILICAGEL-ID.webp"
+        "https://silicagel.id/wp-content/uploads/2026/10/Masterdry-container-desiccant-SILICAGEL-ID-1.webp"
       ],
       "url": "https://silicagel.id/container-desiccant/",
       "author": {
@@ -521,7 +527,7 @@ URL: https://silicagel.id/container-desiccant/
       },
       "inLanguage": "id-ID",
       "datePublished": "2026-10-07T00:00:00+07:00",
-      "dateModified": "2026-12-30T09:59:30+07:00"
+      "dateModified": "2027-01-02T09:59:30+07:00"
     }
   ]
 }
@@ -5709,6 +5715,52 @@ Artikel Terbaru :
 
 ---
 
+### Silica Gel: Jenis, Struktur dan Fungsi | SILICAGEL.ID
+URL: https://silicagel.id/silica-gel/
+
+Silica Gel adalah
+Silica gel merupakan material berbasis silikon dioksida (SiO₂) dengan struktur berpori sebagai pengendali kelembapan untuk menjaga produk tetap kering selama penyimpanan pengemasan dan pengiriman. Meskipun disebut "gel", bentuk silica gel yang umum digunakan sebagai desiccant biasanya berupa butiran atau beads padat.
+Ketika ditempatkan di dalam kemasan tertutup, menangkap uap air dari udara sehingga membantu menurunkan kelembapan di sekitar produk. Karena itu, banyak digunakan untuk melindungi berbagai produk yang sensitif terhadap kelembapan.
+Contohnya adalah makanan kering, obat-obatan, elektronik, sepatu, tas, pakaian, dokumen, komponen industri, serta berbagai produk yang membutuhkan perlindungan selama penyimpanan dan distribusi.
+Material dan Struktur Kimianya
+Secara kimia, silica gel adalah bentuk amorf dan berpori dari silikon dioksida terhidrasi dengan rumus empiris umum \(\text{SiO}_2 \cdot n\text{H}_2\text{O}\) (atau \(\text{SiO}_2\) murni pada basis kering dengan massa molar \(60{,}08\text{ g/mol}\)).
+Unit struktural pembangun utamanya adalah tetrahedron silika (\(\text{SiO}_4\)), di mana satu atom \(\text{Si}^{4+}\) berikatan kovalen secara tetrahedral dengan empat atom oksigen (\(\text{O}^{2-}\)). Tetrahedron-tetrahedron ini saling terhubung melalui atom oksigen jembatan membentuk jaringan tiga dimensi amorf:
+\(\equiv\text{Si}-\text{O}-\text{Si}\equiv\)
+Gugus Fungsi Permukaan
+Pada permukaan pori internalnya yang luas (umumnya \(600\text{–}800\text{ m}^2/\text{g}\)), ikatan siloksan (\(\equiv\text{Si}-\text{O}-\text{Si}\equiv\)) terputus dan berikatan dengan gugus hidroksil membentuk gugus silanol (\(\equiv\text{Si}-\text{OH}\)) serta gugus siloksan aktif. Gugus silanol ini berfungsi sebagai situs adsorpsi utama yang mengikat molekul uap air (\(\text{H}_2\text{O}_{(g)}\)) melalui ikatan hidrogen reversibel:
+\(\equiv\text{Si}-\text{OH} + \text{H}_2\text{O}_{(g)} \rightleftharpoons \equiv\text{Si}-\text{OH}\cdots\text{OH}_2\)
+Silica Gel Sintetis: Material & Reaksi Kimia Pembentukannya
+Silica gel sintetis diproduksi secara industri melalui proses basah (wet sol-gel process) dari larutan natrium silikat (water glass, \(\text{Na}_2\text{SiO}_3\)) yang diasamkan dengan asam mineral kuat (umumnya asam sulfat, \(\text{H}_2\text{SO}_4\)).
+Tahapan Reaksi Kimia Sintesis
+Pembentukan Asam Ortosilikat (\(\text{H}_4\text{SiO}_4\)): Penetralan natrium silikat dengan asam sulfat menghasilkan monomer asam ortosilikat dan garam natrium sulfat:
+\(\text{Na}_2\text{SiO}_3 + \text{H}_2\text{SO}_4 + \text{H}_2\text{O} \longrightarrow \text{Si(OH)}_4 + \text{Na}_2\text{SO}_4\)
+(Catatan: \(\text{Si(OH)}_4\) merupakan bentuk ekuivalen dari (\(\text{H}_4\text{SiO}_4\)).
+Polimerisasi & Kondensasi Silanol (Pembentukan Hidrosol & Hidrogel): Monomer \(\text{Si(OH)}_4\) mengalami kondensasi membentuk oligomer dan jaringan siloksan tiga dimensi sambil melepaskan molekul air:
+\(\equiv\text{Si}-\text{OH} + \text{HO}-\text{Si}\equiv \;\rightleftharpoons\; \equiv\text{Si}-\text{O}-\text{Si}\equiv + \text{H}_2\text{O}\)
+Aging, Pencucian, & Pengeringan (Xerogel): Setelah terbentuk jaringan hidrogel berpori yang dipenuhi air, garam \(\text{Na}_2\text{SO}_4\) dicuci keluar, lalu material dikeringkan secara terkendali menjadi xerogel (butiran atau manik-manik silika amorf keras dengan pori tetap terbuka).
+Karakteristik Struktural Silica Gel Sintetis
+- Bersifat amorf (tidak memiliki kisi kristal jarak jauh), sehingga pori-porinya bersifat mikro/mesopori tidak beraturan dengan luas permukaan sangat tinggi.
+- Tidak larut, tidak membengkak berlebihan, dan tidak meleleh saat menyerap uap air (non-deliquescent).
+Silica Gel Natural dari Alam: Material & Reaksi Pembentukannya
+Istilah "silica gel natural dari alam" dalam praktik industri dan geokimia umumnya merujuk pada dua hal:
+- Silika terhidrasi alami / opal / endapan sinter silika (\(\text{SiO}_2 \cdot n\text{H}_2\text{O}\) amorf/kriptokristalin) yang terbentuk di alam.
+- Material adsorben mineral alami (seperti zeolit alam atau bentonit/lempung) yang sering dibandingkan atau dipasarkan berdampingan dengan silica gel sebagai adsorben kelembapan.
+Reaksi Pembentukan Silica Gel / Silika Terhidrasi di Alam
+Di alam (misalnya di lingkungan hidrotermal, pelapukan batuan silikat, atau sistem alkali-silika), silika terlarut hadir sebagai asam silikat terlarut \(\text{Si(OH)}_4\):
+Pelarutan / Depolimerisasi Silikat oleh Air & Basa: Mineral silikat bereaksi dengan air atau larutan alkali membentuk spesies silikat terlarut:
+\(\text{SiO}_2 + 2\text{H}_2\text{O} \rightleftharpoons \text{Si(OH)}_4\)
+Dalam kondisi basa kuat (misalnya lingkungan ber-\(\text{OH}^-\) tinggi), ikatan siloksan terputus membentuk ion silikat terlarut:
+\(\equiv\text{Si}-\text{O}-\text{Si}\equiv + \text{OH}^- + \text{H}_2\text{O} \longrightarrow \equiv\text{Si}-\text{OH} + \text{HO}-\text{Si}\equiv + \text{OH}^- \quad\)
+\((\text{membentuk } [\text{SiO}_x(\text{OH})_{4-x}]^{x-})\)
+Presipitasi & Kondensasi Alami: Penurunan suhu, tekanan, atau pH memicu kondensasi \(\text{Si(OH)}_4\) menjadi endapan silika terhidrasi (\(\text{SiO}_2 \cdot n\text{H}_2\text{O}\)):
+\(n\,\text{Si(OH)}_4 \longrightarrow \text{SiO}_2 \cdot n\text{H}_2\text{O} + (2n – n)\,\text{H}_2\text{O}\)
+Bagaimana Cara Kerjanya?
+Pengering yang bekerja melalui proses adsorpsi, bukan absorpsi.
+Uap air dari udara masuk ke dalam jaringan pori-pori mikroskopis-nya dan kemudian tertahan pada permukaan internal material. Semakin besar luas permukaan dan sesuai kondisi kelembapannya, semakin banyak uap air yang dapat ditahan.
+Karena itu, silica gel sangat berguna untuk mengontrol kelembapan di dalam ruang tertutup seperti kemasan produk, kotak penyimpanan, dan wadah lainnya.
+
+---
+
 ### Kontak
 URL: https://silicagel.id/hubungi-kami/
 
@@ -5771,52 +5823,6 @@ Sebaiknya sampaikan:
 Semua produk DESICCANTO dapat dibeli di DESICCANTO.SHOP. Halaman ini untuk konsultasi, informasi produk, dan permintaan penawaran. Jika belum punya semua informasi, sampaikan kebutuhan utama Anda dan tim akan membantu Anda dengan senang hati.
 Internal Link
 Baca juga artikel-artikel menarik kami yang lain :
-
----
-
-### Silica Gel: Jenis, Struktur dan Fungsi | SILICAGEL.ID
-URL: https://silicagel.id/silica-gel/
-
-Silica Gel adalah
-Silica gel merupakan material berbasis silikon dioksida (SiO₂) dengan struktur berpori sebagai pengendali kelembapan untuk menjaga produk tetap kering selama penyimpanan pengemasan dan pengiriman. Meskipun disebut "gel", bentuk silica gel yang umum digunakan sebagai desiccant biasanya berupa butiran atau beads padat.
-Ketika ditempatkan di dalam kemasan tertutup, menangkap uap air dari udara sehingga membantu menurunkan kelembapan di sekitar produk. Karena itu, banyak digunakan untuk melindungi berbagai produk yang sensitif terhadap kelembapan.
-Contohnya adalah makanan kering, obat-obatan, elektronik, sepatu, tas, pakaian, dokumen, komponen industri, serta berbagai produk yang membutuhkan perlindungan selama penyimpanan dan distribusi.
-Material dan Struktur Kimianya
-Secara kimia, silica gel adalah bentuk amorf dan berpori dari silikon dioksida terhidrasi dengan rumus empiris umum \(\text{SiO}_2 \cdot n\text{H}_2\text{O}\) (atau \(\text{SiO}_2\) murni pada basis kering dengan massa molar \(60{,}08\text{ g/mol}\)).
-Unit struktural pembangun utamanya adalah tetrahedron silika (\(\text{SiO}_4\)), di mana satu atom \(\text{Si}^{4+}\) berikatan kovalen secara tetrahedral dengan empat atom oksigen (\(\text{O}^{2-}\)). Tetrahedron-tetrahedron ini saling terhubung melalui atom oksigen jembatan membentuk jaringan tiga dimensi amorf:
-\(\equiv\text{Si}-\text{O}-\text{Si}\equiv\)
-Gugus Fungsi Permukaan
-Pada permukaan pori internalnya yang luas (umumnya \(600\text{–}800\text{ m}^2/\text{g}\)), ikatan siloksan (\(\equiv\text{Si}-\text{O}-\text{Si}\equiv\)) terputus dan berikatan dengan gugus hidroksil membentuk gugus silanol (\(\equiv\text{Si}-\text{OH}\)) serta gugus siloksan aktif. Gugus silanol ini berfungsi sebagai situs adsorpsi utama yang mengikat molekul uap air (\(\text{H}_2\text{O}_{(g)}\)) melalui ikatan hidrogen reversibel:
-\(\equiv\text{Si}-\text{OH} + \text{H}_2\text{O}_{(g)} \rightleftharpoons \equiv\text{Si}-\text{OH}\cdots\text{OH}_2\)
-Silica Gel Sintetis: Material & Reaksi Kimia Pembentukannya
-Silica gel sintetis diproduksi secara industri melalui proses basah (wet sol-gel process) dari larutan natrium silikat (water glass, \(\text{Na}_2\text{SiO}_3\)) yang diasamkan dengan asam mineral kuat (umumnya asam sulfat, \(\text{H}_2\text{SO}_4\)).
-Tahapan Reaksi Kimia Sintesis
-Pembentukan Asam Ortosilikat (\(\text{H}_4\text{SiO}_4\)): Penetralan natrium silikat dengan asam sulfat menghasilkan monomer asam ortosilikat dan garam natrium sulfat:
-\(\text{Na}_2\text{SiO}_3 + \text{H}_2\text{SO}_4 + \text{H}_2\text{O} \longrightarrow \text{Si(OH)}_4 + \text{Na}_2\text{SO}_4\)
-(Catatan: \(\text{Si(OH)}_4\) merupakan bentuk ekuivalen dari (\(\text{H}_4\text{SiO}_4\)).
-Polimerisasi & Kondensasi Silanol (Pembentukan Hidrosol & Hidrogel): Monomer \(\text{Si(OH)}_4\) mengalami kondensasi membentuk oligomer dan jaringan siloksan tiga dimensi sambil melepaskan molekul air:
-\(\equiv\text{Si}-\text{OH} + \text{HO}-\text{Si}\equiv \;\rightleftharpoons\; \equiv\text{Si}-\text{O}-\text{Si}\equiv + \text{H}_2\text{O}\)
-Aging, Pencucian, & Pengeringan (Xerogel): Setelah terbentuk jaringan hidrogel berpori yang dipenuhi air, garam \(\text{Na}_2\text{SO}_4\) dicuci keluar, lalu material dikeringkan secara terkendali menjadi xerogel (butiran atau manik-manik silika amorf keras dengan pori tetap terbuka).
-Karakteristik Struktural Silica Gel Sintetis
-- Bersifat amorf (tidak memiliki kisi kristal jarak jauh), sehingga pori-porinya bersifat mikro/mesopori tidak beraturan dengan luas permukaan sangat tinggi.
-- Tidak larut, tidak membengkak berlebihan, dan tidak meleleh saat menyerap uap air (non-deliquescent).
-Silica Gel Natural dari Alam: Material & Reaksi Pembentukannya
-Istilah "silica gel natural dari alam" dalam praktik industri dan geokimia umumnya merujuk pada dua hal:
-- Silika terhidrasi alami / opal / endapan sinter silika (\(\text{SiO}_2 \cdot n\text{H}_2\text{O}\) amorf/kriptokristalin) yang terbentuk di alam.
-- Material adsorben mineral alami (seperti zeolit alam atau bentonit/lempung) yang sering dibandingkan atau dipasarkan berdampingan dengan silica gel sebagai adsorben kelembapan.
-Reaksi Pembentukan Silica Gel / Silika Terhidrasi di Alam
-Di alam (misalnya di lingkungan hidrotermal, pelapukan batuan silikat, atau sistem alkali-silika), silika terlarut hadir sebagai asam silikat terlarut \(\text{Si(OH)}_4\):
-Pelarutan / Depolimerisasi Silikat oleh Air & Basa: Mineral silikat bereaksi dengan air atau larutan alkali membentuk spesies silikat terlarut:
-\(\text{SiO}_2 + 2\text{H}_2\text{O} \rightleftharpoons \text{Si(OH)}_4\)
-Dalam kondisi basa kuat (misalnya lingkungan ber-\(\text{OH}^-\) tinggi), ikatan siloksan terputus membentuk ion silikat terlarut:
-\(\equiv\text{Si}-\text{O}-\text{Si}\equiv + \text{OH}^- + \text{H}_2\text{O} \longrightarrow \equiv\text{Si}-\text{OH} + \text{HO}-\text{Si}\equiv + \text{OH}^- \quad\)
-\((\text{membentuk } [\text{SiO}_x(\text{OH})_{4-x}]^{x-})\)
-Presipitasi & Kondensasi Alami: Penurunan suhu, tekanan, atau pH memicu kondensasi \(\text{Si(OH)}_4\) menjadi endapan silika terhidrasi (\(\text{SiO}_2 \cdot n\text{H}_2\text{O}\)):
-\(n\,\text{Si(OH)}_4 \longrightarrow \text{SiO}_2 \cdot n\text{H}_2\text{O} + (2n – n)\,\text{H}_2\text{O}\)
-Bagaimana Cara Kerjanya?
-Pengering yang bekerja melalui proses adsorpsi, bukan absorpsi.
-Uap air dari udara masuk ke dalam jaringan pori-pori mikroskopis-nya dan kemudian tertahan pada permukaan internal material. Semakin besar luas permukaan dan sesuai kondisi kelembapannya, semakin banyak uap air yang dapat ditahan.
-Karena itu, silica gel sangat berguna untuk mengontrol kelembapan di dalam ruang tertutup seperti kemasan produk, kotak penyimpanan, dan wadah lainnya.
 
 ---
 
